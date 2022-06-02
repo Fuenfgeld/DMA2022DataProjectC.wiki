@@ -44,7 +44,8 @@ Die Abbauprodukte von Fettsäuren fallen zum Beispiel bei Diabetes, hohem Fieber
 *weight-for-length Per age and sex
 
 ### patients
-### careplanys
-*description
-*reason description (diabetes, hypertension, hyperlipidemia, prediabetes)
+### careplans
+
+* description
+* reason description (diabetes, hypertension, hyperlipidemia, prediabetes)
 
