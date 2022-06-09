@@ -1,11 +1,11 @@
 ## Inhaltsverzeichnis
-1. [Administrative Daten](#[Fuenfgeld/DMA2022DataProjectC](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#1-administrative-daten))<br>
-2. [Verantwortlichkeiten](#https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#2-verantwortlichkeiten)<br>
-3. [Datenmanagement](#https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#3-datenmanagement)<br>
-3.1 [Datenerhebung](#https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#31-datenerhebungdaten-generieren-und-bearbeiten)<br>
-3.2 [Datenspeicherung und Datenzugriff](#https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#32-datenspeicherung-und-datenzugriff)<br>
-3.3 [Datendokumentation und Metadaten erstellen](#https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#33-datendokumentation-und-metadaten-erstellen)<br>
-3.4 [Data Sharing](#https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#34-data-sharing)
+1. [Administrative Daten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#1-administrative-daten)<br>
+2. [Verantwortlichkeiten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#2-verantwortlichkeiten)<br>
+3. [Datenmanagement](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#3-datenmanagement)<br>
+3.1 [Datenerhebung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#31-datenerhebungdaten-generieren-und-bearbeiten)<br>
+3.2 [Datenspeicherung und Datenzugriff](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#32-datenspeicherung-und-datenzugriff)<br>
+3.3 [Datendokumentation und Metadaten erstellen](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#33-datendokumentation-und-metadaten-erstellen)<br>
+3.4 [Data Sharing](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#34-data-sharing)
 ***
 ## 1. Administrative Daten
 
@@ -52,6 +52,7 @@ Transkription, Bereinigung, Anonymisierung<br>
 Die statistische Analyse erfolgt mit …<br>
 <br>
 **C. Maßnahmen zur Qualitätssicherung**<br>
+TBD <br>
 Die Qualität der Daten wird überprüft auf … mittels …<br>
 
 ### 3.2 Datenspeicherung und Datenzugriff<br>
@@ -62,15 +63,15 @@ Die Ordnerstruktur ist hierarchisch klar organisiert. Dateien sind eindeutig ide
 Die Daten mit den Formaten *.csv* werden über *.ipynb*, *.py* und *.sql* transformiert und als *.db* aufbewahrt und verfügbar gemacht.
 
 **B. Datenerhaltung (inkl. Speicherung und Backup)**<br>
-..... <br<
+TBD <br<
 Speicherung und Backup werden während der Projektlaufzeit durch den Studienleiter/Projektleiter in Kooperation mit dem HLZ sichergestellt.<br>
-Das Backup erfolgt 1mal wöchentlich.
+Das Backup erfolgt *1mal* wöchentlich.
 
 **C. Zugriffssicherheit** <br>
 Die synthetischen Patientendaten von Synthea<sup>TM</sup> dürfen ohne Einschränkung für Sekundärzwecken in Wissenschaft, Forschung, Industrie und Regierung verwendet werden. Technische und organisatorische Schutzmaßnahmen der Daten sind aus diesem Grund nicht von Nöten.<br>
 
 ### 3.3 Datendokumentation und Metadaten erstellen<br>
-
+TBD <br>
 Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und in einem [GitHub Repository](#https://github.com/Fuenfgeld/DMA2022DataProjectC) zur Verfügung gestellt.<br>
 <br>
 Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten:<br>
@@ -78,15 +79,11 @@ Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente 
 * ... (Auflistung aller relevanten Methoden, Programme, log-files) <br>
 * ... (Auflistung der Ergebnisdateien)<br>
 
-
 ### 3.4 Data Sharing
 **A. Publikation, Verfügbarmachung der Daten**<br>
 Alle Daten werden verfügbar gemacht. Sensible Daten, wie die **.csv-Quelldaten* sind davon ausgenommen und stehen nur den Projektmitarbeitern über einen privaten Google Drive Ordner zur Verfügung.<br>
-Die öffentlichen Daten sind als [Datenbankdatei](#) in einem öffentlichen Google Drive Ordner abgelegt. Die Verfügbarmachung und Bereitstellung der Daten erfolgt über das Repositorium [Fuenfgeld/DMA2022DataProjectC](#https://github.com/Fuenfgeld/DMA2022DataProjectC).<br>
-
+Die öffentlichen Daten sind als [Datenbankdatei](#) in einem öffentlichen Google Drive Ordner abgelegt.<br>
 
 **B. Langzeitarchivierung**<br>
-.... <br>
-Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über das HLU in der heiCloud der Universität Heidelberg. Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für xx Jahre wo abgelegt.
-Die zu erwartende Gesamtgröße beträgt maximal xx GB.
-Zusätzlich werden alle Daten intern abgelegt unter ….
+TBD <br>
+Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über einen öffentlich zugänglichen Google Drive Ordner, sowie über das GitHub Repository [Fuenfgeld/DMA2022DataProjectC](#https://github.com/Fuenfgeld/DMA2022DataProjectC).
