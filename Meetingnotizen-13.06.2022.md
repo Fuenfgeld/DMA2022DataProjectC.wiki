@@ -34,4 +34,5 @@
 
 ## Nächste Aufgaben
 - Datenschema durchforsten und relevate Daten definieren
-- Datenmanagementplan Struktur anlegen
+- Datenmanagementplan Struktur finalisieren
+- Auswertungen beginnen
