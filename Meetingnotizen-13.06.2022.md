@@ -37,3 +37,4 @@
 - Datenschema durchforsten und relevate Daten definieren
 - Datenmanagementplan Struktur finalisieren
 - Auswertungen beginnen
+- Datenschutzfolgeabschätzung anlegen
