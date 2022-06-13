@@ -20,7 +20,7 @@
   - Relative Häufigkeit der Krankheit im Datensatz
   - Relative Häufigkeit der Krankheit im Datensatz mit einem vorhanden Übergewichtsindikator
 
-- Nutzen wir unseren eigenen Datensatz
+- Nutzen wir unseren eigenen Datensatz?
 
 ## Entscheidungen
 - Forschungsfragen:
