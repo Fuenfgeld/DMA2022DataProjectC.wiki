@@ -1,0 +1,24 @@
+# Notizen
+
+- Möchten wir mit Hypothesen arbeiten oder mit Forschungsfragen?
+-> Hypothensen können eindeutig wiederlegt oder verifizierter werden
+-> Forschungsfragen sind besser, wenn wir eine Frage beantworten möchten, die nicht mit ja/nein beantwortet werden kann.
+
+- Unsere Forschungsfrage/Hypothese wird in die Richtung gehen:
+  - "Sind Menschen mit Krankheit X eher übergewichtig?"
+    - Bei 100 Menschen sind 64 übergewichtig und nur 34 nicht.
+  - "Mit welcher Krankheit korreliert Übergewicht am stärksten?"
+    - Problematik: Es gibt teilweise nur 5 Patienten mit einer Krankheit -> Schwierig Aussage zu treffen
+
+- Was müssen wir auswerten:
+  - Hat ein Patient Übergewicht oder nicht?
+    - An Hand des BMIs im Zeitraum der Krankheit
+    - Gibt es eine Codierung für Gewichtzu-/abnahme? Symptom `weight loss`/`weight gain`
+    - Hoher Blutdruck ist auch ein Indikator
+    - Glukosewert ist auch ein Indikator
+    - Diabetis
+  - Relative Häufigkeit der Krankheit im Datensatz
+  - Relative Häufigkeit der Krankheit im Datensatz mit einem vorhanden Übergewichtsindikator
+
+## Offene Frage
+- Mit welcher Formel kann man Patienten in Gewichtsklassen einstufen?
