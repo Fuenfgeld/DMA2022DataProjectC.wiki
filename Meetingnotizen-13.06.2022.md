@@ -33,3 +33,5 @@
 - Mit welcher Formel kann man Patienten in Gewichtsklassen einstufen?
 
 ## Nächste Aufgaben
+- Datenschema durchforsten und relevate Daten definieren
+- Datenmanagementplan Struktur anlegen
