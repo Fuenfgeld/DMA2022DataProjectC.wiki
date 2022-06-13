@@ -32,6 +32,7 @@
 ## Offene Frage
 - Mit welcher Formel kann man Patienten in Gewichtsklassen einstufen?
 - Sollen wir die Patientendaten anonymisieren?
+- Sollen wir ein Datenflussdiagramm machen?
 
 ## Nächste Aufgaben
 - Datenschema durchforsten und relevate Daten definieren
