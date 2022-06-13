@@ -20,5 +20,16 @@
   - Relative Häufigkeit der Krankheit im Datensatz
   - Relative Häufigkeit der Krankheit im Datensatz mit einem vorhanden Übergewichtsindikator
 
+- Nutzen wir unseren eigenen Datensatz
+
+## Entscheidungen
+- Forschungsfragen:
+  - "Sind Menschen mit Krankheit X eher übergewichtig?"
+  - "Mit welcher Krankheit korreliert Übergewicht am stärksten?"
+- Datensatz
+  - Wir ersetzen den gegeben Datensatz nur, falls die Daten nicht genügend Informationen über Übergewicht beinhalten.
+
 ## Offene Frage
 - Mit welcher Formel kann man Patienten in Gewichtsklassen einstufen?
+
+## Nächste Aufgaben
