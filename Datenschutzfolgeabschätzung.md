@@ -1,5 +1,8 @@
 ## Kurzbeschreibung des Projekts
 Im Rahmen dieses Projekts werden synthetisch generierte Patientendaten verarbeitet. Die Erkrankungen und die Patienten sind frei erfunden. Es bedarf deshalb keiner Patienteneinwilligung.<br>
+<br>
+...<br>
+<br>
 ## Prüfen der Notwendigkeit einer Datenschutzfolgeabschätzung (DSFA)<br>
 
 Die Datenschutzgrundverordnung (DSGVO) selbst nennt in Artikel 35 Abs. 3 drei Arten von Verarbeitungsvorgängen, für die **in jedem
@@ -33,9 +36,25 @@ Die Beantwortung der Forschungsfrage erfordert die Speicherung und Verarbeitung 
 <br>
 
 **Anonymisierung/ Pseudonymisierung/ Verschlüsselung der Daten**<br>
+<br>
 Die Verarbeitung personenbezogener Daten zu Analysezwecken erfordert zwingend eine Anonymisierung oder Pseudonymisierung sowie eine Verschlüsselung der Zugriffswege. <br>
-Im ersten Schritt wird die Menge an Rohdaten auf den für die Studie notwendigen Anteil an Daten reduziert. Stammdatenattribute, die für die Analyse notwendig sind und an denen ein Patient identifiziert werden kann, werden vergröbert (z.B. PLZ statt genaue Adresse, Geburtsjahr statt genaues Geburtsdatum). Anschließend werden die primären Patienteninformation (Id, Name) mit Hilfe von Hashfunktionen anonymisiert. Im vorliegenden Anwendungsfall ist keine Rückübertragung der gewonnen Erkenntnisse auf die Patienten notwendig, weshalb auf eine Pseudonymisierung mit Zuordnungstabelle verzichtet werden kann.<br>
+Im ersten Schritt wird die Menge an Rohdaten auf den für die Studie notwendigen Anteil an Daten reduziert. Stammdatenattribute, die für die Analyse notwendig sind und an denen ein(e) Patient*in identifiziert werden kann, werden vergröbert (z.B. PLZ statt genaue Adresse, Geburtsjahr statt genaues Geburtsdatum). Anschließend werden die primären Patienteninformation (Id, Name) mit Hilfe von Hashfunktionen anonymisiert. Im vorliegenden Anwendungsfall ist keine Rückübertragung der gewonnen Erkenntnisse auf die Patienten notwendig, weshalb auf eine Pseudonymisierung mit Zuordnungstabelle verzichtet werden kann.<br>
 <br>
 **Datenzugriff**<br>
+<br>
 Der Zugriff auf die Quelldaten ist aus urheberrechtlichen Gründen nur den [Projektmitgliedern](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan#2-verantwortlichkeiten) gestattet.<br>
-Das Data-Warehouse, welches anonymisierte Daten enthält ist über Google Drive öffentlich zugänglich.
+Das Data-Warehouse, welches anonymisierte Daten enthält ist über Google Drive öffentlich zugänglich.<br>
+
+***
+
+## Risiken
+**Mögliche Risiken**<br>
+<br>
+Tendenziell besteht das Risiko, dass die Analyse-Ergebnissen zur Ableitung von Diagnose- oder Therapieempfehlungen für reale Patient*innen eingesetzt werden. Da es sich allerdings um fiktive Daten handelt spielt eine Beeinträchtigung der Rechte und Freiheiten von Patienten keine Rolle. Die Ergebnisse entsprechen nicht tatsächlichen Messwerten oder Erkrankungen und dürfen nicht in Auswertungen von realen Populationsdaten einbezogen werden.<br>
+<br>
+**Datenverlust**<br>
+<br>
+Das Risiko eines Datenverlustes ist sehr gering. Sollten die exemplarischen Quelldaten verloren gehen, können jederzeit neue Daten generiert werden. Falls sich die Regeln für die Generierung dabei nicht ändern, sind ebenfalls vergleichbare Auswertungsergebnisse aus den Daten zu erwarten. Es besteht daher keine Notwendigkeit, im vorliegenden Fall eine aufwendige Absicherung gegen Datenverlust vorzunehmen. Bei Datenverlust der Quelldaten besteht lediglich das Risiko, dass die Auswertung nicht mehr durchgeführt werden kann oder dass sie falsche Ergebnisse liefert.<br>
+<br>
+**Datenmissbrauch**<br>
+<br>
