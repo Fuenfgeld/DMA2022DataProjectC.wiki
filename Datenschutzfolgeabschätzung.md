@@ -58,3 +58,18 @@ Das Risiko eines Datenverlustes ist sehr gering. Sollten die exemplarischen Quel
 <br>
 **Datenmissbrauch**<br>
 <br>
+Durch die synthetische Natur der Quelldaten wird eine missbräuchliche Verwendung der Daten als sehr gering eingeschätzt. Auch mit Zusatzwissen besteht keine Rückverfolgbarkeit und somit kein Risiko des Datenmissbrauchs.<br>
+<br>
+**Weitere Risikos**<br>
+<br>
+Nach Abschluss der Studie erfolgt kein Update und keine weitere Überprüfung der hier dokumentierten Codes. Für eine korrekte Ausführung der Analyse sind bestimmte Softwarebibliotheken von Nöten. Zugrundeliegende Infrastrukturdienste wie Google Drive, Google Colab oder GitHub können vom Betreiber eingestellt werden. Für mögliche Kontamination mit Malware oder Schadsoftware kann keine Haftung übernommen werden. Die Ausführung der Codes erfolgt auf eigenes Risiko.<br>
+<br>
+**Grad des Risikos laut Risikoanalyse**<br>
+<br>
+Laut [Risikoanalyse](https://www.lda.bayern.de/de/thema_dsfa.html) werden die Risiken (1) Datenverlust, (2) Datenmissbrauch und (3) mögliche Kontaminierung mittels Schadsoftware als geringe Risiken eingestuft. Sowohl die Eintrittswahrscheinlichkeit, als auch die Schwere des möglichen Schadens ist gering. Dadurch ergeben sich laut DSGVO folgende Ausnahmen verschiedener Verpflichtungen, so dass diese Maßnahmen nicht durchgeführt werden müssen:
+* Bei einer Datenschutzverletzung ohne Risiko (z. B. harmloser Fehlversand innerhalb einer Organisation) muss die Datenschutzaufsichtsbehörde nicht informiert werden.<br>
+* Ein Verzeichnis der Verarbeitungstätigkeiten ist (unter Berücksichtigung anderer Faktoren wie z. B. unregelmäßige Verarbeitung) bei geringem Risiko nicht zu erstellen.
+<br>
+**Schutzmaßnahmen**<br>
+<br>
+Die Quelldaten werden nur einem möglichst kleinen Personenkreis zugänglich gemacht. Sie werden nur lokal in Google Drive gespeichert und können nur von den Projektmitarbeitenden eingesehen und verwendet werden.
