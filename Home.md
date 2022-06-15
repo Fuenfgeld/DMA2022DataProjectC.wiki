@@ -28,20 +28,20 @@ Die Abbauprodukte von Fettsäuren fallen zum Beispiel bei Diabetes, hohem Fieber
 * (pH of Urine by Test strip)
 *(Platelet distribution width [Entitic volume] in Blood by Automated count) <br>
 (there is a great variation in size, which may be associated with vascular (blood vessel) disease or certain cancers)
-*(Platelet mean volume [Entitic volume] in Blood by Automated count)
-*(QALY)<br>
-(qualitätskorrigiertes Lebensjahr)
-*(QOLS)<br>
+*(Platelet mean volume [Entitic volume] in Blood by Automated count)<br>
+* (QALY)<br>
+(qualitätskorrigiertes Lebensjahr)<br>
+* (QOLS)<br>
 (Quality of Life Scale)
-*(Respitory rate)<br>
+* (Respitory rate)<br>
 ( the number of breaths you take per minute)
-*symptom
-*systolic blood pressure
-*(Tobacco smoking status NHIS)
-*total Cholesterol
-*triglycerides<br> 
+* symptom
+* systolic blood pressure
+* (Tobacco smoking status NHIS)
+* total Cholesterol
+* triglycerides<br> 
 (gehören zur Gruppe der Nahrungsfette. Sie dienen dem Körper als Energiereserve und werden bis zu ihrem Gebrauch im Fettgewebe gespeichert. Ein hohes Level an Triglyceriden im Blut zeigt an, dass ein hohes Risiko für Gefäßverkalkung (Arteriosklerose) besteht, < 150 mg/dL)
-*weight-for-length Per age and sex
+* weight-for-length Per age and sex
 
 ### patients
 ### careplans
