@@ -12,12 +12,14 @@
 
 - Was müssen wir auswerten:
   - Hat ein Patient Übergewicht oder nicht?
-    - An Hand des BMIs im Zeitraum der Krankheit
+    - An Hand des BMIs im Zeitraum der Krankheit (BMI > 25 Präadipositas, > 30 Adipositas)
     - Gibt es eine Codierung für Gewichtzu-/abnahme? Symptom `weight loss`/`weight gain`
-    - Hoher Blutdruck ist auch ein Indikator
-    - Glukosewert ist auch ein Indikator
-    - Diabetis
-  - Relative Häufigkeit der Krankheit im Datensatz
+    - Blutdruck ist auch ein Indikator
+    - Glukosewert im Blut ist auch ein Indikator
+    - Diabetes
+    - Ketonen im Urin (fallen bei Diabetes oder fettreicher Ernährung an)
+    - Cholesterinwert (High density & low densitiy lipoprotein cholesterol)
+    - Triglyceride im Blut
   - Relative Häufigkeit der Krankheit im Datensatz mit einem vorhanden Übergewichtsindikator
 
 - Nutzen wir unseren eigenen Datensatz?
