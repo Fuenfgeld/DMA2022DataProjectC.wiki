@@ -68,8 +68,8 @@ Nach Abschluss der Studie erfolgt kein Update und keine weitere Überprüfung de
 <br>
 Laut [Risikoanalyse](https://www.lda.bayern.de/de/thema_dsfa.html) werden die Risiken (1) Datenverlust, (2) Datenmissbrauch und (3) mögliche Kontaminierung mittels Schadsoftware als geringe Risiken eingestuft. Sowohl die Eintrittswahrscheinlichkeit, als auch die Schwere des möglichen Schadens ist gering. Dadurch ergeben sich laut DSGVO folgende Ausnahmen verschiedener Verpflichtungen, so dass diese Maßnahmen nicht durchgeführt werden müssen:
 * Bei einer Datenschutzverletzung ohne Risiko (z. B. harmloser Fehlversand innerhalb einer Organisation) muss die Datenschutzaufsichtsbehörde nicht informiert werden.<br>
-* Ein Verzeichnis der Verarbeitungstätigkeiten ist (unter Berücksichtigung anderer Faktoren wie z. B. unregelmäßige Verarbeitung) bei geringem Risiko nicht zu erstellen.
-<br>
+* Ein Verzeichnis der Verarbeitungstätigkeiten ist (unter Berücksichtigung anderer Faktoren wie z. B. unregelmäßige Verarbeitung) bei geringem Risiko nicht zu erstellen.<br>
+
 **Schutzmaßnahmen**<br>
 <br>
 Die Quelldaten werden nur einem möglichst kleinen Personenkreis zugänglich gemacht. Sie werden nur lokal in Google Drive gespeichert und können nur von den Projektmitarbeitenden eingesehen und verwendet werden.
