@@ -57,7 +57,7 @@ Die Qualität der Daten wird überprüft auf … mittels …<br>
 
 ### 3.2 Datenspeicherung und Datenzugriff<br>
 **A. Datenorganisation inklusive Versionierung**<br>
-Die Rohdaten sind zunächst als **.csv*-Dateien innerhalb von Google Drive in einem geteilten Ordner abgelegt - nur die Teilnehmer des Moduls "Datenarchivierung und Management in der Forschung" haben Zugriff. Die **.csv*-Dateien werden mit Hilfe von Google Colab in eine Datenbank eingelesen und können dort mittles SQL-Operationen transformiert werden. Zugriff hierauf haben die o.g. [Mitglieder](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#2-verantwortlichkeiten) sowie der Dozent. Nach Durchführung der ETL-Strecke mit Python wird das erzeugte Data-Warehouse (DWH) in einem öffentlich zugänglichen Google Drive Ordner abgelegt.<br>
+Die Rohdaten sind zunächst als **.csv*-Dateien innerhalb von Google Drive in einem geteilten Ordner abgelegt - nur die Teilnehmer des Moduls "Datenarchivierung und Management in der Forschung" haben Zugriff. Die **.csv*-Dateien werden mit Hilfe von Google Colab in eine Datenbank eingelesen und können dort mittles SQL-Operationen transformiert werden. Zugriff hierauf haben die o.g. [Mitglieder](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan#2-verantwortlichkeiten) sowie der Dozent. Nach Durchführung der ETL-Strecke mit Python wird das erzeugte Data-Warehouse (DWH) in einem öffentlich zugänglichen Google Drive Ordner abgelegt.<br>
 <br>
 Die Ordnerstruktur ist hierarchisch klar organisiert. Dateien sind eindeutig identifizierbar und versioniert.<br>
 Die Daten mit den Formaten *.csv* werden über *.ipynb*, *.py* und *.sql* transformiert und als *.db* aufbewahrt und verfügbar gemacht.
