@@ -68,7 +68,7 @@ Für unsere Fragestellung sind jedoch nur folgende Daten von Interesse:
 
 ## Datenaufbau
 
-Der Aufbau der Tabellen wurde aus der [SYNTHEA<sup>TM</sup>: CSV-Export](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary))-Dokumentation übernommen. Dabei werden folgende Medizinische Codierungsstandard verwendet:
+Der Aufbau der Tabellen wurde aus der [SYNTHEA<sup>TM</sup>: CSV-Export](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary)-Dokumentation übernommen. Dabei werden folgende Medizinische Codierungsstandard verwendet:
 - [SNOMED-CT](https://www.snomed.org/)
 - [LOINC](https://loinc.org/)
 
