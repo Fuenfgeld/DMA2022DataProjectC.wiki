@@ -77,8 +77,8 @@ Der Aufbau der Tabellen wurde aus der [SYNTHEA<sup>TM</sup>: CSV-Export](https:/
 <html><body>
 <!--StartFragment-->
 
-Column Name | Data Type | Required? | Description
--- | -- | -- | --
+  | Column Name | Data Type | Required? | Description
+-- | -- | -- | -- | --
   | Date | iso8601 UTC Date (yyyy-MM-dd'T'HH:mm'Z') | true | The date and time the observation was performed.
   | Patient | UUID | true | Foreign key to the Patient.
   | Encounter | UUID | true | Foreign key to the Encounter where the observation was performed.
