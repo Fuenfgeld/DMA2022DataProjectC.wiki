@@ -1,5 +1,7 @@
 // TODO
 
+Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und in einem [GitHub Repository](#https://github.com/Fuenfgeld/DMA2022DataProjectC) zur Verfügung gestellt.<br>
+
 - [ ]  Auflistung aller relevanten Methoden, Programme, log-files
 - [ ]  Auflistung der Ergebnisdateien
 - [ ]  Evtl. Erstellung une Beschreibung neuer Daten
