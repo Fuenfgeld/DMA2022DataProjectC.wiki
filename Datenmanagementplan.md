@@ -71,13 +71,7 @@ Das Backup erfolgt *1mal* wöchentlich.
 Die synthetischen Patientendaten von Synthea<sup>TM</sup> dürfen ohne Einschränkung für Sekundärzwecken in Wissenschaft, Forschung, Industrie und Regierung verwendet werden. Technische und organisatorische Schutzmaßnahmen der Daten sind aus diesem Grund nicht von Nöten.<br>
 
 ### 3.3 Datendokumentation und Metadaten erstellen<br>
-TBD <br>
-Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und in einem [GitHub Repository](#https://github.com/Fuenfgeld/DMA2022DataProjectC) zur Verfügung gestellt.<br>
-<br>
-Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten:<br>
-* ... (Auflistung aller generierten relevanten (Roh-) Datensätze) <br>
-* ... (Auflistung aller relevanten Methoden, Programme, log-files) <br>
-* ... (Auflistung der Ergebnisdateien)<br>
+[hier](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datendokumentation-und-Metadaten)
 
 ### 3.4 Data Sharing
 **A. Publikation, Verfügbarmachung der Daten**<br>
