@@ -11,18 +11,18 @@ Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die 
 Die für dieses Projekt verwendete Daten bestehen aus synthetisch erstellen Patientendaten und ihrer zugehörige Gesundheitsakten. Die Daten wurde mit [Syntehic Patient Generation](https://github.com/synthetichealth/synthea) von [SYNTHEA<sup>TM</sup>](https://synthetichealth.github.io/synthea/) erzeugt, dass eine Vielzahl an unterschieldichen Features, wie zum Beispiel: Konfigurierbare Statistiken zu Krankheits-und Demographischen Daten, Export in [HL7 FHIR-Format](https://www.hl7.org/)(Datenaustausch-Standard zwischen Softwaresystem im Gesundheitswesen) und viele weitere, untersützt.
 
 
-## Syntehic Patient Generation
+## Syntethic Patient Generation
 
-[SYNTHEA<sup>TM</sup>](https://synthetichealth.github.io/synthea/) ist ein synthetischer Patientengenerator, der die Krankengeschichte synthetischer Patienten modelliert. Dabei liegt der Schwerpunkt darauf qualitativ hochwertige, synthetische, realistische, aber nicht echte Patientendaten und zugehörige Gesundheitsakten zu generieren, die alle Aspekte der Gesundheitsversorgung abdecken. Die resultierenden Daten sind dadurch frei von Kosten-, Datenschutz- und Sicherheitsbeschränkunge und können ohne Einschränkung für eine Vielzahl sekundärer Verwendungen in Wissenschaft, Forschung, Industrie und von der Regierung verwendet werden.
+[SYNTHEA<sup>TM</sup>](https://synthetichealth.github.io/synthea/) ist ein synthetischer Patientengenerator, der die Krankengeschichte synthetischer Patienten modelliert. Dabei liegt der Schwerpunkt darauf qualitativ hochwertige, synthetische, realistische, aber nicht echte Patientendaten und zugehörige Gesundheitsakten zu generieren, die alle Aspekte der Gesundheitsversorgung abdecken. Die resultierenden Daten sind dadurch frei von Kosten-, Datenschutz- und Sicherheitsbeschränkungen und können ohne Einschränkung für eine Vielzahl sekundärer Verwendungen in Wissenschaft, Forschung, Industrie und von der Regierung verwendet werden.
 
-Die Erstellung von Daten mit [SYNTHEA<sup>TM</sup>](https://synthetichealth.github.io/synthea/) erweißt sich als sehr schlicht und erfordert nur Java 1.8 (select JDK, not JRE install) und ein Konfigurationsdatei zur angabe des Exportformats. Die Daten werden dann basierend auf sogenannten Modulen, die die einzelnen Statistiken und Codierungschemen enthalten, erstellt. Die zur Verfügungstehende Module können in der [Modul-Gallarie](https://github.com/synthetichealth/synthea/wiki/Module-Gallery) herruntergeladen werden.<br>
- Zusätzlich biete [SYNTHEA<sup>TM</sup>](https://synthetichealth.github.io/synthea/) auch einen Online-Modul-Builder an, in dem man die Moduldateien als eine Art Zustandsdiagramm anzeigen, interagieren und bearbeiten können.
-Somit kann die Datenmenge auch leicht erweitert werden und durch eigene Module spezifiziert werden.
+Die Erstellung von Daten mit [SYNTHEA<sup>TM</sup>](https://synthetichealth.github.io/synthea/) erweist sich als sehr schlicht und erfordert nur Java 1.8 (select JDK, not JRE install) und eine Konfigurationsdatei zur Angabe des Exportformats. Die Daten werden dann basierend auf sogenannten Modulen, die die einzelnen Statistiken und Kodierungschemata enthalten, erstellt. Die zur Verfügung stehenden Module können in der [Modul-Gallerie](https://github.com/synthetichealth/synthea/wiki/Module-Gallery) heruntergeladen werden.<br>
+Zusätzlich bietet [SYNTHEA<sup>TM</sup>](https://synthetichealth.github.io/synthea/) auch einen Online-Modul-Builder, in dem man die Moduldateien als eine Art Zustandsdiagramm anzeigen, interagieren und bearbeiten kann.
+Somit kann die Datenmenge leicht erweitert und durch eigene Module spezifiziert werden.
 
 
 ## Verwendete Daten
 
-Die verwednete Daten zu beantwortung der Forschungsfragen liegen als [CSV-Formart](https://www.w3.org/TR/tabular-data-primer/) vor und können [hier](https://github.com/Fuenfgeld/DatamanagementAndArchiving/tree/main/SynteticPatientData) herruntergeladen werden. Diese sind in 8 verschiedene Krankheitsbilder aufgeteilt:
+Die verwendeten Daten zur Beantwortung der Forschungsfragen liegen im [CSV-Format](https://www.w3.org/TR/tabular-data-primer/) vor und können [hier](https://github.com/Fuenfgeld/DatamanagementAndArchiving/tree/main/SynteticPatientData) heruntergeladen werden. Sie sind in acht unterschiedliche Krankheitsbilder aufgeteilt:
 
 * Allergie
 * Asthma
@@ -30,10 +30,10 @@ Die verwednete Daten zu beantwortung der Forschungsfragen liegen als [CSV-Formar
 * Kolonkarzinom
 * COVID-19
 * Dermatitis
-* Lunkenkarzinom
+* Lungenkarzinom
 * Metabolisches Syndrom
 
-Zur beschreibung der jeweiligen Krankheitsbildes expotiert [SYNTHEA<sup>TM</sup>](https://synthetichealth.github.io/synthea/) folgende Dateien ([SYNTHEA<sup>TM</sup>: CSV-Export](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary))
+Zur Beschreibung des jeweiligen Krankheitsbildes exportiert [SYNTHEA<sup>TM</sup>](https://synthetichealth.github.io/synthea/) folgende Dateien ([SYNTHEA<sup>TM</sup>: CSV-Export](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary))
 
 <html><body>
 <!--StartFragment-->
@@ -68,7 +68,7 @@ Für unsere Fragestellung sind jedoch nur folgende Daten von Interesse:
 
 ## Datenaufbau
 
-Der Aufbau der Tabellen wurde aus der [SYNTHEA<sup>TM</sup>: CSV-Export](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary)-Dokumentation übernommen. Dabei werden folgende Medizinische Codierungsstandard verwendet:
+Der Aufbau der Tabellen wurde aus der [SYNTHEA<sup>TM</sup>: CSV-Export](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary)-Dokumentation übernommen. Dabei werden folgende medizinische Kodierungsstandards verwendet:
 - [SNOMED-CT](https://www.snomed.org/)
 - [LOINC](https://loinc.org/)
 
