@@ -1,7 +1,6 @@
 ## Sternschema
 
-Für Analysen werden oft Daten aus mehreren Datenbanken benötigt, weswegen sie in einem Datenlager – oder auch Data Warehouse genannt – zusammengefasst und gespeichert werden. Ein Data Warehouse, welche auf der OLAP-Verarbeitung basiert, ist somit eine für Analysezwecke optimierte Datenbank.
-Es gibt verschiedene Datenmodelle um die Daten in einem Data Warehouse anzulegen. Das verbreiteste Datenmodell für diese Zwecke ist das sogenannte Sternen-Schema (Star Schema). Neben dem Sternen-Schema gibt es auch die sogenannten Galaxy- und Snowflake-Schemen, die wiederum eine Erweiterung des Sternschema sind. 
+Für Analysen ausgelegte Datenschemata werden häufig optimiert mehrere Datenzenten oder ein Data Warehouse, dass auf der OLAP-Verarbeitung basiert verwedendet. Hierzu gibt verschiedene Datenmodelle um die Daten in einem Data Warehouse anzulegen. Das verbreiteste Datenmodell für diese Zwecke ist das sogenannte Sternen-Schema (Star Schema). Diese hat durch den Verzicht auf eine Normalisierung  und den somit eingesparten Joins eine höhere Anfragegeschwindigkeit. Neben dem Sternen-Schema gibt es auch die sogenannten Galaxy- und Snowflake-Schemen, die wiederum eine Erweiterung des Sternschema sind.
 
 
 ## Aufbau
