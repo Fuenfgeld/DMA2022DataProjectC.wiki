@@ -28,7 +28,8 @@ Die Daten werden auf github und Google-Drive gehostet und werden in der Cloud ge
 3. Überprüfung der Fremdschlüssel zu den Personen.
 4. Kontrollieren der Datenelemente auf Korrekheit.
 5. Pseudonymisierung der Personen-Daten.
-6. Erstellung einer Status-Tabelle:
+6. Überführung der Daten ins [Sternschema](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschema)
+7. Erstellung einer Status-Tabelle:
     * Lade/Änderung: Werden die Daten geändert oder neu erstellt.
     * Date: Timestamp der Erstellung.
     * Hash_sum: Berechung eines Hash-Wertes auf die Daten.
