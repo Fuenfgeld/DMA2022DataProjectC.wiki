@@ -34,9 +34,16 @@ Die Daten werden auf github und Google-Drive gehostet und werden in der Cloud ge
     * Hash_sum: Berechung eines Hash-Wertes auf die Daten.
 
 
-## Logging-Files
+## Logging-File
 
-* TBD
+Während des ETL-Process werden die zwischen Schritte separat in ein Log-File gespeichert, sodass beim Problemen und Änderungen nachvollziehen werden kann, wie diese aufgekommen sind.
+
+* Pfad/Identifizer: Wo kommen die Roh-Daten her.
+* Timestamp: Wann wurde der Process ausgeführt
+* Boolean/Text: Sind Unittests durchgelaufen inkl. Fehlerbeschreibung
+* Boolean/Text: Überprüfung der Korrektheit der Transformationen
+* Boolean: Erreibarkeit der Datenbank
+* Boolean/Text: Prüfung ob Daten gespeichert wurden und ETL-Prozess komplett abgelaufen ist.
 
 # Quellen
 <a id="1">[1]</a>  [Dateninterität: Bedeutung, Arten & Risiken, talend](https://web.archive.org/web/20211005183655/https://www.talend.com/de/resources/was-ist-datenintegritaet/)
