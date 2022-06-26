@@ -74,9 +74,6 @@ Der Aufbau der Tabellen wurde aus der [SYNTHEA<sup>TM</sup>: CSV-Export](https:/
 
 ### Observations
 
-<html><body>
-<!--StartFragment-->
-
   | Column Name | Data Type | Required? | Description
 -- | -- | -- | -- | --
   | Date | iso8601 UTC Date (yyyy-MM-dd'T'HH:mm'Z') | true | The date and time the observation was performed.
@@ -88,14 +85,9 @@ Der Aufbau der Tabellen wurde aus der [SYNTHEA<sup>TM</sup>: CSV-Export](https:/
   | Units | String | false | The units of measure for the value.
   | Type | String | true | The datatype of Value: text or numeric
 
-<!--EndFragment-->
-</body>
-</html>
+
 
 ### Careplans 
-
-<html><body>
-<!--StartFragment-->
 
   | Column Name | Data Type | Required? | Description
 -- | -- | -- | -- | --
@@ -109,14 +101,8 @@ Der Aufbau der Tabellen wurde aus der [SYNTHEA<sup>TM</sup>: CSV-Export](https:/
   | ReasonCode | String | true | Diagnosis code from SNOMED-CT that this care plan addresses.
   | ReasonDescription | String | true | Description of the reason code.
 
-<!--EndFragment-->
-</body>
-</html>
 
 ### Patients 
-
-<html><body>
-<!--StartFragment-->
 
   | Column Name | Data Type | Required? | Description
 -- | -- | -- | -- | --
@@ -146,6 +132,16 @@ Der Aufbau der Tabellen wurde aus der [SYNTHEA<sup>TM</sup>: CSV-Export](https:/
   | Healthcare_Expenses | Numeric | true | The total lifetime cost of healthcare to the patient (i.e. what the patient paid).
   | Healthcare_Coverage | Numeric | true | The total lifetime cost of healthcare services that were covered by Payers (i.e. what the insurance company paid).
 
-<!--EndFragment-->
-</body>
-</html>
+
+## Conditions
+
+  | Column Name | Data Type | Required? | Description
+-- | -- | -- | -- | --
+  | Start | Date (YYYY-MM-DD) | true | The date the condition was diagnosed.
+  | Stop | Date (YYYY-MM-DD) | false | The date the condition resolved, if applicable.
+  | Patient | UUID | true | Foreign key to the Patient.
+  | Encounter | UUID | true | Foreign key to the Encounter when the condition was diagnosed.
+  | Code | String | true | Diagnosis code from SNOMED-CT
+  | Description | String | true | Description of the condition.
+
+
