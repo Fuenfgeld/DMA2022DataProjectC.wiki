@@ -1,6 +1,4 @@
-# Meetingnotizen 27.06.2022
-
-## Aktueller Stand
+# Aktueller Stand
 
 - CI Pipeline läuft nicht durch, weil Pandas nicht installiert ist
 - Weitere Daten wurden hinzugefügt
@@ -15,10 +13,10 @@
   - Entscheidungsbaum
 - Great Expectations für uns eher ungeeignet. Begründung siehe #31
 
-## Aufgaben
+# Aufgaben
 - Installieren von pandas, numpy & mathplot-lib + Videoskript + Annonymisierung -> Niklas
 - Sternschema fertig + Diagramm + Datenschutzfolgeabschätzung -> Sofia
 - Auswertungen -> Lukas
 
-## Offene Fragen
+# Offene Fragen
 - Passen die Auswertungen so?
