@@ -1,0 +1,13 @@
+- Einleitung
+  - Einführung Szenario
+  - Herkunft Datensatz erklären
+- Forschungsfragen vorstellen
+- Umsetzung
+  - Datenmanagementplan
+  - Vorstellung Tools
+  - ETL Pipeline
+    - Erklärung, warum wir uns für die verschiedenen Verfahren entschieden haben
+  - Datenintegrität, -qualität & -schutz
+  - Archivierungsplan
+- Auswertung der Daten & beantworten der Forschungsfrage
+- Schluss
