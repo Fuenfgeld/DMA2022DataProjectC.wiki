@@ -29,28 +29,31 @@ c) _systematische umfangreiche Überwachung öffentlich zugänglicher Bereiche._
 **Welche personenbezogenen Daten werden erfasst?**<br>
 <br>
 Die Rohdaten enthalten umfangreiche personenbezogene Daten. Dazu zählen Name, Geschlecht, Geburtsdatum, Geburtsort, Adresse, Familienstand, Krankenversicherung, Gesundheitsdaten, ethnische Daten und Religionszugehörigkeit.
-Die Beantwortung der Forschungsfrage erfordert die Speicherung und Verarbeitung eines Teils dieser Informationen. Die Datenextraktion und -analyse sowie Speicherung wird auf folgende Daten reduziert:<br>
+Die Beantwortung der Forschungsfrage erfordert die Speicherung und Verarbeitung eines Teils dieser Informationen. Die Datenextraktion und -analyse sowie Speicherung wird auf folgende personenbezogene Daten reduziert:<br>
 <br>
-* TBD
-* ...<br>
+* ID
+* BIRTHYEAR
+* RACE
+* ETHNICITY
+* GENDER
 <br>
 
 **Anonymisierung/ Pseudonymisierung/ Verschlüsselung der Daten**<br>
 <br>
 Die Verarbeitung personenbezogener Daten zu Analysezwecken erfordert zwingend eine Anonymisierung oder Pseudonymisierung sowie eine Verschlüsselung der Zugriffswege. <br>
-Im ersten Schritt wird die Menge an Rohdaten auf den für die Studie notwendigen Anteil an Daten reduziert. Stammdatenattribute, die für die Analyse notwendig sind und an denen ein(e) Patient*in identifiziert werden kann, werden vergröbert (z.B. PLZ statt genaue Adresse, Geburtsjahr statt genaues Geburtsdatum). Anschließend werden die primären Patienteninformation (Id, Name) mit Hilfe von Hashfunktionen anonymisiert. Im vorliegenden Anwendungsfall ist keine Rückübertragung der gewonnen Erkenntnisse auf die Patienten notwendig, weshalb auf eine Pseudonymisierung mit Zuordnungstabelle verzichtet werden kann.<br>
+Im ersten Schritt wird die Menge an Rohdaten auf den für die Studie notwendigen Anteil an Daten reduziert (s. o.). Stammdatenattribute, die für die Analyse notwendig sind und an denen ein(e) Patient*in identifiziert werden kann, werden vergröbert (z.B. Geburtsjahr statt genaues Geburtsdatum). Anschließend werden die primären Patienteninformation (Id) mit Hilfe von Hashfunktionen anonymisiert. Im vorliegenden Anwendungsfall ist keine Rückübertragung der gewonnen Erkenntnisse auf die Patienten notwendig, weshalb auf eine Pseudonymisierung mit Zuordnungstabelle verzichtet werden kann. Durch die Anonymisierung gelten die Daten nicht mehr als personenbezogene Daten und es ist keine Einholung einer Patienteneinwilligung zur Aufbewahrung und/oder Weitergabe der Daten notwendig. AUs diesem Grund wird auch auf eine ethische Prüfung durch eine Ethikkommission verzichtet.<br>
 <br>
 **Datenzugriff**<br>
 <br>
 Der Zugriff auf die Quelldaten ist aus urheberrechtlichen Gründen nur den [Projektmitgliedern](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan#2-verantwortlichkeiten) gestattet.<br>
-Das Data-Warehouse, welches anonymisierte Daten enthält ist über Google Drive öffentlich zugänglich.<br>
+Das Data-Warehouse, welches anonymisierte Daten enthält ist über Google Drive öffentlich zugänglich und darf ohne Einschränkung von Dritten weiterverwendet werden.<br>
 
 ***
 
 ## Risiken
 **Mögliche Risiken**<br>
 <br>
-Tendenziell besteht das Risiko, dass die Analyse-Ergebnissen zur Ableitung von Diagnose- oder Therapieempfehlungen für reale Patient*innen eingesetzt werden. Da es sich allerdings um fiktive Daten handelt spielt eine Beeinträchtigung der Rechte und Freiheiten von Patienten keine Rolle. Die Ergebnisse entsprechen nicht tatsächlichen Messwerten oder Erkrankungen und dürfen nicht in Auswertungen von realen Populationsdaten einbezogen werden.<br>
+Tendenziell besteht das Risiko, dass die Analyse-Ergebnissen zur Ableitung von Diagnose- oder Therapieempfehlungen für Patient*innen eingesetzt werden. Da es sich allerdings um fiktive Daten handelt spielt eine Beeinträchtigung der Rechte und Freiheiten von Patienten keine Rolle. Die Ergebnisse entsprechen nicht tatsächlichen Messwerten oder Erkrankungen und dürfen nicht in Auswertungen von realen Populationsdaten einbezogen werden.<br>
 <br>
 **Datenverlust**<br>
 <br>
