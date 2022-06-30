@@ -74,8 +74,8 @@ Die einzelnen *csv*-Dateien pro Krankheitsbild sind gemeinsam in einem Ordner ab
 │   ├── observations.csv<br>
 │   └── patients.csv<br>
 
-<br>
-Der Aufbau der Daten wird unter dem Punkt [Datendokumentation und Metadaten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datendokumentation-und-Metadaten) genauer beschrieben.<br>
+
+Der Aufbau der Daten wird unter dem Punkt [Datendokumentation und Metadaten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datendokumentation-und-Metadaten) genauer beschrieben.
 <br>
 
 **B. Metadaten**<br>
