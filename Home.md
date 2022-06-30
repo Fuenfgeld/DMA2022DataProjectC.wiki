@@ -4,10 +4,9 @@ Davon weist ungefähr ein Viertel sogar starkes Übergewicht (Adipositas) auf. A
 Kindern ist in den vergangenen Jahren gestiegen.<br>
 <br>
 Übergewicht führt mitunter zu vielfältigen gesundheitlichen Problemen und Folgeerkrankungen. 
-Dazu zählen vor allem Herz-Kreislauf-Erkrankungen, Diabetes mellitus Typ II, Fettstoffwechselstörungen, Leberverfettung, Gicht, Gallensteine sowie Arthrose. Darüber hinaus erhöht starkes Übergewicht das Krebsrisiko.<br>
+Dazu zählen vor allem Herz-Kreislauf-Erkrankungen, Diabetes mellitus Typ II, Fettstoffwechselstörungen, Leberverfettung, Gicht, Gallensteine sowie Arthrose. Darüber hinaus erhöht starkes Übergewicht das Krebsrisiko.Diese Folgeerkrankungen bringen hohe Behandlungskosten mit sich.<br> 
 <br>
-Diese Folgeerkrankungen bringen hohe Behandlungskosten mit sich.<br> 
-Wir, als Krankenkasse, wollen untersuchen, **inwiefern Übergewicht mit unterschiedlichen Erkrankungen korreliert**, also, ob nachweislich festzustellen ist, dass Menschen mit Übergewicht häufiger an bestimmten Krankheiten erkranken.<br>
+**Wir, als Krankenkasse, wollen untersuchen, inwiefern Übergewicht mit unterschiedlichen Erkrankungen korreliert**, also, ob nachweislich festzustellen ist, dass Menschen mit Übergewicht häufiger an bestimmten Krankheiten erkranken.<br>
 Übergewicht entsteht nicht plötzlich. Es entwickelt sich über Monate und Jahre in denen sich der Körper an das erhöhte Gewicht anpasst. Das trifft auch für die Folgeerkrankungen zu. <br>
 Um die Auswirkungen von Übergewicht in einem frühen Stadium erfassen zu können, soll überprüft werden, ob Übergewicht Auswirkungen auf den Blutdruck, auf die Herzfrequenz und/oder auf den Cholesterinspiegel hat.<br>
 Sind deutliche Zusammenhänge zu erkennen, sollen Ressourcen geschaffen werden, um das Problem an der Wurzel anzupacken. 
