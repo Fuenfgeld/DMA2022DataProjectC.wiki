@@ -43,7 +43,9 @@ Name | Rolle | Kontakt|
 Es erfolgt eine Sekundäranalyse auf bereits existierenden Datenbeständen. Die Daten werden von einem einzigen Krankenhaus zur Verfügung gestellt. Das Krankenhaus sammelt Daten gruppiert nach Erkrankung in identisch aufgebauten Tabellen. Die Konsistenz der Datenbereitstellung je Krankheit erleichtert die Auswertung, über unterschiedliche Krankheiten hinweg, enorm.<br>
 <br>
 *Welche Daten (z.B. Art, Format und Umfang) werden gesammelt oder produziert?*<br>
-Die numerischen Daten werden im *csv*-Format gespeichert. Dabei gibt es je nach Datei 400 - 250.000 Zeilen. Die einzelnen *csv*-Dateien pro Krankheitsbild sind gemeinsam in einem Ordner abgelegt. Die Ordnerstruktur sieht folgendermaßen aus:
+Die numerischen Daten werden uns im *csv*-Format zur Verfügung gestellt. Dabei gibt es je nach Datei 400 - 250.000 Zeilen. In den Daten befinden sich keine Freitext-Angaben. Alles wurde mit kontrolliertem Vokabular beschrieben. Jede Beschreibung ist einem eindeutigen Code zugeordnet.
+<br>
+Die einzelnen *csv*-Dateien pro Krankheitsbild sind gemeinsam in einem Ordner abgelegt. Die Ordnerstruktur sieht folgendermaßen aus:
 
 /data/
 ├── allergy<br>
@@ -76,33 +78,41 @@ Die numerischen Daten werden im *csv*-Format gespeichert. Dabei gibt es je nach 
 Der Aufbau der Daten wird unter dem Punkt [Datendokumentation und Metadaten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datendokumentation-und-Metadaten) genauer beschrieben. <br>
 <br>
 
-**B. Verarbeitungsschritte der Rohdaten und Datenanalyse**<br>
-*Welche Metadaten und Dokumentationen (zum Beispiel die Methodik der Datenerhebung und die Art der Organisation der Daten) werden die Daten begleiten?*<br>
-~~*Geben Sie an, welche Metadaten bereitgestellt werden sollen, um anderen dabei helfen, die Daten zu identifizieren und zu finden. Geben Sie an, welche Metadatenstandards (zum Beispiel zum Beispiel DDI, TEI, EML, MARC, CMDI) verwendet werden. Verwenden Sie gemeinschaftliche Metadatenstandards, wenn
-diese vorhanden sind.*~~<br>
+**B. Metadaten**<br>
 <br>
-* ...<br>
+*Welche Metadaten und Dokumentationen (zum Beispiel die Methodik der Datenerhebung und die Art der Organisation der Daten) werden die Daten begleiten?*<br><br>
+*Geben Sie an, welche Metadaten bereitgestellt werden sollen, um anderen dabei helfen, die Daten zu identifizieren und zu finden. Geben Sie an, welche Metadatenstandards (zum Beispiel zum Beispiel DDI, TEI, EML, MARC, CMDI) verwendet werden. Verwenden Sie gemeinschaftliche Metadatenstandards, wenn
+diese vorhanden sind.*<br>
 <br>
-Die Datenverarbeitung erfolgt unter der Verwendung eines Systems zur Versionskontrolle. 
+
+**C. Verarbeitungsschritte der Rohdaten**<br>
+<br>
+Die Datenverarbeitung erfolgt unter der Verwendung eines Systems zur Versionskontrolle: Git. 
 Die Rohdatenverarbeitung durchläuft folgende Verarbeitungsschritte:
 * Laden der *.csv-Quelldaten in eine SQLite3 Datenbank
-* ...<br>
-Da mit personenbezogenen Daten gearbeitet wird, müssen die in diesem Zusammenhang geltenden Rechtsvorschriften eingehalten werden. Genaueres zu diesem Thema wird in der [Datenschutzfolgeabschätzung] (https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung) beschrieben.  
+* Kontrolle der Konsistenz und Qualität der Rohdaten (s.u. Maßnahmen zur Qualitätssicherung )
+* ggf. Bereinigung der Rohdaten
+* Anonymisierung
 * ... 
 <br>
-Transkription, Bereinigung, Anonymisierung<br>
-Die statistische Analyse erfolgt mit …<br>
+
+**D. Datenanalyse**<br>
+<br>
+Die statistische Analyse erfolgt unter der Verwendung von …<br>
 <br>
 
-**C. Maßnahmen zur Qualitätssicherung**<br>
-
+**E. Maßnahmen zur Qualitätssicherung**<br>
+<br>
 *Welche Maßnahmen zur Kontrolle der Datenqualität werden angewendet?* <br>
-<br>
 Die Qualität der Daten wird überprüft auf … mittels …<br>
 
 ### 3.2 Datenspeicherung und Datenzugriff<br>
-*Wie werden die Daten und Metadaten während des Forschungsprozesses gespeichert und gesichert ?*<br>
-*Wie werden die Datensicherheit und der Schutz von sensiblen Daten während der Forschungsarbeiten gewährleistet?*<br>
+Die Rohdaten werden in Google Drive gespeichert.<br>
+<br>
+*Wie werden die Daten und Metadaten **während des Forschungsprozesses** gespeichert und gesichert ?*<br>
+(~~Es wird empfohlen, die Daten an mindestens zwei getrennten Orten zu speichern~~)<br>
+Näheres zur Datensicherheit und dem Schutz von sensiblen Daten während der Forschungsarbeit ist der [Datenschutzfolgeabschätzung] (https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung) zu entnehmen.<br>
+<br>
 
 **A. Datenorganisation inklusive Versionierung**<br>
 Die Rohdaten sind zunächst als **.csv*-Dateien innerhalb von Google Drive in einem geteilten Ordner abgelegt - nur die Teilnehmer des Moduls "Datenarchivierung und Management in der Forschung" haben Zugriff. Die **.csv*-Dateien werden mit Hilfe von Google Colab in eine Datenbank eingelesen und können dort mittles SQL-Operationen transformiert werden. Zugriff hierauf haben die o.g. [Mitglieder](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan#2-verantwortlichkeiten) sowie der Dozent. Nach Durchführung der ETL-Strecke mit Python wird das erzeugte Data-Warehouse (DWH) in einem öffentlich zugänglichen Google Drive Ordner abgelegt.<br>
@@ -117,8 +127,10 @@ Das Backup erfolgt *1mal* wöchentlich.
 
 **C. Zugriffssicherheit** <br>
 *Welche Methoden oder Software-Tools werden für den Zugang zu den Daten und Nutzung der Daten gebraucht?*<br>
-*Wie wird die Anwendung eines eindeutigen und dauerhaften Identifikators (z.B. ein Digital Object Identifier (DOI)) für jeden Datensatz sichergestellt werden?*
-Die synthetischen Patientendaten von Synthea<sup>TM</sup> dürfen ohne Einschränkung für Sekundärzwecken in Wissenschaft, Forschung, Industrie und Regierung verwendet werden. Technische und organisatorische Schutzmaßnahmen der Daten sind aus diesem Grund nicht von Nöten.<br>
+*Wie wird die Anwendung eines eindeutigen und dauerhaften Identifikators (z.B. ein Digital Object Identifier (DOI)) für jeden Datensatz sichergestellt werden?*<br>
+*Wer hat während der Forschung Zugang zu den Daten?*
+Während der Forschung haben ausschließlich die Projektmitarbeiter Zugriff zu den Daten. <br>
+Da mit personenbezogenen Daten gearbeitet wird, müssen die in diesem Zusammenhang geltenden Rechtsvorschriften eingehalten werden. Genaueres zu diesem Thema wird in der [Datenschutzfolgeabschätzung] (https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung) beschrieben.<br>
 
 ### 3.3 Datendokumentation und Metadaten erstellen<br>
 Die Datendokumentation erfolgt in dem GitHub Repository [DMA2022DataProjectC](https://github.com/Fuenfgeld/DMA2022DataProjectC)
