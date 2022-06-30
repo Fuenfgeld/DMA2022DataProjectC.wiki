@@ -70,6 +70,7 @@ Laut [Risikoanalyse](https://www.lda.bayern.de/de/thema_dsfa.html) werden die Ri
 * Ein Verzeichnis der Verarbeitungstätigkeiten ist (unter Berücksichtigung anderer Faktoren wie z. B. unregelmäßige Verarbeitung) bei geringem Risiko nicht zu erstellen.<br>
 
 ### Schutzmaßnahmen
-Die Quelldaten werden nur einem möglichst kleinen Personenkreis zugänglich gemacht. Sie werden nur lokal in Google Drive gespeichert und können nur von den Projektmitarbeitenden eingesehen und verwendet werden. <br>
-Zur Sicherheit sollten die Roh- und Analysedaten an zwei unabhängigen Orten gespeichert werden.<br>
+Die Quelldaten werden nur einem möglichst kleinen Personenkreis zugänglich gemacht. Sie werden nur lokal in Google Drive gespeichert und können nur von den Projektmitarbeitenden eingesehen und verwendet werden.<br>
+Zum Schutz personenbezogener Daten werden die Daten anonymisiert.
+Zur Sicherheit werden die Roh- und Analysedaten an zwei unabhängigen Orten gespeichert.<br>
 Damit sichergestellt werden kann, dass die Datensätze nicht verändert wurden, kann eine Checksumme pro Tabellen berechnet werden. Dafür wird pro Zeile ein Hashwert gebildet, der dann über alle Zeilen aufsummiert wird (Checksumme).<br>
