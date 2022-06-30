@@ -120,8 +120,7 @@ Die Ordnerstruktur ist hierarchisch klar organisiert. Dateien sind eindeutig ide
 Die Daten mit den Formaten *.csv* werden über *.ipynb*, *.py* und *.sql* transformiert und als *.db* aufbewahrt und verfügbar gemacht.
 
 **B. Datenerhaltung (inkl. Speicherung und Backup)**<br>
-TBD <br<
-Speicherung und Backup werden während der Projektlaufzeit durch den Studienleiter/Projektleiter in Kooperation mit dem HLZ sichergestellt.<br>
+Speicherung und Backup werden während der Projektlaufzeit durch den Studienleiter/Projektleiter ~~in Kooperation mit dem HLZ~~ sichergestellt.<br>
 Das Backup erfolgt *1mal* wöchentlich.
 
 **C. Zugriffssicherheit** <br>
@@ -141,5 +140,4 @@ Alle Daten werden verfügbar gemacht. Sensible Daten, wie die **.csv-Quelldaten*
 Die öffentlichen Daten sind als [Datenbankdatei](#) in einem öffentlichen Google Drive Ordner abgelegt.<br>
 
 **B. Langzeitarchivierung**<br>
-TBD <br>
 Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über einen öffentlich zugänglichen Google Drive Ordner, sowie über das GitHub Repository [Fuenfgeld/DMA2022DataProjectC](#https://github.com/Fuenfgeld/DMA2022DataProjectC).
