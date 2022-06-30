@@ -75,7 +75,7 @@ Die einzelnen *csv*-Dateien pro Krankheitsbild sind gemeinsam in einem Ordner ab
 │   └── patients.csv<br>
 
 <br>
-Der Aufbau der Daten wird unter dem Punkt [Datendokumentation und Metadaten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datendokumentation-und-Metadaten) genauer beschrieben. <br>
+Der Aufbau der Daten wird unter dem Punkt [Datendokumentation und Metadaten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datendokumentation-und-Metadaten) genauer beschrieben.<br>
 <br>
 
 **B. Metadaten**<br>
@@ -90,28 +90,27 @@ diese vorhanden sind.*<br>
 Die Datenverarbeitung erfolgt unter der Verwendung eines Systems zur Versionskontrolle: Git. 
 Die Rohdatenverarbeitung durchläuft folgende Verarbeitungsschritte:
 * Laden der *.csv-Quelldaten in eine SQLite3 Datenbank
-* Kontrolle der Konsistenz und Qualität der Rohdaten (s.u. Maßnahmen zur Qualitätssicherung )
-* ggf. Bereinigung der Rohdaten
+* Kontrolle der Konsistenz und Qualität der Rohdaten
+   * Prüfung, ob es nur eindeutige Patienten-Ids und eindeutige Codes gibt
+   * Prüfung, ob jedem Code nur eine eindeutige Beschreibung zugeordnet ist
+   * Leere Felder ausgeben lassen
+* Maßnahmen zur Qualitätssicherung
+    * ggf. Bereinigung der Rohdaten
 * Anonymisierung
 * ... 
 <br>
 
 **D. Datenanalyse**<br>
 <br>
-Die statistische Analyse erfolgt unter der Verwendung von …<br>
+Die statistische Analyse erfolgt unter der Verwendung von pandas. Pandas ist eine Programmbibliothek zur Verarbeitung und Analyse von Daten in der Programmiersprache Python. Insbesondere enthält sie Datenstrukturen und Operatoren für den Zugriff auf numerische Tabellen und Zeitreihen.<br>
 <br>
-
-**E. Maßnahmen zur Qualitätssicherung**<br>
-<br>
-*Welche Maßnahmen zur Kontrolle der Datenqualität werden angewendet?* <br>
-Die Qualität der Daten wird überprüft auf … mittels …<br>
 
 ### 3.2 Datenspeicherung und Datenzugriff<br>
 Die Rohdaten werden in Google Drive gespeichert.<br>
 <br>
 *Wie werden die Daten und Metadaten **während des Forschungsprozesses** gespeichert und gesichert ?*<br>
 (~~Es wird empfohlen, die Daten an mindestens zwei getrennten Orten zu speichern~~)<br>
-Näheres zur Datensicherheit und dem Schutz von sensiblen Daten während der Forschungsarbeit ist der [Datenschutzfolgeabschätzung] (https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung) zu entnehmen.<br>
+Näheres zur Datensicherheit und dem Schutz von sensiblen Daten während der Forschungsarbeit ist der [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung) zu entnehmen.<br>
 <br>
 
 **A. Datenorganisation inklusive Versionierung**<br>
