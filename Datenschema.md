@@ -12,3 +12,4 @@ Als Faktentabelle wurde die Observations-Tabelle verwendet und mit zusätzlichen
 * patients
 * careplans
 * conditions
+* observations
