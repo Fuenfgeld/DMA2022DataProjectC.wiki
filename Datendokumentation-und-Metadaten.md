@@ -1,11 +1,3 @@
-// TODO
-
-Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und in einem [GitHub Repository](#https://github.com/Fuenfgeld/DMA2022DataProjectC) zur Verfügung gestellt.<br>
-
-- [ ]  Auflistung aller relevanten Methoden, Programme, log-files
-- [ ]  Auflistung der Ergebnisdateien
-- [ ]  Evtl. Erstellung une Beschreibung neuer Daten
-
 ## Einleitung
 
 Die für dieses Projekt verwendete Daten bestehen aus synthetisch erstellen Patientendaten und ihrer zugehörige Gesundheitsakten. Die Daten wurde mit [Syntehic Patient Generation](https://github.com/synthetichealth/synthea) von [SYNTHEA<sup>TM</sup>](https://synthetichealth.github.io/synthea/) erzeugt, dass eine Vielzahl an unterschieldichen Features, wie zum Beispiel: Konfigurierbare Statistiken zu Krankheits-und Demographischen Daten, Export in [HL7 FHIR-Format](https://www.hl7.org/)(Datenaustausch-Standard zwischen Softwaresystem im Gesundheitswesen) und viele weitere, untersützt.
