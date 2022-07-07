@@ -108,4 +108,11 @@ Der Aufbau der Tabellen wurde aus der [SYNTHEA<sup>TM</sup>: CSV-Export](https:/
 | Description | String | true | Description of the condition.
 
 
+## Datenqualität 
+
+Zur Überprüfung der Qualität der Rohdaten für die forgestellte Forschungsfrage werden diese auf folgende Merkmale überprüft:
+
+- Prozentuales Anzahl von Null-Werten im jedem Merkmal
+- Prozentuales Anzahl von Gewichts und BMI Werten für Patieten
+
 <a id="1">[1]</a>  [Daten Disclaimer](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Daten-Disclaimer)
