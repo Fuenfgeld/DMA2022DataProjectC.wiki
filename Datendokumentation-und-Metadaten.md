@@ -1,4 +1,4 @@
-## Verwendete Daten
+## Verwendete Daten [[1]](#1)
 
 Die verwendeten Daten zur Beantwortung der Forschungsfragen liegen im [CSV-Format](https://www.w3.org/TR/tabular-data-primer/) vor. Es wurden vier unterschiedliche Krankheitsbilder betrachtet:
 
@@ -108,3 +108,4 @@ Der Aufbau der Tabellen wurde aus der [SYNTHEA<sup>TM</sup>: CSV-Export](https:/
 | Description | String | true | Description of the condition.
 
 
+<a id="1">[1]</a>  [Daten Disclaimer](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Daten-Disclaimer)
