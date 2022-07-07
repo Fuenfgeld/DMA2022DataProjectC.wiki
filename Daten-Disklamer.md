@@ -1,0 +1,11 @@
+## Einleitung
+
+Die für dieses Projekt verwendete Daten bestehen in wirklichkeit aus synthetisch erstellen Patientendaten und ihrer zugehörige Gesundheitsakten. Die Daten wurde mit [Syntehic Patient Generation](https://github.com/synthetichealth/synthea) von [SYNTHEA<sup>TM</sup>](https://synthetichealth.github.io/synthea/) erzeugt, dass eine Vielzahl an unterschieldichen Features, wie zum Beispiel: Konfigurierbare Statistiken zu Krankheits-und Demographischen Daten, Export in [HL7 FHIR-Format](https://www.hl7.org/)(Datenaustausch-Standard zwischen Softwaresystem im Gesundheitswesen) und viele weitere, untersützt.
+
+## Syntethic Patient Generation
+
+[SYNTHEA<sup>TM</sup>](https://synthetichealth.github.io/synthea/) ist ein synthetischer Patientengenerator, der die Krankengeschichte synthetischer Patienten modelliert. Dabei liegt der Schwerpunkt darauf qualitativ hochwertige, synthetische, realistische, aber nicht echte Patientendaten und zugehörige Gesundheitsakten zu generieren, die alle Aspekte der Gesundheitsversorgung abdecken. Die resultierenden Daten sind dadurch frei von Kosten-, Datenschutz- und Sicherheitsbeschränkungen und können ohne Einschränkung für eine Vielzahl sekundärer Verwendungen in Wissenschaft, Forschung, Industrie und von der Regierung verwendet werden.
+
+Die Erstellung von Daten mit [SYNTHEA<sup>TM</sup>](https://synthetichealth.github.io/synthea/) erweist sich als sehr schlicht und erfordert nur Java 1.8 (select JDK, not JRE install) und eine Konfigurationsdatei zur Angabe des Exportformats. Die Daten werden dann basierend auf sogenannten Modulen, die die einzelnen Statistiken und Kodierungschemata enthalten, erstellt. Die zur Verfügung stehenden Module können in der [Modul-Gallerie](https://github.com/synthetichealth/synthea/wiki/Module-Gallery) heruntergeladen werden.<br>
+Zusätzlich bietet [SYNTHEA<sup>TM</sup>](https://synthetichealth.github.io/synthea/) auch einen Online-Modul-Builder, in dem man die Moduldateien als eine Art Zustandsdiagramm anzeigen, interagieren und bearbeiten kann.
+Somit kann die Datenmenge leicht erweitert und durch eigene Module spezifiziert werden.
