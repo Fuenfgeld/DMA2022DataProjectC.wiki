@@ -16,3 +16,4 @@
 # Fragen
 
 - Passt die Mappingtabelle so wie sie ist?
+- Passen unsere Auswertungen?
