@@ -29,8 +29,8 @@
 
 Name | Rolle | Kontakt|
 |--------|--------|-------- |
-| Niklas Büchner | Forscher, Datenmanager |---| 
-| Lukas Burger |Forscher, Datenmanager| ---|
+| Niklas Büchner | Forscher, Datenmanager | --- | 
+| Lukas Burger |Forscher, Datenmanager| lukas.burger@master-bids.de|
 | Sofia Henninger |Forscher, Datenmanager| sofia.henninger@master-bids.de|
 ***
 
