@@ -51,9 +51,3 @@ Die Abbauprodukte von Fettsäuren fallen zum Beispiel bei Diabetes, hohem Fieber
 (gehören zur Gruppe der Nahrungsfette. Sie dienen dem Körper als Energiereserve und werden bis zu ihrem Gebrauch im Fettgewebe gespeichert. Ein hohes Level an Triglyceriden im Blut zeigt an, dass ein hohes Risiko für Gefäßverkalkung (Arteriosklerose) besteht, < 150 mg/dL)
 * weight-for-length Per age and sex
 
-### patients
-### careplans
-
-* description
-* reason description (diabetes, hypertension, hyperlipidemia, prediabetes)
-
