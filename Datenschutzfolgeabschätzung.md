@@ -63,28 +63,27 @@ Nach Abschluss der Studie erfolgt kein Update und keine weitere Überprüfung de
 ## Schutzmaßnahmen
 **Vergröberung der Daten**<br>
 <br>
-Im ersten Schritt wird die Menge an Rohdaten auf den für die Studie notwendigen Anteil an Daten reduziert. Stammdatenattribute, die für die Analyse notwendig sind und an denen ein Patient identifiziert werden kann, werden vergröbert. Es wird lediglich das Alter eines jeden Patienten und nicht sein genaues Geburts- und Sterbedatum (falls vorhanden) gespeichert.<br>
+Im ersten Schritt wird die Menge an Rohdaten auf den für die Studie notwendigen Anteil an Daten reduziert. Stammdatenattribute, die für die Analyse notwendig sind und an denen ein Patient identifiziert werden kann, werden vergröbert. Es wird lediglich das Alter eines jeden Patienten und nicht sein genaues Geburts- und Sterbedatum (falls vorhanden) gespeichert. So wird die Schwere der Auswirkung, sollte es zu einem Datenverlust (1) oder Datenmissbrauch (2) kommen, minimiert. <br>
 <br>
 **Anonymisierung der Daten**<br>
 <br>
-Die Verarbeitung personenbezogener Daten zu Analysezwecken erfordert zwingend eine Anonymisierung oder Pseudonymisierung sowie eine Verschlüsselung der Zugriffswege: Die primäre Patienteninformation (ID) wird mit Hilfe von Hashfunktionen anonymisiert. Im vorliegenden Anwendungsfall ist keine Rückübertragung der gewonnen Erkenntnisse auf die Patienten notwendig, weshalb auf eine Pseudonymisierung mit Zuordnungstabelle verzichtet werden kann.<br> Durch die Anonymisierung gelten die Daten nicht mehr als personenbezogene Daten und es ist keine Einholung einer Patienteneinwilligung zur Aufbewahrung und/oder Weitergabe der Daten notwendig. AUs diesem Grund wird auch auf eine ethische Prüfung durch eine Ethikkommission verzichtet.<br>
+Die Verarbeitung personenbezogener Daten zu Analysezwecken erfordert zwingend eine Anonymisierung oder Pseudonymisierung: Die primäre Patienteninformation (ID) wird mit Hilfe von Hashfunktionen anonymisiert. Im vorliegenden Anwendungsfall ist keine Rückübertragung der gewonnen Erkenntnisse auf die Patienten notwendig, weshalb auf eine Pseudonymisierung mit Zuordnungstabelle verzichtet werden kann.<br> Durch die Anonymisierung gelten die Daten nicht mehr als personenbezogene Daten und es ist keine Einholung einer Patienteneinwilligung zur Aufbewahrung und/oder Weitergabe der Daten notwendig. Aus diesem Grund wird auch auf eine ethische Prüfung durch eine Ethikkommission verzichtet. Das Risiko von Datenmissbrauch (2) wird durch diese Maßnahme eingedämmt.<br>
 <br>
 **Zugriff**<br>
 <br>
-Die Quelldaten werden nur einem möglichst kleinen Personenkreis zugänglich gemacht, um die Wahrscheinlichkeit von Datenmissbrauch zu verringern. Die Quelldaten werden nur lokal in GitHub gespeichert und können nur von den Projektmitarbeitenden eingesehen und verwendet werden.<br>
+Die Quelldaten werden nur einem möglichst kleinen Personenkreis zugänglich gemacht, um die Wahrscheinlichkeit von Datenmissbrauch zu verringern. Die Quelldaten werden nur lokal in GitHub gespeichert und können nur von den Projektmitarbeitenden eingesehen und verwendet werden. Das Risiko von Datenmissbrauch (2) wird durch diese Maßnahme eingedämmt.<br>
 <br>
 **Speicherung**<br>
 <br>
-Um einen Datenverlust zu vermeiden werden die Roh- und Analysedaten an zwei unabhängigen Orten gespeichert.<br>
+Um einen Datenverlust zu vermeiden werden die Roh- und Analysedaten an zwei unabhängigen Orten gespeichert. Das Risiko eines Datenverlusts (1) wird durch diese Maßnahme reduziert.<br>
 <br>
 **Reproduzierbarkeit**<br>
 <br>
-Damit sichergestellt werden kann, dass die Datensätze nicht verändert wurden, kann eine Checksumme pro Tabellen berechnet werden. Dafür wird pro Zeile ein Hashwert gebildet, der dann über alle Zeilen aufsummiert wird (Checksumme).<br>
-
+Damit sichergestellt werden kann, dass die Datensätze nicht verändert wurden, kann eine Checksumme pro Tabellen berechnet werden. Dafür wird pro Zeile ein Hashwert gebildet, der dann über alle Zeilen aufsummiert wird. Das Risiko einer möglichen Kontaminierung der Quelldaten mittels Schadsoftware (3) wird durch diese Maßnahme eingedämmt.<br>
 
 ***
 
 ## Grad des Risikos laut Risikoanalyse
-Laut [Risikoanalyse](https://www.lda.bayern.de/de/thema_dsfa.html) werden die Risiken (1) Datenverlust, (2) Datenmissbrauch und (3) mögliche Kontaminierung mittels Schadsoftware als geringe Risiken eingestuft. Sowohl die Eintrittswahrscheinlichkeit, als auch die Schwere des möglichen Schadens ist gering. Dadurch ergeben sich laut DSGVO folgende Ausnahmen verschiedener Verpflichtungen, so dass diese Maßnahmen nicht durchgeführt werden müssen:
+Laut [Risikoanalyse](https://www.lda.bayern.de/de/thema_dsfa.html) werden die Restrisiken von Datenverlust (1), Datenmissbrauch (2) und mögliche Kontaminierung mittels Schadsoftware (3) als geringe Risiken eingestuft. Sowohl die Eintrittswahrscheinlichkeit, als auch die Schwere des möglichen Schadens ist gering. Dadurch ergeben sich laut DSGVO folgende Ausnahmen verschiedener Verpflichtungen, so dass diese Maßnahmen nicht durchgeführt werden müssen:
 * Bei einer Datenschutzverletzung ohne Risiko (z. B. harmloser Fehlversand innerhalb einer Organisation) muss die Datenschutzaufsichtsbehörde nicht informiert werden.<br>
 * Ein Verzeichnis der Verarbeitungstätigkeiten ist (unter Berücksichtigung anderer Faktoren wie z. B. unregelmäßige Verarbeitung) bei geringem Risiko nicht zu erstellen.<br>
