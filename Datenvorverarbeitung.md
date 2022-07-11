@@ -1,0 +1,5 @@
+# Vergröberung der Daten 
+
+***
+
+# Anonymisierung
