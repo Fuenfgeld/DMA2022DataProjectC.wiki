@@ -7,3 +7,5 @@
     * [Datenintegrität](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenintegrit%C3%A4t)
     * [Datenschema](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschema)
 * [Disclaimer](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Daten-Disclaimer)
+* ETL-Prozess
+    * [Mappingtabellen](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Mappingtabellen)
