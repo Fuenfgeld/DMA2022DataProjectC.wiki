@@ -10,13 +10,17 @@ Die Daten werden auf github und Google-Drive gehostet und werden in der Cloud ge
 
 ### Vollständigkeit
 * Berechung der relativen Häufigkeit von Null-Werte pro Merkmal. 
+
 ### Eindeutigkeit
 * Überprüfung der UID-Personen auf eindeutigkeit.
 * Überprüfung der Fremdschlüssel-Relationen in Observation & Careplans 
+
 ### Aktualität
-* Erstellung & Speicherung eines SHA-2 Hash für die jeweiligen Datenquellen.
+* Für alle ursprunglichen Daten wird ein MD5-Hash erzeugt und im ETL-Prozess ausgewertet. Im Rahmen des Durchlauflogs dokumentieren wir hiermit, ob die in der Analyse genutzten Daten mit den erwarteten Daten übereinstimmen.
+
 ### Historisierung
 * Speicherung von zusätzlicher Lade-Daten/Änderungs-Daten mit timestamp.
+
 ### Widerspruchsfreiheit
 * Kontrollieren jedes einzelne Datenelements auf seine Korrektheit d.h. wurde gültige Werte(siehe [hier](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschema)) eingetragen, ggf. mit Lookup Tabellen z.B. für Koodierungssysteme. 
 
