@@ -23,9 +23,6 @@
 |Datum der Erstellung/Änderung DMP, Version|<dd-mmm-yyyy, Version 1.0>|
 ***
 ## 2. Verantwortlichkeiten
-*Wer (z. B. Rolle, Position und Institution) wird für die Datenverwaltung verantwortlich sein (d. h. der Datenverwalter)?*<br>
-*Welche Ressourcen (z. B. finanziell und zeitlich) werden für das Datenmanagement und die Sicherstellung, dass die Daten FAIR (Findable, Accessible, Interoperable, Re-usable) sind?*<br>
-<br>
 
 Name | Rolle | Kontakt|
 |--------|--------|-------- |
@@ -39,50 +36,20 @@ Name | Rolle | Kontakt|
 ### 3.1 Datenerhebung(Daten generieren und bearbeiten)
 **A. Beschreibung der Forschungsdaten** <br>
 <br>
-*Wie werden neue Daten erhoben oder erstellt und/oder wie werden vorhandene Daten wiederverwendet?*<br>
 Es erfolgt eine Sekundäranalyse auf bereits existierenden Datenbeständen. Die Daten werden von einem einzigen Krankenhaus zur Verfügung gestellt. Das Krankenhaus sammelt Daten gruppiert nach Erkrankung in identisch aufgebauten Tabellen. Die Konsistenz der Datenbereitstellung je Krankheit erleichtert die Auswertung, über unterschiedliche Krankheiten hinweg, enorm.<br>
 <br>
-*Welche Daten (z.B. Art, Format und Umfang) werden gesammelt oder produziert?*<br>
-Die numerischen Daten werden uns im *csv*-Format zur Verfügung gestellt. Dabei gibt es je nach Datei 400 - 250.000 Zeilen. In den Daten befinden sich keine Freitext-Angaben. Alles wurde mit kontrolliertem Vokabular beschrieben. Jede Beschreibung ist einem eindeutigen Code zugeordnet.
+Die numerischen Daten werden im *csv*-Format zur Verfügung gestellt. Dabei gibt es je nach Datei 400 - 250.000 Zeilen. In den Daten befinden sich keine Freitext-Angaben. Alles wurde mit kontrolliertem Vokabular beschrieben. Jede Beschreibung ist einem eindeutigen Code zugeordnet.
 <br>
-Die einzelnen *csv*-Dateien pro Krankheitsbild sind gemeinsam in einem Ordner abgelegt. Die Ordnerstruktur sieht folgendermaßen aus:
-
-/data/
-├── allergy<br>
-│   ├── careplans.csv<br>
-│   ├── conditions.csv<br>
-│   ├── observations.csv<br>
-│   └── patients.csv<br>
-├── asthma<br>
-│   ├── careplans.csv<br>
-│   ├── conditions.csv<br>
-│   ├── observations.csv<br>
-│   └── patients.csv<br>
-├── gallstones<br>
-│   ├── careplans.csv<br>
-│   ├── conditions.csv<br>
-│   ├── observations.csv<br>
-│   └── patients.csv<br>
-├── hypertension<br>
-│   ├── careplans.csv<br>
-│   ├── conditions.csv<br>
-│   ├── observations.csv<br>
-│   └── patients.csv<br>
-├── others<br>
-│   ├── careplans.csv<br>
-│   ├── conditions.csv<br>
-│   ├── observations.csv<br>
-│   └── patients.csv<br>
-
-
-Der Aufbau der Daten wird unter dem Punkt [Datendokumentation und Metadaten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datendokumentation-und-Metadaten) genauer beschrieben.
+Die einzelnen *csv*-Dateien pro Krankheitsbild sind gemeinsam in einem Ordner abgelegt.<br>
+Der Aufbau der Quelldaten wird unter dem Punkt [Datenaufbau](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datendokumentation-und-Metadaten#datenaufbau) genauer beschrieben.
 <br>
 
 **B. Metadaten**<br>
 <br>
-*Welche Metadaten und Dokumentationen (zum Beispiel die Methodik der Datenerhebung und die Art der Organisation der Daten) werden die Daten begleiten?*<br><br>
-*Geben Sie an, welche Metadaten bereitgestellt werden sollen, um anderen dabei helfen, die Daten zu identifizieren und zu finden. Geben Sie an, welche Metadatenstandards (zum Beispiel zum Beispiel DDI, TEI, EML, MARC, CMDI) verwendet werden. Verwenden Sie gemeinschaftliche Metadatenstandards, wenn
-diese vorhanden sind.*<br>
+Die Dokumentation der Metadaten zu jedem Attribut der Quelltabellen sind unter [Datenaufbau](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datendokumentation-und-Metadaten#datenaufbau) in der Spalte *Descriptions* zu finden.<br>
+Es wurden folgende Metadatenstandards verwendet: 
+- [SNOMED-CT](https://www.snomed.org/)
+- [LOINC](https://loinc.org/)<br>
 <br>
 
 **C. Verarbeitungsschritte der Rohdaten**<br>
@@ -90,19 +57,18 @@ diese vorhanden sind.*<br>
 Die Datenverarbeitung erfolgt unter der Verwendung eines Systems zur Versionskontrolle: Git. 
 Die Rohdatenverarbeitung durchläuft folgende Verarbeitungsschritte:
 * Laden der *.csv-Quelldaten in eine SQLite3 Datenbank
-* Kontrolle der Konsistenz und Qualität der Rohdaten
-   * Prüfung, ob es nur eindeutige Patienten-Ids und eindeutige Codes gibt
-   * Prüfung, ob jedem Code nur eine eindeutige Beschreibung zugeordnet ist
-   * Leere Felder ausgeben lassen
+* Kontrolle der Konsistenz und [Qualität](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenqualit%C3%A4t) der Rohdaten
 * Maßnahmen zur Qualitätssicherung
-    * ggf. Bereinigung der Rohdaten
+* Vergröberung
 * Anonymisierung
-* ... 
+* Transformation
+* Analyse
 <br>
 
 **D. Datenanalyse**<br>
 <br>
 Die statistische Analyse erfolgt unter der Verwendung von pandas. Pandas ist eine Programmbibliothek zur Verarbeitung und Analyse von Daten in der Programmiersprache Python. Insbesondere enthält sie Datenstrukturen und Operatoren für den Zugriff auf numerische Tabellen und Zeitreihen.<br>
+**Seaborn**
 <br>
 
 ### 3.2 Datenspeicherung und Datenzugriff<br>
