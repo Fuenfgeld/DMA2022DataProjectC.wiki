@@ -63,7 +63,7 @@ Nach Abschluss der Studie erfolgt kein Update und keine weitere Überprüfung de
 ## Schutzmaßnahmen
 **Vergröberung der Daten**<br>
 <br>
-Im ersten Schritt wird die Menge an Rohdaten auf den für die Studie notwendigen Anteil an Daten reduziert. Stammdatenattribute, die für die Analyse notwendig sind und an denen ein Patient identifiziert werden kann, werden vergröbert. Es wird lediglich das Alter eines jeden Patienten und nicht sein genaues Geburts- und Sterbedatum (falls vorhanden) gespeichert. So wird die Schwere der Auswirkung, sollte es zu einem Datenverlust (1) oder Datenmissbrauch (2) kommen, minimiert. <br>
+Im ersten Schritt wird die Menge an Rohdaten auf den für die Studie notwendigen Anteil an Daten reduziert. Stammdatenattribute, die für die Analyse notwendig sind und an denen ein Patient identifiziert werden kann, werden vergröbert. Genaueres siehe unter [Datenvorverarbeitung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#vergr%C3%B6berung-der-daten). So wird die Schwere der Auswirkung, sollte es zu einem Datenverlust (1) oder Datenmissbrauch (2) kommen, minimiert. <br>
 <br>
 **Anonymisierung der Daten**<br>
 <br>
