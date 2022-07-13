@@ -68,32 +68,25 @@ Die Rohdatenverarbeitung durchläuft folgende Verarbeitungsschritte:
 **D. Datenanalyse**<br>
 <br>
 Die statistische Analyse erfolgt unter der Verwendung von pandas. Pandas ist eine Programmbibliothek zur Verarbeitung und Analyse von Daten in der Programmiersprache Python. Insbesondere enthält sie Datenstrukturen und Operatoren für den Zugriff auf numerische Tabellen und Zeitreihen.<br>
-**Seaborn**
+Ebenso wird die Bibliothek seaborn zu Analysezwecke herangezogen. Seaborn ist eine Python-Datenvisualisierungsbibliothek, die auf matplotlib basiert. Sie bietet eine High-Level-Schnittstelle zum Zeichnen attraktiver und informativer statistischer Grafiken.<br>
 <br>
 
 ### 3.2 Datenspeicherung und Datenzugriff<br>
-Die Rohdaten werden in Google Drive gespeichert.<br>
-<br>
-*Wie werden die Daten und Metadaten **während des Forschungsprozesses** gespeichert und gesichert ?*<br>
-(~~Es wird empfohlen, die Daten an mindestens zwei getrennten Orten zu speichern~~)<br>
+Die Rohdaten werden in Google Drive und in diesem GitHub Repository gespeichert.<br>
 Näheres zur Datensicherheit und dem Schutz von sensiblen Daten während der Forschungsarbeit ist der [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung) zu entnehmen.<br>
 <br>
 
 **A. Datenorganisation inklusive Versionierung**<br>
-Die Rohdaten sind zunächst als **.csv*-Dateien innerhalb von Google Drive in einem geteilten Ordner abgelegt - nur die Teilnehmer des Moduls "Datenarchivierung und Management in der Forschung" haben Zugriff. Die **.csv*-Dateien werden mit Hilfe von Google Colab in eine Datenbank eingelesen und können dort mittles SQL-Operationen transformiert werden. Zugriff hierauf haben die o.g. [Mitglieder](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan#2-verantwortlichkeiten) sowie der Dozent. Nach Durchführung der ETL-Strecke mit Python wird das erzeugte Data-Warehouse (DWH) in einem öffentlich zugänglichen Google Drive Ordner abgelegt.<br>
+Die Rohdaten sind zunächst als **.csv*-Dateien innerhalb von Google Drive abgelegt - nur die o.g. [Mitglieder](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan#2-verantwortlichkeiten) dieses Projekts haben Zugriff. Die **.csv*-Dateien werden mit Hilfe von pandas in eine SQLite Datenbank eingelesen und können dort mittles SQL-Operationen transformiert werden. Zugriff hierauf haben die [Projektmitglieder](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan#2-verantwortlichkeiten). Nach Durchführung der ETL-Strecke wird das erzeugte Data-Warehouse (DWH) in diesem GitHub Repository abgelegt und ist für jeden öffentlich zugänglichen.<br>
 <br>
 Die Ordnerstruktur ist hierarchisch klar organisiert. Dateien sind eindeutig identifizierbar und versioniert.<br>
 Die Daten mit den Formaten *.csv* werden über *.ipynb*, *.py* und *.sql* transformiert und als *.db* aufbewahrt und verfügbar gemacht.
 
 **B. Datenerhaltung (inkl. Speicherung und Backup)**<br>
-Speicherung und Backup werden während der Projektlaufzeit durch den Studienleiter/Projektleiter ~~in Kooperation mit dem HLZ~~ sichergestellt.<br>
-Das Backup erfolgt *1mal* wöchentlich.
+Speicherung und Backup werden während der Projektlaufzeit durch die Verwendung eines Systems zur Versionskontrolle (Git) sichergestellt.<br>
 
 **C. Zugriffssicherheit** <br>
-*Welche Methoden oder Software-Tools werden für den Zugang zu den Daten und Nutzung der Daten gebraucht?*<br>
-*Wie wird die Anwendung eines eindeutigen und dauerhaften Identifikators (z.B. ein Digital Object Identifier (DOI)) für jeden Datensatz sichergestellt werden?*<br>
-*Wer hat während der Forschung Zugang zu den Daten?*
-Während der Forschung haben ausschließlich die Projektmitarbeiter Zugriff zu den Daten. <br>
+Während der Forschung haben ausschließlich die Projektmitarbeiter Zugriff zu den Daten. Anhand der für jede Tabelle gebildeten Hashsumme als Identifikator kann überprüft werden, ob es sich bei der vorliegende Tabelle um die Original-Quelltabelle handelt.<br>
 Da mit personenbezogenen Daten gearbeitet wird, müssen die in diesem Zusammenhang geltenden Rechtsvorschriften eingehalten werden. Genaueres zu diesem Thema wird in der [Datenschutzfolgeabschätzung] (https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung) beschrieben.<br>
 
 ### 3.3 Datendokumentation und Metadaten erstellen<br>
@@ -106,4 +99,4 @@ Alle Daten werden verfügbar gemacht. Sensible Daten, wie die **.csv-Quelldaten*
 Die öffentlichen Daten sind als [Datenbankdatei](#) in einem öffentlichen Google Drive Ordner abgelegt.<br>
 
 **B. Langzeitarchivierung**<br>
-Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über einen öffentlich zugänglichen Google Drive Ordner, sowie über das GitHub Repository [Fuenfgeld/DMA2022DataProjectC](#https://github.com/Fuenfgeld/DMA2022DataProjectC).
+Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über dieses GitHub Repository [Fuenfgeld/DMA2022DataProjectC](#https://github.com/Fuenfgeld/DMA2022DataProjectC).
