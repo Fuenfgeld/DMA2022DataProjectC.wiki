@@ -87,11 +87,10 @@ Speicherung und Backup werden während der Projektlaufzeit durch die Verwendung 
 
 **C. Zugriffssicherheit** <br>
 Während der Forschung haben ausschließlich die Projektmitarbeiter Zugriff zu den Daten. Anhand der für jede Tabelle gebildeten Hashsumme als Identifikator kann überprüft werden, ob es sich bei der vorliegende Tabelle um die Original-Quelltabelle handelt.<br>
-Da mit personenbezogenen Daten gearbeitet wird, müssen die in diesem Zusammenhang geltenden Rechtsvorschriften eingehalten werden. Genaueres zu diesem Thema wird in der [Datenschutzfolgeabschätzung] (https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung) beschrieben.<br>
+Da mit personenbezogenen Daten gearbeitet wird, müssen die in diesem Zusammenhang geltenden Rechtsvorschriften eingehalten werden. Genaueres zu diesem Thema wird in der [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung) beschrieben.<br>
 
 ### 3.3 Datendokumentation und Metadaten erstellen<br>
-Die Datendokumentation erfolgt in dem GitHub Repository [DMA2022DataProjectC](https://github.com/Fuenfgeld/DMA2022DataProjectC)
-in folgendem [Abschnitt](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datendokumentation-und-Metadaten)
+Die Datendokumentation erfolgt in diesem GitHub Repository unter [Datendokumentation](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datendokumentation-und-Metadaten).
 
 ### 3.4 Data Sharing
 **A. Publikation, Verfügbarmachung der Daten**<br>
