@@ -75,7 +75,7 @@ Die Quelldaten werden nur einem möglichst kleinen Personenkreis zugänglich gem
 <br>
 **Speicherung**<br>
 <br>
-Um einen Datenverlust zu vermeiden werden die Roh- und Analysedaten an zwei unabhängigen Orten gespeichert. Das Risiko eines Datenverlusts (1) wird durch diese Maßnahme reduziert. Die zusätzliche Speicherung der Daten befindet sich in der GoogleCloud und ist unter der Beachtung von *Zugriffrechte* nur intern des Projektesteams erreichbar. <br>
+Um einen Datenverlust zu vermeiden werden die Roh- und Analysedaten an zwei unabhängigen Orten gespeichert. Das Risiko eines Datenverlusts (1) wird durch diese Maßnahme reduziert. Die zusätzliche Speicherung der Daten befindet sich in der Google Drive und ist unter der Beachtung von *Zugriffrechte* nur intern des Projektesteams erreichbar. <br>
 <br>
 **Reproduzierbarkeit**<br>
 <br>
