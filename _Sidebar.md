@@ -11,5 +11,5 @@
 * ETL-Prozess
     * [Datenvorverarbeitung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung)
     * [Mappingtabellen](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Mappingtabellen)
-    * [Datenschema](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschema)
+    * [Sternschema](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschema)
  
