@@ -1,4 +1,4 @@
-* [Inhaltsverzeichnis](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Inhaltsverzeichnis)
+* [Übersicht GitHub Repository](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/%C3%9Cbersicht-GitHub-Repository)
 * [Home](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki)
 * [Systemumgebung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Systemumgebung)
 * [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan)
