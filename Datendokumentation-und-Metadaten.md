@@ -23,12 +23,6 @@ patients.csv | Demografische Patientendaten.
 </body>
 </html>
 
-<br>
-Die Daten machen folgende Entwicklung durch:
-
-![Schema](https://github.com/Fuenfgeld/DMA2022DataProjectC/blob/main/images/mapping_table.png)
-
-
 
 ## Datenaufbau
 
