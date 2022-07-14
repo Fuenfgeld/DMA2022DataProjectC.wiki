@@ -3,7 +3,6 @@
 * [Systemumgebung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Systemumgebung)
 * [Datenmanagementplan](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan)
     * [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung)
-    * [Datenintegrität](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenintegrit%C3%A4t)
 * Quelldaten
     * [Beschreibung der Quelldaten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datendokumentation-und-Metadaten)
     * [Datenqualität](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenqualit%C3%A4t)
@@ -12,4 +11,5 @@
     * [Datenvorverarbeitung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung)
     * [Mappingtabellen](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Mappingtabellen)
     * [Sternschema](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschema)
+    * [Datenintegrität](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenintegrit%C3%A4t)
 * [Analyse](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Analyse)
