@@ -15,10 +15,10 @@ Paul holt sich ein Expertenteam für Datenverarbeitung mit ins Boot.“
 _**Roter Faden**: 
 Datenmanagementplan (Projektplan)_
 
-_1. Logging Konzept vorstellen_
-_2. Unit Tests für die Pipeline_
-_(3. Reproduzierbarkeit?)_
-_(4. Release Management?)_
+_1. Logging Konzept vorstellen_<br>
+_2. Tests für die Pipeline_<br>
+_(3. Reproduzierbarkeit?)_<br>
+_(4. Release Management?)_<br>
 
  „Das Datenmanagement-Team hilft Paul den ETL-Prozess seinen Vorstellungen entsprechen umzusetzen. Anschließend kann sich Paul seinen Analysen widmen.“
 
@@ -29,7 +29,9 @@ _Um das Ganze abzurunden eine Grafik zur Auswertung der Forschungsfrage zeigen._
 
 "Paul ist mit seiner Arbeit sehr zufrieden. Das kann er guten Gewissens morgen seinem Vorgesetzten präsentieren. Gute Nacht"
 
+***
 
+### Ergänzungen
 Begründungen für Logging & Datenvalidierung in der Pipeline:
 - Nachvollziehbarkeit
 - Pipeline ist transparent, man kann genau sehen was funktioniert hat und was nicht.
