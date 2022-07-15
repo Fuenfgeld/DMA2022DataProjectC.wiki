@@ -49,7 +49,13 @@ _**Reproduzierbarkeit & Nachvollziehbarkeit**_<br>
 
 
 ### _2. Tests für die Pipeline_<br>
+_Wir erstellen alle unsere Analysen & ETL-Schritte als einzelne Funktionen denen wir die Datenbank als Parameter übergeben. Damit können wir dann für die Unit-Tests präparierte Testdatenbanken erstellen und den Funktionen übergeben._<br>
+_Dann würde ich ein Testorchestrator (oder wie auch immer wir die Klasse nennen wollen) erstellen, der dann alle Tests ausführt und sicherstellt, dass die Pipeline funktioniert. Dieser hat dann auch die Verantwortung die Ergebnisse der Tests zu loggen._
+
 ### _3. Release Management_<br>
+_Wir sehen erstmal jeden Commit als einzelnes Release. Dann würde ich eine Pipeline bauen, die den ganzen ausführbaren Code in eine ZIP-Datei packt und als Artefakte zu GitHub als Release hochlädt._<br>
+_Zusätzlich dazu würde ich vorschlagen, dass wir noch einen Ordner erstellen, in den unser Notebook Daten schreiben kann, den wir dann auch als "Auswertungsergebnis" auf GitHub zu dem Release hinzufügt._<br>
+
 
 „Lena hilft Paul den ETL-Prozess seinen Vorstellungen entsprechen umzusetzen. Anschließend kann sich Paul seinen Analysen widmen.“
 
