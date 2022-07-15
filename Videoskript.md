@@ -15,10 +15,10 @@ Paul holt sich ein Expertenteam für Datenverarbeitung mit ins Boot.“
 _**Roter Faden**: 
 Datenmanagementplan (Projektplan)_
 
-_1. Logging Konzept vorstellen_<br>
+_Hauptaugenmerk: **Reproduzierbarkeit & Nachvollziehbarkeit**_<br>
+_1. Logging Konzept_<br>
 _2. Tests für die Pipeline_<br>
-_(3. Reproduzierbarkeit?)_<br>
-_(4. Release Management?)_<br>
+_3. Release Management_<br>
 
  „Das Datenmanagement-Team hilft Paul den ETL-Prozess seinen Vorstellungen entsprechen umzusetzen. Anschließend kann sich Paul seinen Analysen widmen.“
 
