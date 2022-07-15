@@ -54,7 +54,7 @@ Alternativ könnte Schadsoftware die Daten unbrauchbar machen.
 <br>
 
 ### Weitere Risiken
-Nach Abschluss der Studie erfolgt kein Update und keine weitere Überprüfung der hier dokumentierten Codes. Für eine korrekte Ausführung der Analyse sind bestimmte Softwarebibliotheken von Nöten. Zugrundeliegende Infrastrukturdienste wie Google Drive, Google Colab oder GitHub können vom Betreiber eingestellt werden. Für mögliche Kontamination mit Malware oder Schadsoftware kann keine Haftung übernommen werden. Die Ausführung der Codes erfolgt auf eigenes Risiko.
+Nach Abschluss der Studie erfolgt kein Update und keine weitere Überprüfung der hier dokumentierten Codes. Für eine korrekte Ausführung der Analyse sind bestimmte Softwarebibliotheken von Nöten. Zugrundeliegende Infrastrukturdienste wie GitHub oder Google Drive können vom Betreiber eingestellt werden. Für mögliche Kontamination mit Malware oder Schadsoftware kann keine Haftung übernommen werden. Die Ausführung der Codes erfolgt auf eigenes Risiko.
 <br>
 
 
