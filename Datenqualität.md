@@ -33,7 +33,7 @@ Zur Überprüfung der Qualität der Rohdaten für die vorgestellte Forschungsfra
 * Found 20608 duplicate-values in *observations*.
 * Found 0 duplicate-values in *patients*.
 
-⟹ Es wurde 20608 Duplikate in der *observation*-Datei gefunden. Dies liegt daran, dass Patienten mehrmals die gleiche Beobachtung kodiert bekommen haben. Das ist für das weitere Vorgehen nicht relevant.
+⟹ Es wurde 20608 Duplikate in der *observation*-Datei gefunden. Dies liegt daran, dass Patienten mehrmals die gleiche Beobachtung kodiert bekommen haben und ist somit für unsere Forschungsfrage nicht relevant.
 
 ### Prozentualer Anteil an Gewichts- und BMI-Werten im Datensatz
 
