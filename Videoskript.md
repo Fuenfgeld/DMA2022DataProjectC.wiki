@@ -34,11 +34,15 @@ _**Reproduzierbarkeit & Nachvollziehbarkeit**_<br>
 
 **_Automatisiertes Protokollieren von System- und Prozessmeldungen_**<br>
 
-"Alles was während des ETL-Prozess passiert, soll protokolliert werden. Dafür wird ein Logger Objekt angelegt, welches bei jedem Transformationsschritt einen Status, die Dauer und eine Beschreibung speichert. Als Status wird abgespeichert um welchen Schritt es sich handelt. Die Dauer gibt an wie viel Zeit der ETL-Schritt in Anspruch genommen hat und die Beschreibung, ob der Schritt erfolgreich war oder nicht. Zusätzlich loggen wir wichtige Metriken (z.B. wie viel Datensätze Input und Output eines Schrittes waren). Das kann z.B. so aussehen. "<br>
+* wichtige Metriken zum Datensatz tracken
+* Fehler, z.B. ob die Datenbank-Verbindung erfolgreich aufgebaut werden konnte
+* Zeit
+
+"Alles was während des ETL-Prozess passiert, soll protokolliert werden. Dafür wird ein Logger Objekt angelegt, welches bei jedem Transformationsschritt einen Status, die Dauer und eine Beschreibung speichert. Als Status wird abgespeichert um welchen Schritt es sich handelt. Die Dauer gibt an wie viel Zeit der ETL-Schritt in Anspruch genommen hat und die Beschreibung, ~ob der Schritt erfolgreich war oder nicht~. Zusätzlich loggen wir wichtige Metriken (z.B. wie viel Datensätze Input und Output eines Schrittes waren). Das kann z.B. so aussehen. "<br>
 <br>
 "Die Klasse Logger wird extern in einem Python-Skript definiert. Und hat folgende Attribute und Methoden...(TBD)"<br>
 
-**_Aufzeichnung wird in einer Logdatei gespeichert_**<br>
+**_Aufzeichnung wird in einer Logdatei gespeichert._**<br>
 
 "Die Analysen, die wir fahren, werden alle in Funktionen ausgelagert, die dem Logger-Objekt als Parameter übergeben werden. Am Ende werten wir alle Timings aus und schreiben sie in eine Logdatei. Falls eine Analyse einen Fehler wirft, sollte die Funktion eine Exception werfen, die wir dann von außen fangen und auch loggen können."<br>
 
@@ -49,12 +53,14 @@ _**Reproduzierbarkeit & Nachvollziehbarkeit**_<br>
 
 
 ### _2. Tests für die Pipeline_<br>
-_Wir erstellen alle unsere Analysen & ETL-Schritte als einzelne Funktionen denen wir die Datenbank als Parameter übergeben. Damit können wir dann für die Unit-Tests präparierte Testdatenbanken erstellen und den Funktionen übergeben._<br>
+_Wir erstellen alle unsere Analysen & ETL-Schritte als einzelne Funktionen denen wir die Datenbank als Parameter übergeben. Damit können wir dann für die Tests präparierte Testdatenbanken erstellen und den Funktionen übergeben._<br>
 _Dann würde ich ein Testorchestrator (oder wie auch immer wir die Klasse nennen wollen) erstellen, der dann alle Tests ausführt und sicherstellt, dass die Pipeline funktioniert. Dieser hat dann auch die Verantwortung die Ergebnisse der Tests zu loggen._
 
 ### _3. Release Management_<br>
 _Wir sehen erstmal jeden Commit als einzelnes Release. Dann würde ich eine Pipeline bauen, die den ganzen ausführbaren Code in eine ZIP-Datei packt und als Artefakte zu GitHub als Release hochlädt._<br>
 _Zusätzlich dazu würde ich vorschlagen, dass wir noch einen Ordner erstellen, in den unser Notebook Daten schreiben kann, den wir dann auch als "Auswertungsergebnis" auf GitHub zu dem Release hinzufügt._<br>
+<br>
+_Wir immer nur ein Release erzeugt, wenn die CI erfolgreich durchgelaufen ist??_
 
 
 „Lena hilft Paul den ETL-Prozess seinen Vorstellungen entsprechen umzusetzen. Anschließend kann sich Paul seinen Analysen widmen.“
