@@ -1,39 +1,42 @@
 ## Forschungsfrage
 
-Inwiefern korreliert Übergewicht mit unterschiedlichen Erkrankungen? Sind also Menschen mit Übergewicht häufiger an bestimmten Krankheiten erkranken?
+Inwiefern korreliert Übergewicht mit unterschiedlichen Erkrankungen? Sind also Menschen mit Übergewicht häufiger an bestimmten Krankheiten erkrankt?
 
 ## Explorative Analyse der Daten
 
 TBD
 
-## Benatwortung der Forschungsfrage
+## Beantwortung der Forschungsfrage
 
 ### Verteilung der Krankheiten
 
-Zu beantwortung der Forschungsfrage haben wir uns ersteinmal einen Überblick über die Verteilung der Krankheiten in dem Datensatz mit Hilfe eines [Pie-Diagramms](https://matplotlib.org/stable/gallery/pie_and_polar_charts/pie_features.html) erstellt:
+Zu Beantwortung der Forschungsfrage haben wir uns erst einmal einen Überblick über die Verteilung der Krankheiten in dem Datensatz mit Hilfe eines [Kuchen-Diagramms](https://matplotlib.org/stable/gallery/pie_and_polar_charts/pie_features.html) verschafft:
 
 ![disease_distribution](https://github.com/Fuenfgeld/DMA2022DataProjectC/blob/main/images/disease_distribution.png)
 
-Dabei haben wir nur die Top 10 häufigsten vorkommenden Krankheitbilder betrachtet um eine Bessere übersicht über die Daten und der Auswertung beizubehalten. Aus dem Graph wird ersichtlich, dass fast 1/4 der codierten Krankheiten auf [Viral sinusitis](https://ada.com/de/conditions/bacterial-sinusitis/) zurückführen ist. Jedoch sind auch Krankheiten wie [Hypterension](https://www.who.int/news-room/fact-sheets/detail/hypertension) und [Prediabetes](https://en.wikipedia.org/wiki/Prediabetes) unter den Top 5 häuftigesten Krankheiten, welche schon in anderen Studien ein Zusammenhang mit Übergewicht gezeigt wurde [[1]](#1),[[2]](#2).
+Für eine bessere Übersicht haben wir die Top 10 am häufigsten im Datensatz vorkommenden Krankheiten betrachtet. Aus dem Diagramm wird ersichtlich, dass fast 1/4 der kodierten Krankheiten auf [viral sinusitis](https://ada.com/de/conditions/bacterial-sinusitis/) (eine Virusinfektion der Nebenhöhle) zurückführen ist. Jedoch sind auch Krankheiten wie [Hypertension](https://www.who.int/news-room/fact-sheets/detail/hypertension) (Bluthochdruck) und [Prediabetes](https://en.wikipedia.org/wiki/Prediabetes) (Vorstadium des Diabetes mellitus) unter den Top 5 häufigsten Krankheiten, bei denen schon in anderen Studien ein Zusammenhang mit Übergewicht festgestellt wurde [[1]](#1),[[2]](#2).
 
-### Assoziation zwischen BMI-Werten und der Krankheiten
+### Assoziation zwischen BMI-Werten und den Krankheiten
 
-Um einen Zusammenhang zwischen den Übergewicht und den Krankheiten zu finden, mussten wir ersteimal Übergewicht definieren. Hierzu haben wir uns anhand der BMI-Wertes an folgenden [Kennzahlen](https://de.wikipedia.org/wiki/Body-Mass-Index) orrientiert und den Daten ihre zugehörige Klasse zugeordnet:
+#### Definition Übergewicht
+Um einen Zusammenhang zwischen Übergewicht und den Krankheiten zu finden, müssen wir zu Beginn den Begriff Übergewicht definieren. Hierzu haben wir uns anhand der BMI-Werte an folgenden [Kennzahlen](https://de.wikipedia.org/wiki/Body-Mass-Index) orientiert und den Daten ihre zugehörige Klasse zugeordnet:
 
-Klasse | BMI-Wert
--- | --
-underweight| < 18
-normal| >= 18 & < 25
-overweight | >=25 & < 30
-obese | >=30
+|BMI-Wert | Klasse 
+|-- | -- |
+|< 18 | untergewichtig
+|>= 18 & < 25 | normalgewichtig
+|>=25 & < 30 | übergewichtig
+|>=30 | adipös (fettleibig)
 
-Anschließend haben wir uns die Verteilung der BMI-Werte zu den Top 5 Krankheiten veranschaulicht. Dazu haben wir ersteinmal [Box-Plots](https://de.wikipedia.org/wiki/Box-Plot) und zusätzliche [Verteilungsfunktion](https://de.wikipedia.org/wiki/Verteilungsfunktion) erstellt. 
+#### Korrelation
+Anschließend haben wir uns die Verteilung der BMI-Werte zu den Top 10 Krankheiten veranschaulicht.<br>
+Dazu haben wir [Box-Plots](https://de.wikipedia.org/wiki/Box-Plot) und [Verteilungsfunktionen](https://de.wikipedia.org/wiki/Verteilungsfunktion) erstellt. 
 
 ![bmi_disease_distribution](https://github.com/Fuenfgeld/DMA2022DataProjectC/blob/main/images/distribution.png)
 
-Am Boxplot lässt sich nun gut erkennen, dass die meisten Patienten zu Zeitpunkt der jeweiligen Krankheit mindestens an Übergewicht ( BMI > 25) oder sogar bei [Hypterension](https://www.who.int/news-room/fact-sheets/detail/hypertension) & [Prediabetes](https://en.wikipedia.org/wiki/Prediabetes) Richtung der Kategorie *obese* gehen. In der Verteilungsfunktion lässt die relative Haufigkeit der Kranheiten gut veranschaulichen: Nimmt man zum Beispiel den BMI-Wert von ~ 28 sind bei den Krankheiten [Hypterension](https://www.who.int/news-room/fact-sheets/detail/hypertension) & [Prediabetes](https://en.wikipedia.org/wiki/Prediabetes) nur ca. 5% der Datenpunkte mit einen BMI-Wert <= 28, während es bei den anderen Krankheiten bei dem selben Wert schon ca. ~ 30 % beschrieben werden. 
+Am Boxplot lässt sich nun gut erkennen, dass die meisten Patienten zum Zeitpunkt der Erkrankung mindestens an Übergewicht leiden ( BMI > 25) oder bei [Hypterension](https://www.who.int/news-room/fact-sheets/detail/hypertension) und [Prediabetes](https://en.wikipedia.org/wiki/Prediabetes) sogar Richtung Fettleibigkeit gehen. In der Verteilungsfunktion lässt sich die relative Häufigkeit der Anzahl Erkrankten pro BMI-Wert gut veranschaulichen: Nimmt man zum Beispiel den BMI-Wert von ~ 28 sind bei den Krankheiten [Hypterension](https://www.who.int/news-room/fact-sheets/detail/hypertension) & [Prediabetes](https://en.wikipedia.org/wiki/Prediabetes) nur ca. 5% der Datenpunkte mit einen BMI-Wert <= 28, während es bei den anderen Krankheiten bei dem selben Wert schon ca. ~ 30 % beschrieben werden. 
 
-Daraus lässt sich schließen, dass ein stärkes Übergewicht (größerer BMI-Wert) zur eine höhere Wahrscheinlichkeit für die Krankheiten [Hypterension](https://www.who.int/news-room/fact-sheets/detail/hypertension) & [Prediabetes](https://en.wikipedia.org/wiki/Prediabetes) führt.
+Daraus lässt sich schließen, dass Menschen mit Übergewicht (größerer BMI-Wert) häufiger an den Krankheiten [Hypterension](https://www.who.int/news-room/fact-sheets/detail/hypertension) und [Prediabetes](https://en.wikipedia.org/wiki/Prediabetes) erkranken.
 
 ### 
 
