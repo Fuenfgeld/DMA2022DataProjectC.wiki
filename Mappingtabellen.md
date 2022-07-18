@@ -2,9 +2,6 @@
 Spaltenname | Datentyp | Beschreibung | Name Quelltabelle | Spaltenname Quelltabelle
 -- | -- | -- | -- | -- |
 ID | STRING | Primary Key. Unique Identifier of the patient. | patients | ID |
-RACE | STRING | Description of the patient's primary race. | patients  | RACE |
-ETHNICITY | STRING | Description of the patient's primary ethnicity. | patients  | ETHNICITY |
-GENDER | STRING | Gender. M is male, F is female. | patients  | GENDER |
 AGE | INT64 | Patients age in years. | patients | Calculation: (DEATHDATE or TODAY) - BIRTHDATE |
 ***
 
