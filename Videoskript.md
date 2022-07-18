@@ -37,7 +37,7 @@ _**Reproduzierbarkeit & Nachvollziehbarkeit**_<br>
 
 "Alles was während des ETL-Prozess passiert, soll protokolliert werden. <br>
 Dafür wird ein Objekt angelegt, das einzelne Status-Berichte aufzeichnet. Neben dem Status des einzelnen Transformationsschritts wird die Dauer und eine spezifische Beschreibung gespeichert. <br>
-Neben der Dauer (1), die der jeweilige ETL-Schritt in Anspruch genommen hat, können wir auch wichtige Metriken zum Datensatz speichern (2). Zum Beispiel wie viele einzelne Patienten im Datensatz enthalten sind.<br>
+Die Dauer (1) beschreibt, wieviel Zeit der jeweilige ETL-Schritt in Anspruch genommen hat. Zusätzlich können wir auch wichtige Metriken zum Datensatz speichern (2). Zum Beispiel wie viele einzelne Patienten im Datensatz enthalten sind.<br>
 Darüber hinaus können wir Fehler in der Pipeline tracken (3). Falls eine Funktion einen Fehler wirft können wir diesen auch protokollieren. Zum Beispiel, die Prüfung, ob eine Verbindung mit der Datenbank hergestellt werden konnte."<br>
 
 **_Aufzeichnung wird in einer Logdatei gespeichert._**<br>
@@ -59,7 +59,7 @@ Darüber hinaus können wir Fehler in der Pipeline tracken (3). Falls eine Funkt
 <br>
 _**Start screen recording:** ci.yml in GitHub Repository öffnen. Mit dem Maus-Zeiger die entsprechenden Abschnitte markieren._
 
-"In diesem Skript wird die CI aufgesetzt. Nach der Definition der Systemumgebung wird die notwendige Python- und Java-Version festgelegt. Abschließend sind Befehle zu sehen, die die erforderlichen Bibliotheken installieren und mit denen das Jupyter Notebook ausgeführt werden kann.<br>
+"In diesem Skript wird die CI aufgesetzt. Nach der Definition der Systemumgebung werden die notwendige Python- und Java-Version festgelegt. Anschließend werden die erforderlichen Bibliotheken installieren. Im letzten Teil sind die Befehle zu sehen, mit denen das Jupyter Notebook ausgeführt werden kann.<br>
 Im unteren Abschnitt der Datei wird das Release Management organisiert. Hier wird definiert, was nach erfolgreichem Durchlauf der Pipeline wo gespeichert werden soll."
 
 _Zurück in das GitHub Repository. Aufzeigen, wo die Releases zu finden sind.<br>
@@ -69,6 +69,7 @@ Auf 'Release' klicken -> auf den letzten 'Release/artefacts.zip/artefacts-for-re
 Hier kann man zum Beispiel die Versionen der verwendeten Bibliotheken ablesen. ('pandas ist installed with version 1.4.3')<br>
 Es wird z.B. vermerkt, ob eine erfolgreiche Verbindung mit der Datenbank hergestellt werden konnte ('Test ran successfully: Test connection to database'),<br> wieviel Duplikate im Datensatz gefunden wurden ('Found 0 duplicate-values in anonymized_patients')<br> oder wie lange es gedauert hat die Daten zu anonymisieren (' Anonymizing all data sets in 74101ms').
 ***
+... 
 
 „Lena hilft Paul den ETL-Prozess seinen Vorstellungen entsprechen umzusetzen. Anschließend kann sich Paul seinen Analysen widmen.“
 
