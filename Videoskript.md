@@ -71,7 +71,7 @@ Es wird z.B. vermerkt, ob eine erfolgreiche Verbindung mit der Datenbank hergest
 ***
 ... 
 
-### Sternschema (Kurze Zusammenfassung/Transform des ETL)
+### Sternschema (Kurz Transform/Load des ETL)
 
 _Übersicht des ETL-Prozess eventuell im Monitor anzeigen und richtung Transfrom zoomen._
 
