@@ -53,7 +53,7 @@ _Wir erstellen alle unsere Analysen & ETL-Schritte als einzelne Funktionen denen
 _Dann würde ich ein Testorchestrator (oder wie auch immer wir die Klasse nennen wollen) erstellen, der dann alle Tests ausführt und sicherstellt, dass die Pipeline funktioniert. Dieser hat dann auch die Verantwortung die Ergebnisse der Tests zu loggen._
 
 ### _3. Release Management_<br>
-"Der ganze Prozess wird durch ein Programm zur Versionsverwaltung unterstützt. Dabei wird jeder Commit als einzelnen Release angesehen. Der ausführbare Code wird in einer ZIP-Datei gespeichert und hochgeladen. Zu jedem neuen Release wird die Logger-Datei angehängt."<br>
+"Der ganze Prozess wird durch ein Programm zur Versionsverwaltung unterstützt. Dabei wird jeder Commit als einzelnes Release angesehen. Der ausführbare Code wird in einer ZIP-Datei gespeichert und hochgeladen. Zu jedem neuen Release wird die Logger-Datei angehängt."<br>
 <br>
 
 ***
