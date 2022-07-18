@@ -1,4 +1,4 @@
-## Forschungsfrage
+## [Forschungsfrage](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki)
 
 Inwiefern korreliert Übergewicht mit unterschiedlichen Erkrankungen? Sind also Menschen mit Übergewicht häufiger an bestimmten Krankheiten erkrankt?
 
@@ -10,7 +10,7 @@ TBD
 
 ### Verteilung der Krankheiten
 
-Zu Beantwortung der Forschungsfrage haben wir uns erst einmal einen Überblick über die Verteilung der Krankheiten in dem Datensatz mit Hilfe eines [Kuchen-Diagramms](https://matplotlib.org/stable/gallery/pie_and_polar_charts/pie_features.html) verschafft:
+Zu Beantwortung der Forschungsfrage haben wir uns erst einmal einen Überblick über die Verteilung der Krankheiten in dem Datensatz mit Hilfe eines [Kuchen-Diagramms](https://matplotlib.org/stable/gallery/pie_and_polar_charts/pie_features.html) verschafft (code [hier](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/blob/main/src/analysis.ipynb#Krankheitsverteilung)):
 
 ![disease_distribution](https://github.com/Fuenfgeld/DMA2022DataProjectC/blob/main/images/disease_distribution.svg)
 
@@ -32,7 +32,7 @@ Um einen Zusammenhang zwischen Übergewicht und den Krankheiten zu finden, müss
 
 #### Korrelation
 Anschließend haben wir uns die Verteilung der BMI-Werte zu den Top 10 Krankheiten veranschaulicht.<br>
-Dazu haben wir [Box-Plots](https://de.wikipedia.org/wiki/Box-Plot) und [Verteilungsfunktionen](https://de.wikipedia.org/wiki/Verteilungsfunktion) erstellt. 
+Dazu haben wir [hier](view-source:https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/blob/main/src/analysis.ipynb#Beantwortung-der-Forschungsfrage) [Box-Plots](https://de.wikipedia.org/wiki/Box-Plot) und [Verteilungsfunktionen](https://de.wikipedia.org/wiki/Verteilungsfunktion) erstellt. 
 
 <img src="https://github.com/Fuenfgeld/DMA2022DataProjectC/blob/main/images/distribution.svg" width="1080">
 
@@ -44,7 +44,7 @@ Daraus lässt sich schließen(bestätigen), dass Menschen mit Übergewicht (grö
 
 ### Vorhersage mittels Entscheidungsbaum
 
-Um nun Patienten besser zu beraten wurde mit den folgenden Merkmalen ein Entscheindungsbaum für die obengenannten Erkrankungen erstellt:
+Um nun Patienten besser zu beraten zu können wurde mit den folgenden Merkmalen ein [Entscheindungsbaum für die obengenannten Erkrankungen erstellt](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/blob/main/src/analysis.ipynb#Prognosen-mittels-Entscheidungsbaum):
 
 | Beobachtung   |      Code      |
 |----------|:-------------:|
