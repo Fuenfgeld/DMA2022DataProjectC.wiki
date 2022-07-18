@@ -71,12 +71,17 @@ Es wird z.B. vermerkt, ob eine erfolgreiche Verbindung mit der Datenbank hergest
 ***
 ... 
 
-„Lena hilft Paul den ETL-Prozess seinen Vorstellungen entsprechen umzusetzen. Anschließend kann sich Paul seinen Analysen widmen.“
+### Sternschema (Kurze Zusammenfassung/Transform des ETL)
+
+_Übersicht des ETL-Prozess eventuell im Monitor anzeigen und richtung Transfrom zoomen._
+
+„Zum Schluss hilft Lena die Daten im den ETL-Prozess nach Pauls Analysekriterien umzuwandeln. Hierzu verwendet Lena das Sternschema, womit nur die relevanten Daten, die Paul für seine Analyse braucht in einer sogenannten Faktentabelle abgelegt werden. Zusätzlich dazu werden noch Dimensionstabllen mit beschreibene Attribute zu den "Fakten" erstellt. Somit kan sich Paul ganz seinen Analysen widmen und läuft nicht die Gefahr durch komplizierte Abfragen Fehler zu produzieren.“
 
 ---
 
 ## Ergebnis
 <img src="https://github.com/Fuenfgeld/DMA2022DataProjectC/blob/main/images/distribution.svg" width="1080">
+
 _Um das Ganze abzurunden eine Grafik zur Auswertung der Forschungsfrage zeigen._
 
 "Paul ist mit seiner Arbeit sehr zufrieden, da er schon erste relationen zwischen bestimmten Krankheiten wie Preddiabetes oder Bluthochdruck mit dem BMI-Wert festellen kann. Das kann er guten Gewissens morgen seinem Vorgesetzten präsentieren!
