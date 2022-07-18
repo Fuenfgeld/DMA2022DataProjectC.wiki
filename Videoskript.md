@@ -76,9 +76,12 @@ Es wird z.B. vermerkt, ob eine erfolgreiche Verbindung mit der Datenbank hergest
 ---
 
 ## Ergebnis
+<img src="https://github.com/Fuenfgeld/DMA2022DataProjectC/blob/main/images/distribution.svg" width="1080">
 _Um das Ganze abzurunden eine Grafik zur Auswertung der Forschungsfrage zeigen._
 
-"Paul ist mit seiner Arbeit sehr zufrieden. Das kann er guten Gewissens morgen seinem Vorgesetzten präsentieren. Damit hat er nun einen langen Tag hinter sich und legt sich schlafen. Gute Nacht Paul."
+"Paul ist mit seiner Arbeit sehr zufrieden, da er schon erste relationen zwischen bestimmten Krankheiten wie Preddiabetes oder Bluthochdruck mit dem BMI-Wert festellen kann. Das kann er guten Gewissens morgen seinem Vorgesetzten präsentieren!
+
+Damit hat er nun einen langen Tag hinter sich und legt sich schlafen. Gute Nacht Paul."
 
 ***
 
