@@ -14,10 +14,10 @@ Je Krankheitsbild werden folgende Dateien zur Beantwortung der Fragestellung ben
 
 Datei | Beschreibung
 -- | --
-careplans.csv | Patientenversorgungsplan, einschließlich Ziele.
-conditions.csv | Zustand oder Diagnose des Patienten.
+patients.csv | Demografische Patientendaten.
 observations.csv | Patientenbeobachtungen einschließlich Vitalfunktionen und Laborberichten.
 patients.csv | Demografische Patientendaten.
+
 
 <!--EndFragment-->
 </body>
@@ -29,35 +29,6 @@ patients.csv | Demografische Patientendaten.
 Der Aufbau der Tabellen wurde aus der [SYNTHEA<sup>TM</sup>: CSV-Export](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary)-Dokumentation übernommen. Dabei werden folgende medizinische Kodierungsstandards verwendet:
 - [SNOMED-CT](https://www.snomed.org/)
 - [LOINC](https://loinc.org/)
-
-### Observations
-| Column Name | Data Type | Required? | Description
-| -- | -- | -- | --
-| Date | iso8601 UTC Date (yyyy-MM-dd'T'HH:mm'Z') | true | The date and time the observation was performed.
-| Patient | UUID | true | Foreign key to the Patient.
-| Encounter | UUID | true | Foreign key to the Encounter where the observation was performed.
-| Code | String | true | Observation or Lab code from LOINC
-| Description | String | true | Description of the observation or lab.
-| Value | String | true | The recorded value of the observation.
-| Units | String | false | The units of measure for the value.
-| Type | String | true | The datatype of Value: text or numeric
-
-
-
-### Careplans 
-
-| Column Name | Data Type | Required? | Description
-| -- | -- | -- | --
-| Id | UUID | true | Primary Key. Unique Identifier of the care plan.
-| Start | Date (YYYY-MM-DD) | true | The date the care plan was initiated.
-| Stop | Date (YYYY-MM-DD) | false | The date the care plan ended, if applicable.
-| Patient | UUID | true | Foreign key to the Patient.
-| Encounter | UUID | true | Foreign key to the Encounter when the care plan was initiated.
-| Code | String | true | Code from SNOMED-CT
-| Description | String | true | Description of the care plan.
-| ReasonCode | String | true | Diagnosis code from SNOMED-CT that this care plan addresses.
-| ReasonDescription | String | true | Description of the reason code.
-
 
 ### Patients 
 
@@ -90,7 +61,21 @@ Der Aufbau der Tabellen wurde aus der [SYNTHEA<sup>TM</sup>: CSV-Export](https:/
 | Healthcare_Coverage | Numeric | true | The total lifetime cost of healthcare services that were covered by Payers (i.e. what the insurance company paid).
 
 
-## Conditions
+
+### Observations
+| Column Name | Data Type | Required? | Description
+| -- | -- | -- | --
+| Date | iso8601 UTC Date (yyyy-MM-dd'T'HH:mm'Z') | true | The date and time the observation was performed.
+| Patient | UUID | true | Foreign key to the Patient.
+| Encounter | UUID | true | Foreign key to the Encounter where the observation was performed.
+| Code | String | true | Observation or Lab code from LOINC
+| Description | String | true | Description of the observation or lab.
+| Value | String | true | The recorded value of the observation.
+| Units | String | false | The units of measure for the value.
+| Type | String | true | The datatype of Value: text or numeric
+
+
+### Conditions
 
 | Column Name | Data Type | Required? | Description
 | -- | -- | -- | --
