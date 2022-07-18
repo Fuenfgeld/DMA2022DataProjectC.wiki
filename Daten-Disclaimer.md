@@ -1,6 +1,6 @@
 ## Einleitung
 
-Die für dieses Projekt verwendete Daten bestehen in Wirklichkeit aus **synthetisch** erstellen Patientendaten und ihrer zugehörigen Gesundheitsakten. Die Daten wurde mit [Syntehic Patient Generation](https://github.com/synthetichealth/synthea) von [SYNTHEA<sup>TM</sup>](https://synthetichealth.github.io/synthea/) erzeugt, dass eine Vielzahl an unterschieldichen Features, wie zum Beispiel: Konfigurierbare Statistiken zu Krankheits-und Demographischen Daten, Export in [HL7 FHIR-Format](https://www.hl7.org/)(Datenaustausch-Standard zwischen Softwaresystem im Gesundheitswesen) und viele weitere, untersützt.
+Die für dieses Projekt verwendete Daten bestehen in Wirklichkeit aus **synthetisch** erstellen Patientendaten und ihrer zugehörigen Gesundheitsakten. Die Daten wurden mit [Synthetic Patient Generation](https://github.com/synthetichealth/synthea) von [SYNTHEA<sup>TM</sup>](https://synthetichealth.github.io/synthea/) erzeugt, dass eine Vielzahl an unterschiedlichen Features, wie zum Beispiel konfigurierbare Statistiken zu Krankheits-und Demographischen Daten, Export in [HL7 FHIR-Format](https://www.hl7.org/)(Datenaustausch-Standard zwischen Softwaresystem im Gesundheitswesen) und viele weitere, unterstützt.
 
 ## Syntethic Patient Generation
 
