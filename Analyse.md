@@ -32,7 +32,7 @@ Um einen Zusammenhang zwischen Übergewicht und den Krankheiten zu finden, müss
 Anschließend haben wir uns die Verteilung der BMI-Werte zu den Top 10 Krankheiten veranschaulicht.<br>
 Dazu haben wir [Box-Plots](https://de.wikipedia.org/wiki/Box-Plot) und [Verteilungsfunktionen](https://de.wikipedia.org/wiki/Verteilungsfunktion) erstellt. 
 
-![bmi_disease_distribution](https://github.com/Fuenfgeld/DMA2022DataProjectC/blob/main/images/distribution.svg)
+<img src="https://github.com/Fuenfgeld/DMA2022DataProjectC/blob/main/images/distribution.svg" width="1080">
 
 Am Boxplot lässt sich nun gut erkennen, dass die meisten Patienten zum Zeitpunkt der Erkrankung mindestens an Übergewicht leiden ( BMI > 25) oder bei [Hypterension](https://www.who.int/news-room/fact-sheets/detail/hypertension) und [Prediabetes](https://en.wikipedia.org/wiki/Prediabetes) sogar Richtung Fettleibigkeit gehen. In der Verteilungsfunktion lässt sich die relative Häufigkeit der Anzahl Erkrankten pro BMI gut veranschaulichen: Nimmt man zum Beispiel den BMI von ~ 28 sind bei den Krankheiten [Hypterension](https://www.who.int/news-room/fact-sheets/detail/hypertension) und [Prediabetes](https://en.wikipedia.org/wiki/Prediabetes) nur ca. 5% der Datenpunkte mit einen BMI <= 28, während es bei den anderen Krankheiten bei dem selben Wert schon ca. ~ 30 % beschrieben werden. 
 
@@ -51,7 +51,7 @@ Um nun Patienten besser zu beraten wurde mit den folgenden Merkmalen ein Entsche
 | Systolic Blood Pressure | 8480-6 |
 | Heart rate | 8867-4 |
 
-![decision_tree](https://github.com/Fuenfgeld/DMA2022DataProjectC/blob/main/images/decision_tree.svg)
+<img src="https://github.com/Fuenfgeld/DMA2022DataProjectC/blob/main/images/decision_tree.svg" width="1080">
 
 Dabei zeigt sich das der diastolische Blutdruck mit  <= 93.5 die größte Teilmengen zu den Krankheiten begrentzt. Der BMI folgt auf der zweiten Ebene und zeigt dort eine Abgrenzung von <= 24.75, welches sich mit der Kategorie Übergewicht  BMI>=25 ergänzt.
  
