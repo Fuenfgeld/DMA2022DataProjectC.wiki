@@ -5,14 +5,15 @@
 Paul arbeitet bei der Krankenkasse „VSN“ (Vor- statt Nachsorge). <br>
 Er ist schon lange dabei und merkt, dass immer mehr übergewichtige Menschen mit Krankheiten die Leistungen der Krankenkasse fordern. <br>
 Paul will, dass seine Krankenkasse Sportprogramme und Ernährungscoachings anbietet, um präventiv Menschen mit Übergewicht zu helfen.<br>
-Jetzt will er seinen Vorgesetzten davon überzeugen, dass Übergewicht mit einer Menge an unterschiedlichsten Krankheiten im Zusammenhang steht."<br> 
+Jetzt will er seinen Vorgesetzten davon überzeugen, dass Übergewicht mit einer Menge an unterschiedlichen Krankheiten im Zusammenhang steht."<br> 
 
 ---
 
 ## Probleme / Anforderungen des Projekts
 
-"Für seine Forschungsarbeit will Paul Daten aus der elektronischen Patientenakte verwenden. Da es sich um hochsensible Gesundheitsdaten handelt will er das Ganze als repräsentative Studie durchführen. So steht alles auf festen Beinen und er hat eine bessere Chance sein Erkenntnis gegenüber seinem Chef zu vertreten. Besonders wichtig ist ihm, dass nachvollziehbar ist, was genau in jedem Schritt passiert.<br>
-Leider hat er keinerlei Erfahrungen wie genau er das anstellen soll – er kennt sich nur mit der Analyse aus.<br>
+"Paul stellt seinem Chef seinen Plan vor. Für seine Forschungsarbeit will Paul Daten aus der elektronischen Patientenakte verwenden.<br>
+Pauls Chef legt großen Wert darauf, das Paul verantwortungsvoll mit den hochsensiblen Gesundheitsdaten umgeht. Er will, dass das Ganze als repräsentative Studie umgesetzt wird. Besonders wichtig ist ihm auch, dass er bei jedem Schritt nachvollziehen kann, was genau passiert. Jeder soll die Analysen durchführen können, auch wenn er oder sie sich nicht auskennt. <br>
+Leider hat Paul keinerlei Erfahrungen wie genau er das anstellen soll – er kennt sich lediglich mit der Analyse aus.<br>
 Wie kommt er nun also von A nach B?<br>
 Paul holt sich einen Experten für Datenverarbeitung mit ins Boot.“ <br>
 
@@ -35,27 +36,38 @@ _**Reproduzierbarkeit & Nachvollziehbarkeit**_<br>
 **_Automatisiertes Protokollieren von System- und Prozessmeldungen_**<br>
 
 "Alles was während des ETL-Prozess passiert, soll protokolliert werden. <br>
-Dafür wird ein Logger Objekt angelegt, welches bei jedem Transformationsschritt einen Status, die Dauer und eine Beschreibung speichert. <br>
+Dafür wird ein Objekt angelegt, das einzelne Status-Berichte aufzeichnet. Neben dem Status des einzelnen Transformationsschritts wird die Dauer und eine spezifische Beschreibung gespeichert. <br>
 Neben der Dauer (1), die der jeweilige ETL-Schritt in Anspruch genommen hat, können wir auch wichtige Metriken zum Datensatz speichern (2). Zum Beispiel wie viele einzelne Patienten im Datensatz enthalten sind.<br>
-Darüber hinaus können wir Fehler in der Pipeline tracken (3). Falls eine Funktion einen Fehler wirft können wir diesen auch loggen. Zum Beispiel, die Prüfung, ob eine Verbindung mit der Datenbank hergestellt werden konnte."<br>
+Darüber hinaus können wir Fehler in der Pipeline tracken (3). Falls eine Funktion einen Fehler wirft können wir diesen auch protokollieren. Zum Beispiel, die Prüfung, ob eine Verbindung mit der Datenbank hergestellt werden konnte."<br>
 
 **_Aufzeichnung wird in einer Logdatei gespeichert._**<br>
 
-"Alle Aufzeichnungen werden anschließend in einer Logdatei gespeichert und können so nachverfolgt werden."<br>
+"Alle Aufzeichnungen werden anschließend in einem abschließenden Status-Bericht gespeichert und können so nachverfolgt werden."<br>
 <br>
 
 **_Dient der Aufzeichnung und Nachvollziehbarkeit (von Fehlerzuständen)_**<br>
 
-"Falls Paul Probleme beim Durchlauf der Pipeline hat, kann er präzise Angaben machen, wo es hakt und ihm kann möglichst einfach - z.B. via remote Zugriff - geholfen werden"<br>
+"So kannst jeder Nutzer im Falle eines Problems präzise Angaben machen, wo es hakt und ihm kann möglichst einfach - z.B. via remote Zugriff - geholfen werden, sagt Lena."<br>
 
-### _2. Tests für die Pipeline_<br>
-_Wir erstellen alle unsere Analysen & ETL-Schritte als einzelne Funktionen denen wir die Datenbank als Parameter übergeben. Damit können wir dann für die Tests präparierte Testdatenbanken erstellen und den Funktionen übergeben._<br>
-_Dann würde ich ein Testorchestrator (oder wie auch immer wir die Klasse nennen wollen) erstellen, der dann alle Tests ausführt und sicherstellt, dass die Pipeline funktioniert. Dieser hat dann auch die Verantwortung die Ergebnisse der Tests zu loggen._
+### _2. CI_<br>
+"Sie fährt fort: Für eine bessere Reproduzierbarkeit ergänzen wir unser Programm zur Versionsverwaltung z.B. Git durch eine CI (continous integration). Die Idee dahinter ist, dass bei jeder Änderung, die freigeschalten wird, eine Prüfung stattfindet, ob der implementierte ETL-Prozess noch fehlerfrei durchläuft. Das heißt, bei jeder Änderung bekommen wir also eine Rückmeldung, ob unser Prozess noch funktioniert oder nicht. So können wir sofort festzustellen, falls wir einen Fehler gemacht haben."
 
 ### _3. Release Management_<br>
-"Der ganze Prozess wird durch ein Programm zur Versionsverwaltung unterstützt. Dabei wird jeder Commit als einzelnes Release angesehen. Der ausführbare Code wird in einer ZIP-Datei gespeichert und hochgeladen. Zu jedem neuen Release wird die Logger-Datei angehängt."<br>
-<br>
+"Wenn wir eine Änderung freigeben und die CI erfolgreich durchläuft, dann speichern wir den aktuellen Stand unseres Forschungsprojektes als aktuelle Version (als sog. Release) ab. Unser gesamtes Verzeichnis, indem alle notwendigen Dateien, z.B. Skripte, Bilder, Tabellen und Dokumentationen abgelegt sind, wird zwischengespeichert. Zusätzlich wird der Status-Bericht angehängt und gespeichert."<br>
 
+"Für Paul ist das ganze sehr abstrakt, er fragt Lena, ob sie ihm das Konzept an einem Beispiel zeigen kann."<br>
+<br>
+_**Start screen recording:** ci.yml in GitHub Repository öffnen. Mit dem Maus-Zeiger die entsprechenden Abschnitte markieren._
+
+"In diesem Skript wird die CI aufgesetzt. Nach der Definition der Systemumgebung wird die notwendige Python- und Java-Version festgelegt. Abschließend sind Befehle zu sehen, die die erforderlichen Bibliotheken installieren und mit denen das Jupyter Notebook ausgeführt werden kann.<br>
+Im unteren Abschnitt der Datei wird das Release Management organisiert. Hier wird definiert, was nach erfolgreichem Durchlauf der Pipeline wo gespeichert werden soll."
+
+_Zurück in das GitHub Repository. Aufzeigen, wo die Releases zu finden sind.<br>
+Auf 'Release' klicken -> auf den letzten 'Release/artefacts.zip/artefacts-for-release/etl-log.json' klicken. Kurz erklären, was in der Datei zu finden ist._
+
+"Das ist die Datei, in der die Status-Berichte gespeichert werden.<br>
+Hier kann man zum Beispiel die Versionen der verwendeten Bibliotheken ablesen. ('pandas ist installed with version 1.4.3')<br>
+Es wird z.B. vermerkt, ob eine erfolgreiche Verbindung mit der Datenbank hergestellt werden konnte ('Test ran successfully: Test connection to database'),<br> wieviel Duplikate im Datensatz gefunden wurden ('Found 0 duplicate-values in anonymized_patients')<br> oder wie lange es gedauert hat die Daten zu anonymisieren (' Anonymizing all data sets in 74101ms').
 ***
 
 „Lena hilft Paul den ETL-Prozess seinen Vorstellungen entsprechen umzusetzen. Anschließend kann sich Paul seinen Analysen widmen.“
@@ -65,7 +77,7 @@ _Dann würde ich ein Testorchestrator (oder wie auch immer wir die Klasse nennen
 ## Ergebnis
 _Um das Ganze abzurunden eine Grafik zur Auswertung der Forschungsfrage zeigen._
 
-"Paul ist mit seiner Arbeit sehr zufrieden. Das kann er guten Gewissens morgen seinem Vorgesetzten präsentieren. Gute Nacht"
+"Paul ist mit seiner Arbeit sehr zufrieden. Das kann er guten Gewissens morgen seinem Vorgesetzten präsentieren. Damit hat er nun einen langen Tag hinter sich und legt sich schlafen. Gute Nacht Paul."
 
 ***
 
