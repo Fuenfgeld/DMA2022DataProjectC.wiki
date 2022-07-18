@@ -6,11 +6,11 @@
 Folgende Pakete werden genutzt: 
 Paket| Version| Zweck| 
 -- | -- | -- | 
-Python | 3.10.5 | ... | 
-pandas| 1.4.3 | ... |  
-numpy| 1.23.1 | ... |
-matplotlib| 3.5.2 | ... |   
-seaborn| 0.11.2 | ... |
-sklearn| 1.1.1 | ... |
+Python | 3.10.5 | Wird als Programmiersprache des ETL-Prozesses und der Analysen genutzt. | 
+pandas| 1.4.3 | Wird als Datenverabeitungsbibliothek genutzt. |  
+numpy| 1.23.1 | Wird als performance-optimierte Mathematikbiliothek genutzt. |
+matplotlib| 3.5.2 | Wird zum erstellen der Plots und Diagramme genutzt. |   
+seaborn| 0.11.2 | Wird als Visualisierungsbibliotheken genutzt. |
+sklearn| 1.1.1 | Wird als Library zur Erstellung des Entscheidungsbaums genutzt. |
        
 
