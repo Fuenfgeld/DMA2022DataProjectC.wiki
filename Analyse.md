@@ -12,7 +12,7 @@ TBD
 
 Zu Beantwortung der Forschungsfrage haben wir uns erst einmal einen Überblick über die Verteilung der Krankheiten in dem Datensatz mit Hilfe eines [Kuchen-Diagramms](https://matplotlib.org/stable/gallery/pie_and_polar_charts/pie_features.html) verschafft:
 
-![disease_distribution](https://github.com/Fuenfgeld/DMA2022DataProjectC/blob/main/images/disease_distribution.png)
+![disease_distribution](https://github.com/Fuenfgeld/DMA2022DataProjectC/blob/main/images/disease_distribution.svg)
 
 Für eine bessere Übersicht haben wir die Top 10 am häufigsten im Datensatz vorkommenden Krankheiten betrachtet. Aus dem Diagramm wird ersichtlich, dass fast 1/4 der kodierten Krankheiten auf [viral sinusitis](https://ada.com/de/conditions/bacterial-sinusitis/) (eine Virusinfektion der Nebenhöhle) zurückführen ist. Jedoch sind auch Krankheiten wie [Hypertension](https://www.who.int/news-room/fact-sheets/detail/hypertension) (Bluthochdruck) und [Prediabetes](https://en.wikipedia.org/wiki/Prediabetes) (Vorstadium des Diabetes mellitus) unter den Top 5 häufigsten Krankheiten, bei denen schon in anderen Studien ein Zusammenhang mit Übergewicht festgestellt wurde [[1]](#1),[[2]](#2).
 
@@ -32,13 +32,29 @@ Um einen Zusammenhang zwischen Übergewicht und den Krankheiten zu finden, müss
 Anschließend haben wir uns die Verteilung der BMI-Werte zu den Top 10 Krankheiten veranschaulicht.<br>
 Dazu haben wir [Box-Plots](https://de.wikipedia.org/wiki/Box-Plot) und [Verteilungsfunktionen](https://de.wikipedia.org/wiki/Verteilungsfunktion) erstellt. 
 
-![bmi_disease_distribution](https://github.com/Fuenfgeld/DMA2022DataProjectC/blob/main/images/distribution.png)
+![bmi_disease_distribution](https://github.com/Fuenfgeld/DMA2022DataProjectC/blob/main/images/distribution.svg)
 
 Am Boxplot lässt sich nun gut erkennen, dass die meisten Patienten zum Zeitpunkt der Erkrankung mindestens an Übergewicht leiden ( BMI > 25) oder bei [Hypterension](https://www.who.int/news-room/fact-sheets/detail/hypertension) und [Prediabetes](https://en.wikipedia.org/wiki/Prediabetes) sogar Richtung Fettleibigkeit gehen. In der Verteilungsfunktion lässt sich die relative Häufigkeit der Anzahl Erkrankten pro BMI gut veranschaulichen: Nimmt man zum Beispiel den BMI von ~ 28 sind bei den Krankheiten [Hypterension](https://www.who.int/news-room/fact-sheets/detail/hypertension) und [Prediabetes](https://en.wikipedia.org/wiki/Prediabetes) nur ca. 5% der Datenpunkte mit einen BMI <= 28, während es bei den anderen Krankheiten bei dem selben Wert schon ca. ~ 30 % beschrieben werden. 
 
 Daraus lässt sich schließen, dass Menschen mit Übergewicht (größerer BMI) häufiger an den Krankheiten [Hypterension](https://www.who.int/news-room/fact-sheets/detail/hypertension) und [Prediabetes](https://en.wikipedia.org/wiki/Prediabetes) erkranken.
 
-### 
+### Vorhersage mittels Entscheidungsbaum
+
+Um nun Patienten besser zu beraten wurde mit den folgenden Merkmalen ein Entscheindungsbaum für die obengenannten Erkrankungen erstellt:
+
+| Beobachtung   |      Code      |
+|----------|:-------------:|
+| Body Height |  8302-2 |
+| Body Weight |    29463-7   |
+| Body Mass Index | 39156-5 |
+| Diastolic Blood Pressure | 8462-4 |
+| Systolic Blood Pressure | 8480-6 |
+| Heart rate | 8867-4 |
+
+![decision_tree](https://github.com/Fuenfgeld/DMA2022DataProjectC/blob/main/images/decision_tree.svg)
+
+Dabei zeigt sich das der diastolische Blutdruck mit  <= 93.5 die größte Teilmengen zu den Krankheiten begrentzt. Der BMI folgt auf der zweiten Ebene und zeigt dort eine Abgrenzung von <= 24.75, welches sich mit der Kategorie Übergewicht  BMI>=25 ergänzt.
+ 
 
 ## Quellen
 <a id="1">[1]</a> Landi F, Calvani R, Picca A, Tosato M, Martone AM, Ortolani E, Sisto A, D'Angelo E, Serafini E, Desideri G, Fuga MT, Marzetti E. Body Mass Index is Strongly Associated with Hypertension: Results from the Longevity Check-up 7+ Study. Nutrients. 2018 Dec 13;10(12):1976. doi: [10.3390/nu10121976](https://www.mdpi.com/2072-6643/10/12/1976).
