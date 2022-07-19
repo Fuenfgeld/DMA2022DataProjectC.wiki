@@ -11,16 +11,15 @@
 
 | |Beschreibung|
 |--------|--------|
-|Projekt ID|---|
-|Projektname|---|
-|Projektbeschreibung mit Datensatzbeschreibung|---|
+|Projektname|DMA2022DataProjectC|
+|Projektbeschreibung mit Datensatzbeschreibung| Zur Beantwortung der Forschungsfrage, ob Übergewicht mit unterschiedlichen Krankheiten korreliert, werden Patientendaten aus der elektronischen Patientenakte in Form von _csv_-Dateien analysiert.|
 |Projektlaufzeit (Beginn/Ende)|02-06-2022 bis 21-07-2022|
 |Forschungsförderer und –programm bzw. Eigenfinanzierung| Die Forschung erfolgt in Eigenfinanzierung.|
 |Projektleiter| Die Leitung des Studienmoduls erfolgt durch Maximilian Fünfgeld.|
 |Studienleiter| n.a.|
 |Zuständige Ethikkommission| n.a.|
 |Relevante Policies| n.a.|
-|Datum der Erstellung/Änderung DMP, Version|<dd-mmm-yyyy, Version 1.0>|
+|Datum der Erstellung/Änderung DMP, Version|<21-07-2022, Version 1.0>|
 ***
 ## 2. Verantwortlichkeiten
 
@@ -33,7 +32,7 @@ Name | Rolle | Kontakt|
 
 ## 3. Datenmanagement
 
-### 3.1 Datenerhebung(Daten generieren und bearbeiten)
+### 3.1 Datenerhebung (Daten generieren und bearbeiten)
 **A. Beschreibung der Forschungsdaten** <br>
 <br>
 Es erfolgt eine Sekundäranalyse auf bereits existierenden Datenbeständen. Die Daten werden von einem einzigen Krankenhaus zur Verfügung gestellt. Das Krankenhaus sammelt Daten gruppiert nach Erkrankung in identisch aufgebauten Tabellen. Die Konsistenz der Datenbereitstellung je Krankheit erleichtert die Auswertung, über unterschiedliche Krankheiten hinweg, enorm.<br>
