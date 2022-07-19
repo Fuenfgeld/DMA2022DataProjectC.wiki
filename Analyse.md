@@ -4,7 +4,13 @@ Inwiefern korreliert Übergewicht mit unterschiedlichen Erkrankungen? Sind also 
 
 ## Explorative Analyse der Daten
 
-TBD
+####  BMI/Alters-Verteilung
+
+Der Body-Mass-Index, kurz BMI, ist ein Index, um das Verhältnis von Körpergewicht zur Körpergröße zu berechnen. Bekannt ist er auch unter den Abkürzungen KMZ (Körpermassezahl), KMI (Körpermasseindex) und QKI (Quetelet-Kaup-Index). Der Body-Mass-Index ist ein guter Maßstab, um schnell festzustellen, ob eine Person ein gesundes Normalgewicht oder an Unter- bzw. Übergewicht leidet. Die folgende Grafik zeigt die Verteilgung von BMI-Wert und dem Alter. Dabei erkennt man, dass fast alle Patienten mit einem Alter von ca. 40 an Übergewicht leiden und in unseren Datensatz nur jüngere Patienten im Normalgewicht liegen.
+
+<img src="https://github.com/Fuenfgeld/DMA2022DataProjectC/blob/main/images/ageXbmi_distribution.svg" width="480">
+
+
 
 ## Beantwortung der Forschungsfrage
 
