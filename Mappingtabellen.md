@@ -1,61 +1,43 @@
-## Mappingtabelle *patients_*
+# Übersicht
+Folgende Abbildung zeigt die einzelnen Transformationsschritte die der Datensatz während des ETL-Prozesses durchläuft:<br>
+<br>
+<img src="https://github.com/Fuenfgeld/DMA2022DataProjectC/blob/main/images/filtered_data.png" width="1300">
+
+# Schritt Anonymisierung
+Schon bei der Anonymisierung werden, die für das Forschungsprojekt unrelevante Spalten ('SSN', 'DRIVERS', 'PASSPORT', 'PREFIX', 'FIRST', 'LAST', 'MAIDEN', 'BIRTHPLACE',
+    'ADDRESS', 'ZIP', 'LAT', 'LON') aus der Tabelle _patients_ gelöscht.
+Genaueres zur Anonymisierung ist unter ... zu finden.
+
+# Schritt Vorfilterung
+Um uns die weitere Verarbeitung der Daten zu erleichtern entfernen wir alle Tabellenspalten die wir in der Analyse nicht benötigen. Daraus ergeben sich die neuen gefilterten Tabellen.<br>
+* Die Tabelle _anonymized_patients_ wird zur Tabelle _filtered_patients_ und enthält nur noch die Attribute `patient_id`, `birth_date` und `death_date`
+* Die Tabelle _anonymized_conditions_ wird zur Tabelle _filtered_conditions_ und enthält nur noch die Attribute `patient_id`, `code`, `description`, `start_date` und `end_date`
+* Die Tabelle _anonymized_observations_ wird zur Tabelle _filtered_observations_ und enthält nur noch die Attribute `patient_id`, `code`, `description`, `date`, `value`, `units` und `type` mit `code` = `('8302-2', '29463-7', '39156-5', '8462-4', '8480-6', '8867-4')` 
+
+# Mappingtabellen Sternschema
+## Mappingtabelle *patientsDimension*
 Spaltenname | Datentyp | Beschreibung | Name Quelltabelle | Spaltenname Quelltabelle
 -- | -- | -- | -- | -- |
 ID | STRING | Primary Key. Unique Identifier of the patient. | patients | ID |
 AGE | INT64 | Patients age in years. | patients | Calculation: (DEATHDATE or TODAY) - BIRTHDATE |
 ***
 
-## Mappingtabelle *observations_*
-Spaltenname | Datentyp | Beschreibung | Name Quelltabelle | Spaltenname Quelltabelle
--- | -- | -- | -- | -- |
-CODE | STRING | Primary Key. Observation or Lab code from LOINC. | observations | CODE |
-DESCRIPTION | STRING | Description of the observation or lab. | observations | DESCRIPTION  |
-UNITS | STRING | The units of measure for the value. | observations | UNITS  |
-TYPE| STRING | The datatype of Value: text or numeric. | observations | TYPE |
-***
-
-## Mappingtabelle *conditions_*
+## Mappingtabelle *diseaseDimension*
 Spaltenname | Datentyp | Beschreibung | Name Quelltabelle | Spaltenname Quelltabelle
 -- | -- | -- | -- | -- |
 CODE | STRING | Primary Key. Diagnosis code from SNOMED-CT. | conditions | CODE |
 DESCRIPTION | STRING | Description of the condition. | conditions | DESCRIPTION  |
 ***
 
-## Mappingtabelle *careplans_code*
-Spaltenname | Datentyp | Beschreibung | Name Quelltabelle | Spaltenname Quelltabelle
--- | -- | -- | -- | -- |
-CODE | STRING | Primary Key. Code from SNOMED-CT. | careplans| CODE |
-DESCRIPTION | STRING | Description of the care plan. | careplans | DESCRIPTION  |
-***
-
-## Mappingtabelle *careplans_reasoncode*
-Spaltenname | Datentyp | Beschreibung | Name Quelltabelle | Spaltenname Quelltabelle
--- | -- | -- | -- | -- |
-REASONCODE | STRING | Primary Key. Diagnosis code from SNOMED-CT that this care plan addresses. | careplans | REASONCODE |
-REASONDESCRIPTION | STRING | Description of the reason code. | careplans | REASONDESCRIPTION  |
-
-***
-
-## Mappingtabelle *date_table*
-Spaltenname | Datentyp | Beschreibung | Name Quelltabelle | Spaltenname Quelltabelle
--- | -- | -- | -- | -- |
-DATE | DATE (YYYY-MM-DD)| Primary Key. | - | - |
-DAY| STRING | Weekday from Monday to Sunday. | - | - |
-WEEK| INT16 | Weeknumber of the year from 0 to 53. | - | - |
-QUARTER| INT16 | Quarter of the year from 1 to 4. | - | - |
-YEAR| INT16 | Year (YYYY). | - | - |
-YEAR_HALF| INT16 | Year half: 0 or 1. | - | - |
-
-***
 
 ## Mappingtabelle *fact_table*
 Spaltenname | Datentyp | Beschreibung | Name Quelltabelle | Spaltenname Quelltabelle
 -- | -- | -- | -- | -- |
-PATIENT_ID | STRING | Foreign Key with reference to patients_.ID | careplans| CODE |
-OBSERVATION_CODE | STRING | Foreign Key with reference to observations_.CODE | observations | CODE |
-CONDITIONS_CODE | STRING | Foreign Key with reference to conditions_.CODE | conditions | CODE |
-CAREPLANS_CODE | STRING | Foreign Key with reference to careplans_code.CODE | careplans | CODE |
-CAREPLANS_REASONCODE | STRING | Foreign Key with reference to careplans_reasoncode.REASONCODE | careplans | REASONCODE |
-DATE | DATE (YYYY-MM-DD)| Foreign Key with reference to date_table.DATE| careplans, conditions, observations | START, START, DATE|
-ENDDATE| DATE (YYYY-MM-DD)| Foreign Key with reference to date_table.DATE| careplans, conditions | STOP  |
-VALUE | STRING | The recorded value of the observation. | observations | VALUE |
+PATIENT_ID | STRING | Foreign Key with reference to _patientsDimension_.ID | patients| ID |
+DISEASE_CODE | STRING | Foreign Key with reference to _diseaseDimension_.CODE | conditions| CODE |
+BMI | STRING | BMI value of the patient. | observations | VALUE |
+HEIGHT| STRING | Body height of the patient. | observations | VALUE |
+WEIGHT| STRING | Body weight of the patient. | observations | VALUE |
+HEART_RATE| STRING | Heart rate of the patient.| observations | VALUE |
+DIASTOLIC_BLOOD_PRESSURE| STRING | Diastolic blood pressure of the patient. | observations | VALUE |
+SYSTOLIC_BLOOD_PRESSURE| STRING | Systolic blood pressure of the patient. | observations | VALUE |
