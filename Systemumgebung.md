@@ -1,4 +1,4 @@
-## Aufbawahrungsort der Daten
+## Aufbewahrungsort der Daten
 
 ## Ausführungsort des Codes
 
