@@ -9,7 +9,7 @@ Dazu zählen vor allem Herz-Kreislauf-Erkrankungen, Diabetes mellitus Typ II, Fe
 > Wir, als Krankenkasse, wollen untersuchen, inwiefern Übergewicht mit unterschiedlichen Erkrankungen korreliert, also, ob nachweislich festzustellen ist, dass Menschen mit Übergewicht häufiger an bestimmten Krankheiten erkranken.<br>
 
 Übergewicht entsteht nicht plötzlich. Es entwickelt sich über Monate und Jahre in denen sich der Körper an das erhöhte Gewicht anpasst. Das trifft auch für die Folgeerkrankungen zu. <br>
-Um die Auswirkungen von Übergewicht in einem frühen Stadium erfassen zu können, soll überprüft werden, ob Übergewicht Auswirkungen auf den Blutdruck, auf die Herzfrequenz, Glukosewert im Blut und/oder auf den Cholesterinspiegel hat.<br>
+Um die Auswirkungen von Übergewicht in einem frühen Stadium erfassen zu können, soll überprüft werden, ob Übergewicht bereits Auswirkungen auf den Blutdruck (diastolisch und systolisch) und auf die Herzfrequenz hat.<br>
 Sind deutliche Zusammenhänge zu erkennen, sollen Ressourcen geschaffen werden, um das Problem an der Wurzel anzupacken. 
 Es sollen angepasste Sportprogramme, Selbsthilfegruppen und Ernährungscoachings angeboten werden.<br>
 <br>
