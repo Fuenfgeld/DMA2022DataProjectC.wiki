@@ -14,7 +14,7 @@
 |Projekt ID|---|
 |Projektname|---|
 |Projektbeschreibung mit Datensatzbeschreibung|---|
-|Projektlaufzeit (Beginn/Ende)|02-06-2022 bis 07-07-2022|
+|Projektlaufzeit (Beginn/Ende)|02-06-2022 bis 21-07-2022|
 |Forschungsförderer und –programm bzw. Eigenfinanzierung| Die Forschung erfolgt in Eigenfinanzierung.|
 |Projektleiter| Die Leitung des Studienmoduls erfolgt durch Maximilian Fünfgeld.|
 |Studienleiter| n.a.|
