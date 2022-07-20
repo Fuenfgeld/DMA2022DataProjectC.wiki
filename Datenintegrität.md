@@ -12,7 +12,6 @@ Die Daten werden auf GitHub und Google-Drive gehostet und werden in der Cloud ge
 * Berechnung der relativen Häufigkeit von Null-Werte pro Merkmal. 
 
 ### Eindeutigkeit
-* Überprüfung der UID-Personen auf Eindeutigkeit.
 * Überprüfung der Fremdschlüssel-Relationen in *observations* & *conditions* 
 
 ### Aktualität
