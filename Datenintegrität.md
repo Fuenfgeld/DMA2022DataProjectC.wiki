@@ -13,7 +13,7 @@ Die Daten werden auf GitHub und Google-Drive gehostet und werden in der Cloud ge
 
 ### Eindeutigkeit
 * Überprüfung der UID-Personen auf Eindeutigkeit.
-* Überprüfung der Fremdschlüssel-Relationen in *observations* & *careplans* 
+* Überprüfung der Fremdschlüssel-Relationen in *observations* & *conditions* 
 
 ### Aktualität
 * Für alle ursprünglichen Daten wird ein MD5-Hash erzeugt und im ETL-Prozess ausgewertet. Im Rahmen des Durchlauflogs dokumentieren wir hiermit, ob die in der Analyse genutzten Daten mit den erwarteten Daten übereinstimmen.
