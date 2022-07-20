@@ -10,7 +10,14 @@
 
 # Anonymisierung
 
-[`Anonymisierung`](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/blob/main/src/ETL.ipynb#Anonymisierung)
+Zur Anonymisierung werden zwei Schritte genutzt. Dazu werden alle Merkmale, die zur Identifizierung genutzt werden könnten und nicht in der Studie benötigt werden, aus dem Datensatz entfernt. Zudem werden die noch verbliebenen Datensätze so verändert, dass man keine Rückschlüsse mehr auf die Patienten machen kann. Dies geschieht, indem die Patienten-IDs verändert werden.
+
+Die veränderten Patienten-IDs werden wie folgt berechnet: Es wird eine zufällige Zeichenkette generiert, die zusammen mit der ursprünglichen Patienten-ID mit dem MD5 Algorithmus gehasht wird. Durch die Kombination der zufälligen Zeichenkette und der originalen ID bekommt der Patient in jedem Durchlauf eine andere einzigartige ID. Damit kann man auch nicht mehr von den ursprünglichen Daten auf die in der Analyse genutzten Daten schließen.
+
+Zum Abschluss werden die originalen Daten aus der Analyse-Datenbank gelöscht, um sicher zu gehen, dass nur noch mit den anonymisierten Daten gearbeitet werden kann.
+
+
+Code: [`Anonymisierung`](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/blob/main/src/ETL.ipynb#Anonymisierung)
 ***
 
 # Datenprüfung
