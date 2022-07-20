@@ -32,13 +32,8 @@ c) _systematische umfangreiche Überwachung öffentlich zugänglicher Bereiche._
 <br>
 Die Rohdaten enthalten umfangreiche personenbezogene Daten. Dazu zählen Name, Geschlecht, Geburtsdatum, Sterbedatum (falls vorhanden), Geburtsort, Adresse, Familienstand, Krankenversicherung, Gesundheitsdaten, ethnische Daten und Religionszugehörigkeit.
 Die Beantwortung der Forschungsfrage erfordert die Speicherung und Verarbeitung eines Teils dieser Informationen. Die Datenextraktion und -analyse sowie Speicherung wird auf folgende personenbezogene Daten reduziert:<br>
-<br>
 * ID
 * AGE (BIRTHDATE, DEATHDATE)
-* RACE
-* ETHNICITY
-* GENDER
-<br>
 
 ***
 
