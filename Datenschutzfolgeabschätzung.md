@@ -1,5 +1,5 @@
 ## Kurzbeschreibung des Projekts
-Wir, als Krankenkasse, wollen untersuchen, inwiefern Übergewicht mit unterschiedlichen Erkrankungen korreliert, also, ob nachweislich festzustellen ist, dass Menschen mit Übergewicht häufiger an bestimmten Krankheiten erkranken. Um die Auswirkungen von Übergewicht in einem frühen Stadium erfassen zu können, soll überprüft werden, ob Übergewicht Auswirkungen auf den Blutdruck, auf die Herzfrequenz, auf den Glucose-Wert im Blut und/oder auf den Cholesterinspiegel hat.
+Wir, als Krankenkasse, wollen untersuchen, inwiefern Übergewicht mit unterschiedlichen Erkrankungen korreliert. Um die Auswirkungen von Übergewicht in einem frühen Stadium erfassen zu können, soll überprüft werden, ob Übergewicht Auswirkungen auf den Blutdruck und auf die Herzfrequenz hat.
 Sind deutliche Zusammenhänge zu erkennen, so sollen angepasste Sportprogramme, Selbsthilfegruppen und Ernährungscoachings angeboten werden.
 <br>
 
