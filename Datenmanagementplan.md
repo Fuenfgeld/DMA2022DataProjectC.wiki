@@ -1,4 +1,4 @@
-## Inhaltsverzeichnis
+# Inhaltsverzeichnis
 1. [Administrative Daten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#1-administrative-daten)<br>
 2. [Verantwortlichkeiten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#2-verantwortlichkeiten)<br>
 3. [Datenmanagement](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#3-datenmanagement)<br>
@@ -7,7 +7,7 @@
 3.3 [Datendokumentation und Metadaten erstellen](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#33-datendokumentation-und-metadaten-erstellen)<br>
 3.4 [Data Sharing](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#34-data-sharing)
 ***
-## 1. Administrative Daten
+# 1. Administrative Daten
 
 | |Beschreibung|
 |--------|--------|
@@ -21,7 +21,7 @@
 |Relevante Policies| n.a.|
 |Datum der Erstellung/Änderung DMP, Version|<21-07-2022, Version 1.0>|
 ***
-## 2. Verantwortlichkeiten
+# 2. Verantwortlichkeiten
 
 Name | Rolle | Kontakt|
 |--------|--------|-------- |
@@ -30,9 +30,9 @@ Name | Rolle | Kontakt|
 | Sofia Henninger |Forscher, Datenmanager| sofia.henninger@master-bids.de|
 ***
 
-## 3. Datenmanagement
+# 3. Datenmanagement
 
-### 3.1 Datenerhebung (Daten generieren und bearbeiten)
+## 3.1 Datenerhebung (Daten generieren und bearbeiten)
 **A. Beschreibung der Forschungsdaten** <br>
 <br>
 Es erfolgt eine Sekundäranalyse auf bereits existierenden Datenbeständen. Die Daten werden von einem einzigen Krankenhaus zur Verfügung gestellt. Das Krankenhaus sammelt Daten gruppiert nach Erkrankung in identisch aufgebauten Tabellen. Die Konsistenz der Datenbereitstellung je Krankheit erleichtert die Auswertung, über unterschiedliche Krankheiten hinweg, enorm.<br>
@@ -70,7 +70,7 @@ Die statistische Analyse erfolgt unter der Verwendung von pandas. Pandas ist ein
 Ebenso wird die Bibliothek seaborn zu Analysezwecke herangezogen. Seaborn ist eine Python-Datenvisualisierungsbibliothek, die auf matplotlib basiert. Sie bietet eine High-Level-Schnittstelle zum Zeichnen attraktiver und informativer statistischer Grafiken.<br>
 <br>
 
-### 3.2 Datenspeicherung und Datenzugriff<br>
+## 3.2 Datenspeicherung und Datenzugriff<br>
 Die Rohdaten werden in Google Drive und in diesem GitHub Repository gespeichert.<br>
 Näheres zur Datensicherheit und dem Schutz von sensiblen Daten während der Forschungsarbeit ist der [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung) zu entnehmen.<br>
 <br>
@@ -88,10 +88,10 @@ Speicherung und Backup werden während der Projektlaufzeit durch die Verwendung 
 Während der Forschung haben ausschließlich die Projektmitarbeiter Zugriff zu den Daten. Anhand der für jede Tabelle gebildeten Hashsumme als Identifikator kann überprüft werden, ob es sich bei der vorliegende Tabelle um die Original-Quelltabelle handelt.<br>
 Da mit personenbezogenen Daten gearbeitet wird, müssen die in diesem Zusammenhang geltenden Rechtsvorschriften eingehalten werden. Genaueres zu diesem Thema wird in der [Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung) beschrieben.<br>
 
-### 3.3 Datendokumentation und Metadaten erstellen<br>
+## 3.3 Datendokumentation und Metadaten erstellen<br>
 Die Datendokumentation erfolgt in diesem GitHub Repository unter [Datendokumentation](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datendokumentation-und-Metadaten).
 
-### 3.4 Data Sharing
+## 3.4 Data Sharing
 **A. Publikation, Verfügbarmachung der Daten**<br>
 Alle Daten werden verfügbar gemacht. Sensible Daten, wie die **.csv-Quelldaten* sind davon ausgenommen und stehen nur den Projektmitarbeitern über einen privaten Google Drive Ordner zur Verfügung.<br>
 Die öffentlichen Daten sind als [Datenbankdatei](#) in einem öffentlichen Google Drive Ordner abgelegt.<br>
