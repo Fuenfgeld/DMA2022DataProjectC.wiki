@@ -12,7 +12,7 @@ Jetzt will er seinen Vorgesetzten davon überzeugen, dass Übergewicht mit einer
 ## Probleme / Anforderungen des Projekts
 
 "Paul stellt seinem Chef seinen Plan vor. Für seine Forschungsarbeit will Paul Daten aus der elektronischen Patientenakte verwenden.<br>
-Pauls Chef legt großen Wert darauf, das Paul verantwortungsvoll mit den hochsensiblen Gesundheitsdaten umgeht. Er will, dass das Ganze als repräsentative Studie umgesetzt wird. Besonders wichtig ist ihm auch, dass er bei jedem Schritt nachvollziehen kann, was genau passiert. Auch den Projektverlauf muss Paul transparent machen. Zudem soll jeder die Analysen durchführen können, auch sich im Detail mit der Technik auseinander setzen zu müssen. <br>
+Pauls Chef legt großen Wert darauf, das Paul verantwortungsvoll mit den hochsensiblen Gesundheitsdaten umgeht. Er will, dass das Ganze als repräsentative Studie umgesetzt wird. Besonders wichtig ist ihm auch, dass er bei jedem Schritt nachvollziehen kann, was genau passiert. Zudem soll jeder die Analysen durchführen können, auch sich im Detail mit der Technik auseinander setzen zu müssen. Auch den Projektverlauf muss Paul transparent machen.<br>
 Leider hat Paul keinerlei Erfahrungen wie genau er das anstellen soll – er kennt sich lediglich mit der Analyse aus.<br>
 Wie kommt er nun also von A nach B?<br>
 Paul holt sich einen Experten für Datenverarbeitung mit ins Boot.“ <br>
