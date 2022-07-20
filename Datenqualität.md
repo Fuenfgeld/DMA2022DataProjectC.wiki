@@ -1,12 +1,9 @@
-# Einleitung
-
+## Einleitung
 Datenqualität ist ein Maß für die Korrektheit der Daten. Eine niedrige Datenqualität meint dabei meist, dass Daten fehlen, sie inkorrekt oder inkonsistent sind. Die Datenqualität ist vor allem wichtig um richtige Analysen und Entscheidungen abzuleiten und gibt einem einen Indikator, ob die individuelle Forschungsfrage mit den vorliegenden Daten beantwortet werden kann. 
-
-# Messung der Datenfehler
 
 Zur Überprüfung der Qualität der Rohdaten für die vorgestellte Forschungsfrage werden folgende Merkmale betrachtet:
 
-## Prozentualer Anteil von Null-Werten im jedem Merkmal
+# 1. Prozentualer Anteil von Null-Werten im jedem Merkmal
 
 Die Rohdaten werden [hier](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/blob/main/src/ETL.ipynb#NULL-Values) auf die Anzahl an NULL-Values überprüft. Weisen mehr als **ein drittel der Daten** Lücken in der Kodierung auf, wird ein Fehler in der Verfassung angenommen und die Daten müssen manuell überprüft werden.<br>
 ### Ergebnis:
@@ -15,7 +12,7 @@ Die Rohdaten werden [hier](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProj
 ⟹ Es konnten **keine** Null-Werte in den Rohdaten gefunden werden.
 
 
-## Prüfung auf Duplikate
+# 2. Prüfung auf Duplikate
 
 Duplikate verfälschen die Ergebnisse des Analyseteil durch Steigerung der Grundgesamtheit mit gleichen Werten. Somit müssen die Daten in den einzelnen Dateien auf [Duplikate geprüft werden](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/blob/main/src/ETL.ipynb#Pr%C3%BCfung-auf-Duplikate), um gleiche Messungen zu finden und gegebenenfalls im ETL-Prozess zu entfernen.<br>
 ### Ergebnis:
@@ -26,7 +23,7 @@ Duplikate verfälschen die Ergebnisse des Analyseteil durch Steigerung der Grund
 
 ⟹ Es wurde 20608 Duplikate in der *observation*-Datei gefunden. Dies liegt daran, dass Patienten mehrmals die gleiche Beobachtung kodiert bekommen haben und ist somit für unsere Forschungsfrage nicht relevant.
 
-## Prozentualer Anteil an Gewichts- und BMI-Werten im Datensatz
+# 3. Prozentualer Anteil an Gewichts- und BMI-Werten im Datensatz
 
 Für unsere Forschungsfrage sind BMI-Werte relevant und müssen [für den Patienten mindestes einmal kodiert sein](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/blob/main/src/ETL.ipynb#Prozentuales-Anzahl-von-Gewichts-und-BMI-Werten-f%C3%BCr-Patieten). Um die Forschungsfrage mit den vorliegenden Daten beantworten zu können, sollten auch hier mindestens **ein drittel der Daten** mit einen BMI kodiert sein.<br>
 ### Ergebnis:
