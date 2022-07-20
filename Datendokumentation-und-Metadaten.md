@@ -26,7 +26,7 @@ conditions.csv | Krankheitsdiagnosen und Zustände des Patientens.
 
 ## Datenaufbau
 
-Der Aufbau der Tabellen wurde aus der [SYNTHEA<sup>TM</sup>: CSV-Export](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary)-Dokumentation übernommen. Dabei werden folgende medizinische Kodierungsstandards verwendet:
+Die einzelnen _csv_-Daten sind wie im folgenden Tabellen gezeigt aufgebaut und verwenden dabei werden zwei medizinische Kodierungsstandards:
 - [SNOMED-CT](https://www.snomed.org/)
 - [LOINC](https://loinc.org/)
 
