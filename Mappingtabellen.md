@@ -1,3 +1,15 @@
+## Inhaltsverzeichnis
+1. [Übersicht](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#anonymisierung)<br>
+2. [Schritt Anonymisierung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#datenpr%C3%BCfung)<br>
+3. [Schritt Vorfilterung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#vergr%C3%B6berung-der-daten)<br>
+4. [Schritt Zwischenspeicherung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#vergr%C3%B6berung-der-daten)<br>
+5. [Mappingtabellen Sternschema](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#vergr%C3%B6berung-der-daten)<br>
+5.1 [Mappingtabelle Dimensionstabelle *patientsDimension*](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#1-prozentualer-anteil-von-null-werten-bei-jedem-merkmal)<br>
+5.2 [Mappingtabelle Dimensionstabelle  *diseaseDimension*](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#2-pr%C3%BCfung-auf-duplikate)<br>
+5.3 [Mappingtabelle Faktentabelle *fact_table*](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#3-prozentualer-anteil-an-gewichts--und-bmi-werten-im-datensatz)<br>
+
+***
+
 # Übersicht
 Folgende Abbildung zeigt die einzelnen Transformationsschritte die der Datensatz während des ETL-Prozesses durchläuft:<br>
 <br>
