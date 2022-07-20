@@ -16,7 +16,7 @@ Datei | Beschreibung
 -- | --
 patients.csv | Demografische Patientendaten.
 observations.csv | Patientenbeobachtungen einschließlich Vitalfunktionen und Laborberichten.
-conditions.csv | Krankheitsdiagnosen und Zustände des Patientens.
+conditions.csv | Krankheitsdiagnosen und Zustände des Patienten.
 
 
 <!--EndFragment-->
