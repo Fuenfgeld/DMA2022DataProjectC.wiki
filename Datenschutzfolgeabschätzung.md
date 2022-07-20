@@ -1,3 +1,13 @@
+## Inhaltsverzeichnis
+1. [Kurzbeschreibung des Projekts](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#anonymisierung)<br>
+2. [Prüfen der Notwendigkeit einer Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#datenpr%C3%BCfung)<br>
+3. [Personenbezogene Daten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#vergr%C3%B6berung-der-daten)<br>
+4. [Mögliche Risiken](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#vergr%C3%B6berung-der-daten)<br>
+5. [Schutzmaßnahmen](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#vergr%C3%B6berung-der-daten)<br>
+6. [Grad des Risikos laut Risikoanalyse](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#vergr%C3%B6berung-der-daten)<br>
+***
+
+
 ## Kurzbeschreibung des Projekts
 Wir, als Krankenkasse, wollen untersuchen, inwiefern Übergewicht mit unterschiedlichen Erkrankungen korreliert. Um die Auswirkungen von Übergewicht in einem frühen Stadium erfassen zu können, soll überprüft werden, ob Übergewicht Auswirkungen auf den Blutdruck und auf die Herzfrequenz hat.
 Sind deutliche Zusammenhänge zu erkennen, so sollen angepasste Sportprogramme, Selbsthilfegruppen und Ernährungscoachings angeboten werden.
@@ -48,7 +58,7 @@ Tendenziell besteht das Risiko, dass die Analyse-Ergebnissen zur Ableitung von D
 Alternativ könnte Schadsoftware die Daten unbrauchbar machen.
 <br>
 
-### Weitere Risiken
+### Kontaminierung mittels Schadsoftware
 Nach Abschluss der Studie erfolgt kein Update und keine weitere Überprüfung der hier dokumentierten Codes. Für eine korrekte Ausführung der Analyse sind bestimmte Softwarebibliotheken von Nöten. Zugrundeliegende Infrastrukturdienste wie GitHub oder Google Drive können vom Betreiber eingestellt werden. Für mögliche Kontamination mit Malware oder Schadsoftware kann keine Haftung übernommen werden. Die Ausführung der Codes erfolgt auf eigenes Risiko.
 <br>
 
