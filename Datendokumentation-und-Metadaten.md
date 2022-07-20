@@ -1,6 +1,6 @@
 ## Verwendete Daten [[1]](#1)
 
-Die verwendeten Daten zur Beantwortung der Forschungsfragen liegen im [CSV-Format](https://www.w3.org/TR/tabular-data-primer/) vor. Es wurden vier unterschiedliche Krankheitsbilder betrachtet:
+Die verwendeten Daten zur Beantwortung der Forschungsfragen liegen im [_csv_-Format](https://www.w3.org/TR/tabular-data-primer/) vor. Es wurden vier unterschiedliche Krankheitsbilder betrachtet:
 
 * Asthma
 * Gallstones
