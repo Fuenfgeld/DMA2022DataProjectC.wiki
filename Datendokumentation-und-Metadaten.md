@@ -26,7 +26,7 @@ conditions.csv | Krankheitsdiagnosen und Zustände des Patientens.
 
 ## Datenaufbau
 
-Die einzelnen _csv_-Daten sind wie im folgenden Tabellen gezeigt aufgebaut und verwenden dabei werden zwei medizinische Kodierungsstandards:
+Die einzelnen _csv_-Daten sind wie im folgenden Tabellen gezeigt aufgebaut und verwenden dabei zwei medizinische Kodierungsstandards:
 - [SNOMED-CT](https://www.snomed.org/)
 - [LOINC](https://loinc.org/)
 
