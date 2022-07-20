@@ -1,10 +1,10 @@
 ## Inhaltsverzeichnis
-1. [Kurzbeschreibung des Projekts](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung#kurzbeschreibung-des-projekts)<br>
-2. [Prüfen der Notwendigkeit einer Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung#pr%C3%BCfen-der-notwendigkeit-einer-datenschutzfolgeabsch%C3%A4tzung-dsfa)<br>
-3. [Personenbezogene Daten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung#personenbezogene-daten)<br>
-4. [Mögliche Risiken](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung#m%C3%B6gliche-risiken)<br>
-5. [Schutzmaßnahmen](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung#schutzma%C3%9Fnahmen)<br>
-6. [Grad des Risikos laut Risikoanalyse](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung#grad-des-risikos-laut-risikoanalyse)<br>
+* [Kurzbeschreibung des Projekts](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung#kurzbeschreibung-des-projekts)<br>
+* [Prüfen der Notwendigkeit einer Datenschutzfolgeabschätzung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung#pr%C3%BCfen-der-notwendigkeit-einer-datenschutzfolgeabsch%C3%A4tzung-dsfa)<br>
+* [Personenbezogene Daten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung#personenbezogene-daten)<br>
+* [Mögliche Risiken](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung#m%C3%B6gliche-risiken)<br>
+* [Schutzmaßnahmen](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung#schutzma%C3%9Fnahmen)<br>
+* [Grad des Risikos laut Risikoanalyse](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung#grad-des-risikos-laut-risikoanalyse)<br>
 ***
 
 
