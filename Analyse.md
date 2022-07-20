@@ -1,6 +1,21 @@
+# Inhaltsverzeichnis
+1. [Forschungsfrage](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#1-administrative-daten)<br>
+2. [Explorative Analyse der Daten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#2-verantwortlichkeiten)<br>
+3. [Beantwortung der Forschungsfrage](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#3-datenmanagement)<br>
+3.1 [Verteilung der Krankheiten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#31-datenerhebungdaten-generieren-und-bearbeiten)<br>
+3.2 [Assoziation zwischen BMI-Werten und den Krankheiten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#32-datenspeicherung-und-datenzugriff)<br>
+3.3 [Korrelation BMI vs. Krankheiten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#33-datendokumentation-und-metadaten-erstellen)<br>
+3.4 [Vorhersage mittels Entscheidungsbaum](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#33-datendokumentation-und-metadaten-erstellen)<br>
+4. [Future Work](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#3-datenmanagement)<br>
+5. [Quellen](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#3-datenmanagement)<br>
+
+***
+
 # [Forschungsfrage](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki)
 
 Inwiefern korreliert Übergewicht mit unterschiedlichen Erkrankungen? Sind also Menschen mit Übergewicht häufiger an bestimmten Krankheiten erkrankt?
+
+***
 
 # Explorative Analyse der Daten
 
@@ -10,7 +25,7 @@ Der Body-Mass-Index, kurz BMI, ist ein Index, um das Verhältnis von Körpergewi
 
 <img src="https://github.com/Fuenfgeld/DMA2022DataProjectC/blob/main/images/ageXbmi_distribution.svg" width="480">
 
-
+***
 
 # Beantwortung der Forschungsfrage
 
@@ -37,7 +52,7 @@ Um einen Zusammenhang zwischen Übergewicht und den Krankheiten zu finden, müss
 |>=25 & < 30 | übergewichtig
 |>=30 | adipös (fettleibig)
 
-## Korrelation
+## Korrelation BMI vs. Krankheiten
 Anschließend haben wir uns die Verteilung der BMI-Werte zu den Top 10 Krankheiten veranschaulicht.<br>
 Dazu haben wir [Boxplots](https://de.wikipedia.org/wiki/Box-Plot) und ihre zugehörigen [Verteilungsfunktionen](https://de.wikipedia.org/wiki/Verteilungsfunktion) erstellt.<br>
 Code: [`Beantwortung der Forschungsfrage`](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/blob/main/src/analysis.ipynb#Beantwortung-der-Forschungsfrage)
@@ -69,6 +84,8 @@ Code: [`Entscheidungsbaum`](https://nbviewer.org/github/Fuenfgeld/DMA2022DataPro
 _Abbildung 3: Aufbau eines einfachen Entscheidungsbaums für die Top 10 Krankheiten durch den [Gini Index](https://medium.com/analytics-steps/understanding-the-gini-index-and-information-gain-in-decision-trees-ab4720518ba8)._
 
 Dabei zeigt sich das der diastolische Blutdruck mit <= 93.5 die größten Teilmengen zu den Krankheiten begrenzt. Der BMI folgt auf der zweiten Ebene und zeigt dort eine Abgrenzung von <= 24.75, welches sich mit der Kategorie Übergewicht BMI >= 25 ergänzt.
+
+***
 
 # Future Work
 
