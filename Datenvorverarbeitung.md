@@ -1,15 +1,16 @@
 ## Inhaltsverzeichnis
-1. [Anonymisierung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#1-administrative-daten)<br>
-2. [Datenprüfung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#2-verantwortlichkeiten)<br>
-2.1 [Null-Werte](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#31-datenerhebungdaten-generieren-und-bearbeiten)<br>
-2.2 [Duplikate](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#32-datenspeicherung-und-datenzugriff)<br>
-2.3 [Anteil an Gewichts- und BMI-Werten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#33-datendokumentation-und-metadaten-erstellen)<br>
-3. [Vergröberung der Daten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#3-datenmanagement)<br>
+1. [Anonymisierung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#anonymisierung)<br>
+2. [Datenprüfung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#datenpr%C3%BCfung)<br>
+2.1 [Null-Werte](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#1-prozentualer-anteil-von-null-werten-bei-jedem-merkmal)<br>
+2.2 [Duplikate](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#2-pr%C3%BCfung-auf-duplikate)<br>
+2.3 [Anteil an Gewichts- und BMI-Werten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#3-prozentualer-anteil-an-gewichts--und-bmi-werten-im-datensatz)<br>
+3. [Vergröberung der Daten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#vergr%C3%B6berung-der-daten)<br>
 
 ***
 
 # Anonymisierung
 
+[`Anonymisierung`](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/blob/main/src/ETL.ipynb#Anonymisierung)
 ***
 
 # Datenprüfung
@@ -20,7 +21,8 @@ Zur Überprüfung der Qualität der Rohdaten für die vorgestellte Forschungsfra
 
 ## 1. Prozentualer Anteil von Null-Werten bei jedem Merkmal
 
-Die Rohdaten werden [hier](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/blob/main/src/ETL.ipynb#NULL-Values) auf die Anzahl an NULL-Values überprüft. Weisen mehr als **ein drittel der Daten** Lücken in der Kodierung auf, wird ein Fehler in der Verfassung angenommen und die Daten müssen manuell überprüft werden.<br>
+Die Rohdaten werden auf die Anzahl an NULL-Values überprüft. Weisen mehr als **ein drittel der Daten** Lücken in der Kodierung auf, wird ein Fehler in der Verfassung angenommen und die Daten müssen manuell überprüft werden.<br>
+Code: [`NULL-Values`](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/blob/main/src/ETL.ipynb#NULL-Values)
 ### Ergebnis:
 > _Found 0.0% null-values._<br> 
 
@@ -29,7 +31,8 @@ Die Rohdaten werden [hier](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProj
 
 ## 2. Prüfung auf Duplikate
 
-Duplikate verfälschen die Ergebnisse des Analyseteil durch Steigerung der Grundgesamtheit mit gleichen Werten. Somit müssen die Daten in den einzelnen Dateien auf [Duplikate geprüft werden](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/blob/main/src/ETL.ipynb#Pr%C3%BCfung-auf-Duplikate), um gleiche Messungen zu finden und gegebenenfalls im ETL-Prozess zu entfernen.<br>
+Duplikate verfälschen die Ergebnisse des Analyseteil durch Steigerung der Grundgesamtheit mit gleichen Werten. Somit müssen die Daten in den einzelnen Dateien auf Duplikate geprüft werden, um gleiche Messungen zu finden und gegebenenfalls im ETL-Prozess zu entfernen.<br>
+Code: [`Duplikate`](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/blob/main/src/ETL.ipynb#Pr%C3%BCfung-auf-Duplikate)
 ### Ergebnis:
 > _Found 0 duplicate-values in *careplans*._<br>
 > _Found 0 duplicate-values in *conditions*._<br>
@@ -40,7 +43,8 @@ Duplikate verfälschen die Ergebnisse des Analyseteil durch Steigerung der Grund
 
 ## 3. Prozentualer Anteil an Gewichts- und BMI-Werten im Datensatz
 
-Für unsere Forschungsfrage sind BMI-Werte relevant und müssen [für den Patienten mindestes einmal kodiert sein](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/blob/main/src/ETL.ipynb#Prozentuales-Anzahl-von-Gewichts-und-BMI-Werten-f%C3%BCr-Patieten). Um die Forschungsfrage mit den vorliegenden Daten beantworten zu können, sollten auch hier mindestens **ein drittel der Daten** mit einen BMI kodiert sein.<br>
+Für unsere Forschungsfrage sind BMI-Werte relevant und müssen für den Patienten mindestes einmal kodiert sein. Um die Forschungsfrage mit den vorliegenden Daten beantworten zu können, sollten auch hier mindestens **ein drittel der Daten** mit einen BMI kodiert sein.<br>
+Code: [`Anteil an Gewichts- und BMI-Werten`](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/blob/main/src/ETL.ipynb#Prozentuales-Anzahl-von-Gewichts-und-BMI-Werten-f%C3%BCr-Patieten)
 ### Ergebnis:
 > _Total number of patients: 1326._
 > _Found 450 patients (33.9%) with 3539 BMI-values._
@@ -51,4 +55,7 @@ Für unsere Forschungsfrage sind BMI-Werte relevant und müssen [für den Patien
 
 
 # Vergröberung der Daten 
-Um Patienten nicht anhand ihrer sekundären Stammdatenattribute identifizieren zu können wird eine Datenvergröberung des Geburtsdatums vorgenommen. Es wird lediglich das Alter eines jeden Patienten und nicht sein genaues Geburts- und Sterbedatum (falls vorhanden) gespeichert. Das Alter errechnet sich aus der Differenz von Sterbe- und Geburtsdatum bzw. aus der Differenz des heutigen Tages und dem Geburtsdatum.
+Um Patienten nicht anhand ihrer sekundären Stammdatenattribute identifizieren zu können wird eine Datenvergröberung des Geburtsdatums vorgenommen. Es wird lediglich das Alter eines jeden Patienten und nicht sein genaues Geburts- und Sterbedatum (falls vorhanden) gespeichert. Das Alter errechnet sich aus der Differenz von Sterbe- und Geburtsdatum bzw. aus der Differenz des heutigen Tages und dem Geburtsdatum.<br>
+Code: 
+[`Vorfilterung`](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/blob/main/src/ETL.ipynb#Vorfilterung-der-Datens%C3%A4tze),
+[`Vergröberung`](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/blob/main/src/ETL.ipynb#Dimensionstabelle-patientDimension)
