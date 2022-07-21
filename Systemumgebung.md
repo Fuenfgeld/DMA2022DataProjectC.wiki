@@ -1,8 +1,4 @@
-## Aufbewahrungsort der Daten
-
-## Ausführungsort des Codes
-
-## Versionsinformation 
+# Versionsinformation 
 Folgende Pakete werden genutzt: 
 Paket| Version| Zweck| 
 -- | -- | -- | 
