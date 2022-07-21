@@ -1,10 +1,10 @@
 ## Inhaltsverzeichnis
-* [Einleitung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit/_edit#einleitung)<br>
+* [Einleitung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit#einleitung)<br>
 * [Continuous Integration](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit#continuous-integration)<br>
 * [Logging Konzept](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit#logging-konzept)<br>
 * [Tests](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit#tests)<br>
 * [Release Management](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit#release-management)<br>
-* [Reproduzierbarkeit](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit/_edit#reproduzierbarkeit)<br>
+* [Reproduzierbarkeit](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit#reproduzierbarkeit)<br>
 ***
 # Einleitung
 Um sicherzustellen, dass der ETL-Prozess und die Analyse fehlerfrei läuft, wird das GitHub Repository um eine [CI](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit/_edit#continuous-integration) ergänzt. <br>
