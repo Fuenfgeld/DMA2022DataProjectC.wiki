@@ -1,8 +1,8 @@
 ## Inhaltsverzeichnis
-* [Continuous Integration](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung#kurzbeschreibung-des-projekts)<br>
-* [Logging Konzept](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung#pr%C3%BCfen-der-notwendigkeit-einer-datenschutzfolgeabsch%C3%A4tzung-dsfa)<br>
-* [Tests](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung#personenbezogene-daten)<br>
-* [Release Management](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung#m%C3%B6gliche-risiken)<br>
+* [Continuous Integration](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit#continuous-integration)<br>
+* [Logging Konzept](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit#logging-konzept)<br>
+* [Tests](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit#tests)<br>
+* [Release Management](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit#release-management)<br>
 ***
 
 # Continuous Integration
