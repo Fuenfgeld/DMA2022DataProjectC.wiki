@@ -40,7 +40,7 @@ Es erfolgt eine Sekundäranalyse auf bereits existierenden Datenbeständen. Die 
 Die numerischen [Daten](https://github.com/Fuenfgeld/DMA2022DataProjectC/tree/main/data) werden im *csv*-Format zur Verfügung gestellt. Dabei gibt es je nach Datei 400 - 250.000 Zeilen. In den Daten befinden sich keine Freitext-Angaben. Alles wurde mit kontrolliertem Vokabular beschrieben. Jede Beschreibung ist einem eindeutigen Code zugeordnet.
 <br>
 Die einzelnen *csv*-Dateien pro Krankheitsbild sind gemeinsam in einem Ordner abgelegt.<br>
-Der Aufbau der Quelldaten wird unter dem Punkt [Beschreibung der Quelldaten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datendokumentation-und-Metadaten#datenaufbau) genauer beschrieben.
+Der Aufbau der Quelldaten wird unter dem Punkt [Beschreibung der Quelldaten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datendokumentation-und-Metadaten#datenaufbau) genauer beschrieben.<br>
 <br>
 
 **B. Metadaten**<br>
@@ -67,6 +67,7 @@ Die Rohdatenverarbeitung durchläuft folgende Verarbeitungsschritte:
 <br>
 Die statistische Analyse erfolgt unter der Verwendung von pandas. Pandas ist eine Programmbibliothek zur Verarbeitung und Analyse von Daten in der Programmiersprache Python. Insbesondere enthält sie Datenstrukturen und Operatoren für den Zugriff auf numerische Tabellen und Zeitreihen.<br>
 Ebenso wird die Bibliothek seaborn zu Analysezwecke herangezogen. Seaborn ist eine Python-Datenvisualisierungsbibliothek, die auf matplotlib basiert. Sie bietet eine High-Level-Schnittstelle zum Zeichnen attraktiver und informativer statistischer Grafiken.<br>
+Alle verwendeten Bibliotheken und ihre zugehörigen Versionen sind unter [Systemumgebung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Systemumgebung) dokumentiert.<br>
 <br>
 
 ## 3.2 Datenspeicherung und Datenzugriff<br>
