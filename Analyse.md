@@ -59,7 +59,7 @@ Anschließend haben wir uns die Verteilung der BMI-Werte zu den Top 10 Krankheit
 Dazu haben wir [Boxplots](https://de.wikipedia.org/wiki/Box-Plot) und ihre zugehörigen [Verteilungsfunktionen](https://de.wikipedia.org/wiki/Verteilungsfunktion) erstellt.<br>
 Code: [`Beantwortung der Forschungsfrage`](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/blob/main/src/analysis.ipynb#Beantwortung-der-Forschungsfrage)
 
-<img src="https://github.com/Fuenfgeld/DMA2022DataProjectC/blob/main/images/distribution.svg" width="1080">
+![AnalyseDiagramm](https://raw.githubusercontent.com/Fuenfgeld/DMA2022DataProjectC/main/images/distribution.svg)
 
 _Abbildung 3: Verteilung der BMI Werte zu den einzelnen Erkrankungsdiagnosen._
 
