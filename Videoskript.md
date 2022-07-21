@@ -75,10 +75,6 @@ Paul ist zufrieden und fragt Lena nun: "Wie können wir sicherstellen, dass jede
 <br>
 _**Start screen recording:** ci.yml in GitHub Repository öffnen. Mit dem Maus-Zeiger die entsprechenden Abschnitte markieren._
 
-// TODO: BEHALTEN?
-"In diesem Skript wird die CI aufgesetzt. Nach der Definition der Systemumgebung werden die notwendige Python- und Java-Version festgelegt. Anschließend werden die erforderlichen Bibliotheken installieren. Im letzten Teil sind die Befehle zu sehen, mit denen das Jupyter Notebook ausgeführt werden kann.<br>
-Im unteren Abschnitt der Datei wird das Release Management organisiert. Hier wird definiert, was nach erfolgreichem Durchlauf der Pipeline wo gespeichert werden soll."
-
 _Zurück in das GitHub Repository. Aufzeigen, wo die Releases zu finden sind.<br>
 Auf 'Release' klicken -> auf den letzten 'Release/artefacts.zip/artefacts-for-release/etl-log.json' klicken. Kurz erklären, was in der Datei zu finden ist._
 
