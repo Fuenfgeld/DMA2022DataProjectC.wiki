@@ -1,10 +1,10 @@
 ## Inhaltsverzeichnis
-1. [Anonymisierung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#anonymisierung)<br>
-2. [Datenprüfung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#datenpr%C3%BCfung)<br>
-2.1 [Null-Werte](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#1-prozentualer-anteil-von-null-werten-bei-jedem-merkmal)<br>
-2.2 [Duplikate](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#2-pr%C3%BCfung-auf-duplikate)<br>
-2.3 [Anteil an Gewichts- und BMI-Werten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#3-prozentualer-anteil-an-gewichts--und-bmi-werten-im-datensatz)<br>
-3. [Vergröberung der Daten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#vergr%C3%B6berung-der-daten)<br>
+* [Anonymisierung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#anonymisierung)<br>
+* [Datenprüfung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#datenpr%C3%BCfung)<br>
+    * [Null-Werte](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#1-prozentualer-anteil-von-null-werten-bei-jedem-merkmal)<br>
+    * [Duplikate](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#2-pr%C3%BCfung-auf-duplikate)<br>
+    * [Anteil an Gewichts- und BMI-Werten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#3-prozentualer-anteil-an-gewichts--und-bmi-werten-im-datensatz)<br>
+* [Vergröberung der Daten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#vergr%C3%B6berung-der-daten)<br>
 
 ***
 
