@@ -1,11 +1,11 @@
 ## Inhaltsverzeichnis
-1. [Administrative Daten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#1-administrative-daten)<br>
-2. [Verantwortlichkeiten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#2-verantwortlichkeiten)<br>
-3. [Datenmanagement](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#3-datenmanagement)<br>
-3.1 [Datenerhebung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#31-datenerhebungdaten-generieren-und-bearbeiten)<br>
-3.2 [Datenspeicherung und Datenzugriff](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#32-datenspeicherung-und-datenzugriff)<br>
-3.3 [Datendokumentation und Metadaten erstellen](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#33-datendokumentation-und-metadaten-erstellen)<br>
-3.4 [Data Sharing](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/_edit#34-data-sharing)
+1. [Administrative Daten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/#1-administrative-daten)<br>
+2. [Verantwortlichkeiten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/#2-verantwortlichkeiten)<br>
+3. [Datenmanagement](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/#3-datenmanagement)<br>
+3.1 [Datenerhebung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/#31-datenerhebungdaten-generieren-und-bearbeiten)<br>
+3.2 [Datenspeicherung und Datenzugriff](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/#32-datenspeicherung-und-datenzugriff)<br>
+3.3 [Datendokumentation und Metadaten erstellen](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/#33-datendokumentation-und-metadaten-erstellen)<br>
+3.4 [Data Sharing](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan/#34-data-sharing)
 ***
 # 1. Administrative Daten
 
