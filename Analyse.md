@@ -25,6 +25,8 @@ Der Body-Mass-Index, kurz BMI, ist ein Index, um das Verhältnis von Körpergewi
 
 <img src="https://github.com/Fuenfgeld/DMA2022DataProjectC/blob/main/images/ageXbmi_distribution.svg" width="480">
 
+_Abbildung 1: Verteilung der BMI-Werte zum Alter_
+
 ***
 
 # Beantwortung der Forschungsfrage
@@ -36,7 +38,7 @@ Code: [`Pie-chart`](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/bl
 
 ![disease_distribution](https://github.com/Fuenfgeld/DMA2022DataProjectC/blob/main/images/disease_distribution.svg)
 
-_Abbildung 1: Verteilung der Top 10 Krankheiten des Gesamt-Datensatzes nach Personen mit BMI Kodierungen._
+_Abbildung 2: Verteilung der Top 10 Krankheiten des Gesamt-Datensatzes nach Personen mit BMI Kodierungen._
 
 Für eine bessere Übersicht haben wir die Top 10 am häufigsten im Datensatz vorkommenden Krankheiten betrachtet. Aus dem Diagramm wird ersichtlich, dass fast 1/4 der kodierten Krankheiten auf [viral sinusitis](https://ada.com/de/conditions/bacterial-sinusitis/) (eine Virusinfektion der Nebenhöhle) zurückführen ist. Jedoch sind auch Krankheiten wie [Hypertension](https://www.who.int/news-room/fact-sheets/detail/hypertension) (Bluthochdruck) und [Prediabetes](https://en.wikipedia.org/wiki/Prediabetes) (Vorstadium des Diabetes mellitus) unter den Top 10 häufigsten Krankheiten, bei denen schon in anderen Studien ein Zusammenhang mit Übergewicht festgestellt wurde [[1]](#1),[[2]](#2).
 
@@ -59,7 +61,7 @@ Code: [`Beantwortung der Forschungsfrage`](https://nbviewer.org/github/Fuenfgeld
 
 <img src="https://github.com/Fuenfgeld/DMA2022DataProjectC/blob/main/images/distribution.svg" width="1080">
 
-_Abbildung 2: Verteilung der BMI Werte zu den einzelnen Erkrankungsdiagnosen._
+_Abbildung 3: Verteilung der BMI Werte zu den einzelnen Erkrankungsdiagnosen._
 
 Am Boxplot lässt sich nun gut erkennen, dass die meisten Patienten zum Zeitpunkt der Erkrankung mindestens an Übergewicht leiden ( BMI > 25) oder bei Hypertension, [Anemia](https://de.wikipedia.org/wiki/An%C3%A4mie), [Chronic sinusitis](https://www.icd10data.com/ICD10CM/Codes/J00-J99/J30-J39/J32-/J32.9), [Metabolic syndrome X](https://www.mayoclinic.org/diseases-conditions/metabolic-syndrome/symptoms-causes/syc-20351916) und Prediabetes sogar Richtung Fettleibigkeit gehen. In der Verteilungsfunktion lässt sich die relative Häufigkeit der Anzahl Erkrankten pro BMI gut veranschaulichen: Nimmt man zum Beispiel den BMI von ~ 28 sind bei den Krankheiten Hypertension und Prediabetes nur ca. 5% der Datenpunkte mit einen BMI <= 28, während es bei den anderen Krankheiten bei dem selben Wert schon ca. ~ 30 % beschrieben werden. 
 
@@ -81,7 +83,7 @@ Code: [`Entscheidungsbaum`](https://nbviewer.org/github/Fuenfgeld/DMA2022DataPro
 
 <img src="https://github.com/Fuenfgeld/DMA2022DataProjectC/blob/main/images/decision_tree.svg" width="1080">
 
-_Abbildung 3: Aufbau eines einfachen Entscheidungsbaums für die Top 10 Krankheiten durch den [Gini Index](https://medium.com/analytics-steps/understanding-the-gini-index-and-information-gain-in-decision-trees-ab4720518ba8)._
+_Abbildung 4: Aufbau eines einfachen Entscheidungsbaums für die Top 10 Krankheiten durch den [Gini Index](https://medium.com/analytics-steps/understanding-the-gini-index-and-information-gain-in-decision-trees-ab4720518ba8)._
 
 Dabei zeigt sich das der diastolische Blutdruck mit <= 93.5 die größten Teilmengen zu den Krankheiten begrenzt. Der BMI folgt auf der zweiten Ebene und zeigt dort eine Abgrenzung von <= 24.75, welches sich mit der Kategorie Übergewicht BMI >= 25 ergänzt.
 
