@@ -85,7 +85,7 @@ Auf 'Release' klicken -> auf den letzten 'Release/artefacts.zip/artefacts-for-re
 "In der Projektübersicht kannst du nun deine Releases an der rechten Seite sehen.<br> Wenn du auf eines der Releases klickst, dann kannst du die gespeicherten Dateien sehen. <br>
 Die `artifacts.zip` ist die Datei, in der die Status-Berichte gespeichert werden.<br>
 Schauen wir uns beispielsweise den Bericht des ETL-Prozesses an. Hier kann man die Versionen der verwendeten Bibliotheken ablesen. ('pandas ist installed with version 1.4.3')<br>
-Es wird außerdem vermerkt, ob eine erfolgreiche Verbindung mit der Datenbank hergestellt werden konnte ('Test ran successfully: Test connection to database'),<br> wieviel Duplikate im Datensatz gefunden wurden ('Found 0 duplicate-values in anonymized_patients')<br> oder wie lange es gedauert hat die Daten zu anonymisieren (' Anonymizing all data sets in 74101ms').
+Es wird außerdem vermerkt, ob eine erfolgreiche Verbindung mit der Datenbank hergestellt werden konnte ('Test ran successfully: Test connection to database'),<br> wieviel Duplikate im Datensatz gefunden wurden ('Found 0 duplicate-values in anonymized_patients')<br> oder wie lange es gedauert hat die Daten zu anonymisieren (' Anonymizing all data sets in 114s').
 ***
 
 ---
