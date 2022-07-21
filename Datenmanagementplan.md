@@ -57,10 +57,9 @@ Die Datenverarbeitung erfolgt unter der Verwendung eines Systems zur Versionskon
 Die Rohdatenverarbeitung durchläuft folgende Verarbeitungsschritte:
 * Laden der *.csv-Quelldaten in eine SQLite3 Datenbank
 * Kontrolle der Konsistenz und [Qualität](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenqualit%C3%A4t) der Rohdaten
-* Maßnahmen zur Qualitätssicherung
-* Vergröberung
 * Anonymisierung
-* Transformation
+* Filterung und Vergröberung
+* Transformation: Überführung der Daten ins [Sternschema](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschema)
 * Analyse
 <br>
 
