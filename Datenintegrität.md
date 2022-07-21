@@ -25,11 +25,11 @@ Die Daten werden auf GitHub und Google-Drive gehostet und werden in der Cloud ge
 
  Attribut| Prüfungarts | Untere Grenze | Obere Grenze |
 -- | -- | -- | -- |
-`weight` | Gültiger Wertebreich | 0.5  | 600 | 
-`height` | Gültiger Wertebreich | 0.25 | 280 | 
-`bmi` | Gültiger Wertebreich | 5 | 100 | 
-`heart_rate` | Gültiger Wertebreich | 20 | 280 | 
-`diastolic_blood_pressure` & `systolic_blood_pressure` | Vergleich Untereinander | `diastolic_blood_pressure` | `systolic_blood_pressure` |
+`weight` | Gültiger Wertebereich | 0.5  | 600 | 
+`height` | Gültiger Wertebereich | 0.25 | 280 | 
+`bmi` | Gültiger Wertebereich | 5 | 100 | 
+`heart_rate` | Gültiger Wertebereich | 20 | 280 | 
+`diastolic_blood_pressure` & `systolic_blood_pressure` | Vergleich untereinander | `diastolic_blood_pressure` | `systolic_blood_pressure` |
 
 # Quellen
 <a id="1">[1]</a>  [Datenintegrität: Bedeutung, Arten & Risiken, talend](https://web.archive.org/web/20211005183655/https://www.talend.com/de/resources/was-ist-datenintegritaet/)
