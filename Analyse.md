@@ -1,13 +1,13 @@
 # Inhaltsverzeichnis
-1. [Forschungsfrage](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Analyse#forschungsfrage)<br>
-2. [Explorative Analyse der Daten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Analyse#explorative-analyse-der-daten)<br>
-3. [Beantwortung der Forschungsfrage](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Analyse#beantwortung-der-forschungsfrage)<br>
-3.1 [Verteilung der Krankheiten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Analyse#verteilung-der-krankheiten)<br>
-3.2 [Assoziation zwischen BMI-Werten und den Krankheiten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Analyse#assoziation-zwischen-bmi-werten-und-den-krankheiten)<br>
-3.3 [Korrelation BMI vs. Krankheiten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Analyse#korrelation-bmi-vs-krankheiten)<br>
-3.4 [Vorhersage mittels Entscheidungsbaum](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Analyse#vorhersage-mittels-entscheidungsbaum)<br>
-4. [Future Work](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Analyse#future-work)<br>
-5. [Quellen](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Analyse#quellen)<br>
+*  [Forschungsfrage](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Analyse#forschungsfrage)<br>
+*  [Explorative Analyse der Daten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Analyse#explorative-analyse-der-daten)<br>
+*  [Beantwortung der Forschungsfrage](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Analyse#beantwortung-der-forschungsfrage)<br>
+    * [Verteilung der Krankheiten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Analyse#verteilung-der-krankheiten)<br>
+    * [Assoziation zwischen BMI-Werten und den Krankheiten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Analyse#assoziation-zwischen-bmi-werten-und-den-krankheiten)<br>
+    * [Korrelation BMI vs. Krankheiten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Analyse#korrelation-bmi-vs-krankheiten)<br>
+    * [Vorhersage mittels Entscheidungsbaum](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Analyse#vorhersage-mittels-entscheidungsbaum)<br>
+* [Future Work](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Analyse#future-work)<br>
+* [Quellen](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Analyse#quellen)<br>
 
 ***
 
