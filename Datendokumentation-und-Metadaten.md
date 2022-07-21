@@ -1,4 +1,4 @@
-## Verwendete Daten [[1]](#1)
+# Verwendete Daten [[1]](#1)
 
 Die verwendeten Daten zur Beantwortung der Forschungsfragen liegen im [_csv_-Format](https://www.w3.org/TR/tabular-data-primer/) vor. Es wurden vier unterschiedliche Krankheitsbilder betrachtet:
 
@@ -24,13 +24,13 @@ conditions.csv | Krankheitsdiagnosen und Zustände des Patienten.
 </html>
 
 
-## Datenaufbau
+# Datenaufbau
 
 Die einzelnen _csv_-Daten sind wie im folgenden Tabellen gezeigt aufgebaut und verwenden dabei zwei medizinische Kodierungsstandards:
 - [SNOMED-CT](https://www.snomed.org/)
 - [LOINC](https://loinc.org/)
 
-### Patients 
+## Patients 
 
 | Column Name | Data Type | Required? | Description
 | -- | -- | -- | --
@@ -62,7 +62,7 @@ Die einzelnen _csv_-Daten sind wie im folgenden Tabellen gezeigt aufgebaut und v
 
 
 
-### Observations
+## Observations
 | Column Name | Data Type | Required? | Description
 | -- | -- | -- | --
 | Date | iso8601 UTC Date (yyyy-MM-dd'T'HH:mm'Z') | true | The date and time the observation was performed.
@@ -74,8 +74,7 @@ Die einzelnen _csv_-Daten sind wie im folgenden Tabellen gezeigt aufgebaut und v
 | Units | String | false | The units of measure for the value.
 | Type | String | true | The datatype of Value: text or numeric
 
-
-### Conditions
+## Conditions
 
 | Column Name | Data Type | Required? | Description
 | -- | -- | -- | --
