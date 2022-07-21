@@ -16,9 +16,6 @@
 |Projektlaufzeit (Beginn/Ende)|02-06-2022 bis 21-07-2022|
 |Forschungsförderer und –programm bzw. Eigenfinanzierung| Die Forschung erfolgt in Eigenfinanzierung.|
 |Projektleiter| Die Leitung des Studienmoduls erfolgt durch Maximilian Fünfgeld.|
-|Studienleiter| n.a.|
-|Zuständige Ethikkommission| n.a.|
-|Relevante Policies| n.a.|
 |Datum der Erstellung/Änderung DMP, Version|<21-07-2022, Version 1.0>|
 ***
 # 2. Verantwortlichkeiten
