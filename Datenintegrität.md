@@ -11,7 +11,7 @@ Die Daten werden auf GitHub und Google-Drive gehostet und werden in der Cloud ge
 ### Vollständigkeit
 * Berechnung der relativen Häufigkeit von Null-Werte pro Merkmal.
 
-Code: [`Vollständigkeit`](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenintegrit%C3%A4t#vollst%C3%A4ndigkeit)
+Code: [`Vollständigkeit`](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/blob/main/src/ETL.ipynb#Vollständigkeit)
 *** 
 
 ### Eindeutigkeit
@@ -26,7 +26,7 @@ Code: [`Eindeutigkeit`](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProject
 ### Historisierung
 * Speicherung von zusätzlicher Lade-Daten/Änderungs-Daten mit timestamp.
 
-Code: [`Aktualität & Historisierung`](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenintegrit%C3%A4t#aktualit%C3%A4t)
+Code: [`Aktualität & Historisierung`](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/blob/main/src/ETL.ipynb#Aktualität) 
 ***
 
 ### Widerspruchsfreiheit
@@ -40,7 +40,7 @@ Code: [`Aktualität & Historisierung`](https://github.com/Fuenfgeld/DMA2022DataP
 `heart_rate` | Gültiger Wertebereich | 20 | 280 | 
 `diastolic_blood_pressure` & `systolic_blood_pressure` | Vergleich untereinander | `diastolic_blood_pressure` | `systolic_blood_pressure` |
 
-Code: [`Widerspruchsfreiheit`](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenintegrit%C3%A4t#widerspruchsfreiheit)
+Code: [`Widerspruchsfreiheit`](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/blob/main/src/ETL.ipynb#Widerspruchsfreiheit)
 ***
 
 # Quellen
