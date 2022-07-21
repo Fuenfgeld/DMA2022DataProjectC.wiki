@@ -9,16 +9,25 @@ Die Daten werden auf GitHub und Google-Drive gehostet und werden in der Cloud ge
 ## Logische Datenintegrität 
 
 ### Vollständigkeit
-* Berechnung der relativen Häufigkeit von Null-Werte pro Merkmal. 
+* Berechnung der relativen Häufigkeit von Null-Werte pro Merkmal.
+
+Code: [`Vollständigkeit`](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenintegrit%C3%A4t#vollst%C3%A4ndigkeit)
+*** 
 
 ### Eindeutigkeit
 * Überprüfung der Fremdschlüssel-Relationen in *observations* & *conditions* 
+
+Code: [`Eindeutigkeit`](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/blob/main/src/ETL.ipynb#Eindeutigkeit)
+***
 
 ### Aktualität
 * Für alle ursprünglichen Daten wird ein MD5-Hash erzeugt und im ETL-Prozess ausgewertet. Im Rahmen des Durchlauflogs dokumentieren wir hiermit, ob die in der Analyse genutzten Daten mit den erwarteten Daten übereinstimmen.
 
 ### Historisierung
 * Speicherung von zusätzlicher Lade-Daten/Änderungs-Daten mit timestamp.
+
+Code: [`Aktualität & Historisierung`](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenintegrit%C3%A4t#aktualit%C3%A4t)
+***
 
 ### Widerspruchsfreiheit
 * Kontrolle jedes einzelnen Datenelements auf seine Korrektheit, d.h. wurden gültige Werte (siehe [Datenschema](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschema)) eingetragen, ggf. kann diese auch mit Lookup Tabellen z.B. für Kodierungssysteme erweitert werden. Es werden folgende Attribute der Faktentabelle geprüft und bei Fehler auf `NULL` gesetzt:
@@ -30,6 +39,9 @@ Die Daten werden auf GitHub und Google-Drive gehostet und werden in der Cloud ge
 `bmi` | Gültiger Wertebereich | 5 | 100 | 
 `heart_rate` | Gültiger Wertebereich | 20 | 280 | 
 `diastolic_blood_pressure` & `systolic_blood_pressure` | Vergleich untereinander | `diastolic_blood_pressure` | `systolic_blood_pressure` |
+
+Code: [`Widerspruchsfreiheit`](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenintegrit%C3%A4t#widerspruchsfreiheit)
+***
 
 # Quellen
 <a id="1">[1]</a>  [Datenintegrität: Bedeutung, Arten & Risiken, talend](https://web.archive.org/web/20211005183655/https://www.talend.com/de/resources/was-ist-datenintegritaet/)
