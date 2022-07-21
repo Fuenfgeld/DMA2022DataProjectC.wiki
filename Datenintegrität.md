@@ -1,4 +1,14 @@
-# Definiton
+## Inhaltsverzeichnis
+1. [Definition](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenintegrit%C3%A4t#definition)<br>
+2. [Physikalische Datenintegrität](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenintegrit%C3%A4t#physikalische-datenintegrit%C3%A4t)<br>
+3. [Logische Datenintegrität](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenintegrit%C3%A4t#logische-datenintegrit%C3%A4t)<br>
+3.1 [Vollständigkeit](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenintegrit%C3%A4t#vollst%C3%A4ndigkeit)<br>
+3.2 [Eindeutigkeit](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenintegrit%C3%A4t#eindeutigkeit)<br>
+3.3 [Aktualität](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenintegrit%C3%A4t#aktualit%C3%A4t)<br>
+3.4 [Historisierung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenintegrit%C3%A4t#historisierung)<br>
+3.5 [Widerspruchsfreiheit](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenintegrit%C3%A4t#widerspruchsfreiheit)
+***
+# Definition
 
 Der Begriff Datenintegrität bezieht sich auf die Korrektheit, Vollständigkeit und Konsistenz von Daten. Auch die Sicherheit von Daten mit Blick auf regulatorische Anforderungen, wie z. B. die Datenschutz, CCPA und DSGVO, und der Schutz der Daten fallen unter diesen Begriff [[1]](#1). Dabei unterscheidet man zwischen physikalischer und logischer Datenintegrität.
 
