@@ -22,13 +22,11 @@ Die Daten werden auf GitHub und Google-Drive gehostet und werden in der Cloud ge
 * Berechnung der relativen Häufigkeit von Null-Werte pro Merkmal.
 
 Code: [`Vollständigkeit`](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/blob/main/src/ETL.ipynb#Vollständigkeit)
-*** 
 
 ## Eindeutigkeit
 * Überprüfung der Fremdschlüssel-Relationen in *observations* & *conditions* 
 
 Code: [`Eindeutigkeit`](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/blob/main/src/ETL.ipynb#Eindeutigkeit)
-***
 
 ## Aktualität
 * Für alle ursprünglichen Daten wird ein MD5-Hash erzeugt und im ETL-Prozess ausgewertet. Im Rahmen des Durchlauflogs dokumentieren wir hiermit, ob die in der Analyse genutzten Daten mit den erwarteten Daten übereinstimmen.
@@ -37,7 +35,6 @@ Code: [`Eindeutigkeit`](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProject
 * Speicherung von zusätzlicher Lade-Daten/Änderungs-Daten mit timestamp.
 
 Code: [`Aktualität & Historisierung`](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/blob/main/src/ETL.ipynb#Aktualität) 
-***
 
 ## Widerspruchsfreiheit
 * Kontrolle jedes einzelnen Datenelements auf seine Korrektheit, d.h. wurden gültige Werte (siehe [Datenschema](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschema)) eingetragen, ggf. kann diese auch mit Lookup Tabellen z.B. für Kodierungssysteme erweitert werden. Es werden folgende Attribute der Faktentabelle geprüft und bei Fehler auf `NULL` gesetzt:
