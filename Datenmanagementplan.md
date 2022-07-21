@@ -45,7 +45,7 @@ Der Aufbau der Quelldaten wird unter dem Punkt [Beschreibung der Quelldaten](htt
 
 **B. Metadaten**<br>
 <br>
-Die Dokumentation der Metadaten zu jedem Attribut der Quelltabellen sind unter [Beschreibung der Quelldaten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datendokumentation-und-Metadaten#datenaufbau) in der Spalte *Description* zu finden.<br>
+Die Dokumentation der Metadaten zu jedem Attribut der Quelltabellen sind unter [Beschreibung der Quelldaten in der Spalte *Description*](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datendokumentation-und-Metadaten#datenaufbau) zu finden.<br>
 Es wurden folgende Metadatenstandards verwendet: 
 - [SNOMED-CT](https://www.snomed.org/)
 - [LOINC](https://loinc.org/)<br>
