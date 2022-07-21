@@ -23,21 +23,6 @@ Die Daten werden auf GitHub und Google-Drive gehostet und werden in der Cloud ge
 ### Widerspruchsfreiheit
 * Kontrolle jedes einzelne Datenelements auf seine Korrektheit d.h. wurden gültige Werte (siehe [hier](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschema)) eingetragen, ggf. mit Lookup Tabellen z.B. für Kodierungssysteme. 
 
-
-## ETL-Prozess
-
-1. Einladen der Roh-Dateien im *csv*-Format.
-2. Überprüfung der Eindeutigkeit der USER-ID in für Personen.
-3. Überprüfung der Fremdschlüssel zu den Personen.
-4. Kontrollieren der Datenelemente auf Korrektheit.
-5. Pseudonymisierung der Personen-Daten.
-6. Überführung der Daten ins [Sternschema](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschema)
-7. Erstellung einer Status-Tabelle:
-    * Lade/Änderung: Werden die Daten geändert oder neu erstellt.
-    * Date: Timestamp der Erstellung.
-    * Hash_sum: Berechnung eines Hash-Wertes auf die Daten.
-
-
 ## Logging-File
 
 Während des ETL-Prozess werden die zwischen Schritte separat in ein Log-File gespeichert, sodass Änderungen und Probleme leicht nachvollzogen werden können.
