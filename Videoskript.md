@@ -95,7 +95,9 @@ Es wird außerdem vermerkt, ob eine erfolgreiche Verbindung mit der Datenbank he
 
 _Um das Ganze abzurunden eine Grafik zur Auswertung der Forschungsfrage zeigen._
 
-"Nachdem Paul mit Lenas Hilfe den gesamten Prozess aufgesetzt hat, kann er sich nun an seine Auswertungen machen. Er möchte wissen, ob zwischen bestimmten Krankheiten wie Preddiabetes oder Bluthochdruck eine Relation mit dem BMI-Wert existiert. Seine Analyse ergibt, dass ein hoher BMI klar diese Krankheiten begünstigt."
+"Nachdem Paul mit Lenas Hilfe den gesamten Prozess aufgesetzt hat, kann er sich nun an seine Auswertungen machen. Dank Lena sind seine Daten in einem Sternschema, einem Datenformat mit dem man besonders einfach Auswertungen erstellen kann.
+
+Er möchte wissen, ob zwischen bestimmten Krankheiten wie Preddiabetes oder Bluthochdruck eine Relation mit dem BMI-Wert existiert. Seine Analyse ergibt, dass ein hoher BMI klar diese Krankheiten begünstigt."
 
 Paul schaut nun auf seinen Tag zurück. Es war heute ein langer Tag. Er hat mit Lena erfolgreich einen ETL-Prozess aufgebaut, der nicht nur die einzelnen Schritte transparent macht, sondern auch alle Ergebniss über den Projektverlauf aufzeigt. All das wurde so umgesetzt, dass jeder aus seinem Team Analysen machen kann, ohne sich mit technischen Details auseinandersetzen zu müssen. Zu guter Letzt hat er eine klare Relation zwischen Krankheiten und dem BMI nachgewiesen.
 
