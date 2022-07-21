@@ -7,9 +7,9 @@
 * [Reproduzierbarkeit](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit#reproduzierbarkeit)<br>
 ***
 # Einleitung
-Um sicherzustellen, dass der ETL-Prozess und die Analyse fehlerfrei läuft, wird das GitHub Repository um eine [CI](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit/_edit#continuous-integration) ergänzt. <br>
-Zur besseren Nachvollziehbarkeit der einzelnen Transformationsschritte werden [Statusupdates](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit/_edit#logging-konzept) in einer log-Datei gespeichert und diese bei jedem Commit mit der aktuellen Version des Codes als [Release](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit/_edit#release-management) gespeichert. Auch einzelne [Test](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit/_edit#tests)-Ergebnisse können so dokumentiert werden.<br>
-Zur Sicherstellung der [Reproduzierbarkeit](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit/_edit#reproduzierbarkeit) werden Hashsummen der Tabellen berechnet. 
+Um sicherzustellen, dass der ETL-Prozess und die Analyse fehlerfrei läuft, wird das GitHub Repository um eine [CI](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit#continuous-integration) ergänzt. <br>
+Zur besseren Nachvollziehbarkeit der einzelnen Transformationsschritte werden [Statusupdates](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit#logging-konzept) in einer log-Datei gespeichert und diese bei jedem Commit mit der aktuellen Version des Codes als [Release](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit#release-management) gespeichert. Auch einzelne [Test](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit#tests)-Ergebnisse können so dokumentiert werden.<br>
+Zur Sicherstellung der [Reproduzierbarkeit](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit#reproduzierbarkeit) werden Hashsummen der Tabellen berechnet. 
 ***
 
 # Continuous Integration
