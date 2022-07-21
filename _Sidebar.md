@@ -6,7 +6,7 @@
     * [Beschreibung der Quelldaten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datendokumentation-und-Metadaten)
     * [Disclaimer](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Daten-Disclaimer)
 * [Systemumgebung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Systemumgebung)
-* [ETL-Prozess](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/ETL-Prozess-Verzeichniss)
+* [ETL-Prozess](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/ETL-Prozess-Verzeichnis)
     * [Nachvollziehbarkeit und Reproduzierbarkeit](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit)
     * [Datenvorverarbeitung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung)
     * [Mappingtabellen](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Mappingtabellen)
