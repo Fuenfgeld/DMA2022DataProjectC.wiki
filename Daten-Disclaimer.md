@@ -1,8 +1,8 @@
-## Einleitung
+# Einleitung
 
 Die für dieses Projekt verwendete Daten bestehen in Wirklichkeit aus **synthetisch** erstellen Patientendaten und ihrer zugehörigen Gesundheitsakten. Die Daten wurden mit [Synthetic Patient Generation](https://github.com/synthetichealth/synthea) von [SYNTHEA<sup>TM</sup>](https://synthetichealth.github.io/synthea/) erzeugt, dass eine Vielzahl an unterschiedlichen Features, wie zum Beispiel konfigurierbare Statistiken zu Krankheits-und Demographischen Daten, Export in [HL7 FHIR-Format](https://www.hl7.org/)(Datenaustausch-Standard zwischen Softwaresystem im Gesundheitswesen) und viele weitere, unterstützt.
 
-## Syntethic Patient Generation
+# Syntethic Patient Generation
 
 [SYNTHEA<sup>TM</sup>](https://synthetichealth.github.io/synthea/) ist ein synthetischer Patientengenerator, der die Krankengeschichte synthetischer Patienten modelliert. Dabei liegt der Schwerpunkt darauf qualitativ hochwertige, synthetische, realistische, aber nicht echte Patientendaten und zugehörige Gesundheitsakten zu generieren, die alle Aspekte der Gesundheitsversorgung abdecken. Die resultierenden Daten sind dadurch frei von Kosten-, Datenschutz- und Sicherheitsbeschränkungen und können ohne Einschränkung für eine Vielzahl sekundärer Verwendungen in Wissenschaft, Forschung, Industrie und von der Regierung verwendet werden.
 
