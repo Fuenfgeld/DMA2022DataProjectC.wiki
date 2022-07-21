@@ -31,7 +31,7 @@ _Paul ist überfordert._<br>
 
 _**Reproduzierbarkeit & Nachvollziehbarkeit**_<br>
 
-"Sie erklärt, dass alles projektspezifische in einem Datenmanagementplan niedergeschrieben werden muss, der das ganze Forschungsprojekt zusammenhält. Paul muss z.B. beschreiben, wer die Studie durchführt, wie sie heißt und was sein Ziel ist, wo die Daten herkommen und wo er sie sicher aufbewahren will.<br>
+"Sie erklärt, dass alles projektspezifische in einem Datenmanagementplan niedergeschrieben werden muss, der das ganze Forschungsprojekt zusammenhält. Paul muss z.B. beschreiben, wer die Studie durchführt, wie sie heißt und was sein Ziel ist, wo die Daten herkommen und wo er sie archivieren will.<br>
 Ist die Dokumentation abgeschlossen kann es richtig losgehen. Dafür müssen die Daten in eine für die Auswertung geeignete Form transformiert werden. 'Dieser Prozess wird ETL-Prozess genannt (extract-transform-load).', sagt Lena, 'Dabei werden die Daten aus den ursprünglichen Quellen extrahiert, dann in das Ziel-Datenschema transformiert und schließlich für die Auswertung in eine Datenbank geladen.'"<br>
 
 ### _1. Logging Konzept_<br>
@@ -60,7 +60,7 @@ Während des Prozess prüfen wir die Funktionen immer wieder auf ihre Funktional
 ### _2. CI_<br>
 Paul ist zufrieden und fragt Lena nun: "Wie können wir sicherstellen, dass jeder aus unserem Team diesen Prozess ausführen kann, ohne dass man sich im Detail mit der Technik auseinandersetzen muss?"
 
-"Daraufhin antwortet Lena: Für eine einfache Ausführung ergänzen wir unsere Versionsverwaltung z.B. Git durch eine sogenannte CI (continous integration). Die Idee dahinter ist, dass der ETL-Prozess und die Analysen zentral und für jede Änderung sowohl an dem Prozess als auch an den Analysen ausgeführt werden können. Damit stellen wir nicht nur sicher, dass jeder die Analysen ausführen kann, sondern wir haben auch eine automatisierte Prüfung auf Fehler. Damit können wir auch sicherstellen, dass der ETL-Prozess zu jederzeit korrekt funktioniert uns sich keine Fehler einschleichen. Wie bekommen also bei jeder Änderung direkt eine Rückmeldung, ob unser Prozess noch funktioniert oder nicht."
+"Daraufhin antwortet Lena: Für eine einfache Ausführung ergänzen wir unsere Versionsverwaltung z.B. Git durch eine sogenannte CI (continous integration). Die Idee dahinter ist, dass der ETL-Prozess und die Analysen zentral und für jede Änderung sowohl an dem Prozess als auch an den Analysen ausgeführt werden können. Damit stellen wir nicht nur sicher, dass jeder die Analysen ausführen kann, sondern wir haben auch eine automatisierte Prüfung auf Fehler. Damit können wir auch sicherstellen, dass der ETL-Prozess zu jederzeit korrekt funktioniert uns sich keine Fehler einschleichen. Wir bekommen also bei jeder Änderung direkt eine Rückmeldung, ob unser Prozess noch funktioniert oder nicht."
 
 "Alles was jemand machen muss, der die Analysen durchführen möchte, ist den automatisierten Prozess anzustoßen. Alternativ kann die Person auch einfach eine Änderung in unserer Versionsverwaltung hinzufügen und der Prozess wird von alleine erneut angestoßen."
 
