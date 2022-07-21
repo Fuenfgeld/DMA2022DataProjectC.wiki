@@ -40,7 +40,7 @@ Es erfolgt eine Sekundäranalyse auf bereits existierenden Datenbeständen. Die 
 Die numerischen [Daten](https://github.com/Fuenfgeld/DMA2022DataProjectC/tree/main/data) werden im *csv*-Format zur Verfügung gestellt. Dabei gibt es je nach Datei 400 - 250.000 Zeilen. In den Daten befinden sich keine Freitext-Angaben. Alles wurde mit kontrolliertem Vokabular beschrieben. Jede Beschreibung ist einem eindeutigen Code zugeordnet.
 <br>
 Die einzelnen *csv*-Dateien pro Krankheitsbild sind gemeinsam in einem Ordner abgelegt.<br>
-Der Aufbau der Quelldaten wird unter dem Punkt [Datenaufbau](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datendokumentation-und-Metadaten#datenaufbau) genauer beschrieben.
+Der Aufbau der Quelldaten wird unter dem Punkt [Beschreibung der Quelldaten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datendokumentation-und-Metadaten#datenaufbau) genauer beschrieben.
 <br>
 
 **B. Metadaten**<br>
