@@ -35,9 +35,9 @@ Name | Rolle | Kontakt|
 ## 3.1 Datenerhebung (Daten generieren und bearbeiten)
 **A. Beschreibung der Forschungsdaten** <br>
 <br>
-Es erfolgt eine Sekundäranalyse auf bereits existierenden Datenbeständen. Die Daten werden von einem einzigen Krankenhaus zur Verfügung gestellt. Das Krankenhaus sammelt Daten gruppiert nach Erkrankung in identisch aufgebauten Tabellen. Die Konsistenz der Datenbereitstellung je Krankheit erleichtert die Auswertung, über unterschiedliche Krankheiten hinweg, enorm.<br>
+Es erfolgt eine Sekundäranalyse auf bereits existierenden Datenbeständen. Die Daten stammen aus der elektronischen Patientenakte. Wir erhalten die Daten gruppiert nach Erkrankung in identisch aufgebauten Tabellen. Die Konsistenz der Datenbereitstellung je Krankheit erleichtert die Auswertung, über unterschiedliche Krankheiten hinweg, enorm.<br>
 <br>
-Die numerischen Daten werden im *csv*-Format zur Verfügung gestellt. Dabei gibt es je nach Datei 400 - 250.000 Zeilen. In den Daten befinden sich keine Freitext-Angaben. Alles wurde mit kontrolliertem Vokabular beschrieben. Jede Beschreibung ist einem eindeutigen Code zugeordnet.
+Die numerischen [Daten](https://github.com/Fuenfgeld/DMA2022DataProjectC/tree/main/data) werden im *csv*-Format zur Verfügung gestellt. Dabei gibt es je nach Datei 400 - 250.000 Zeilen. In den Daten befinden sich keine Freitext-Angaben. Alles wurde mit kontrolliertem Vokabular beschrieben. Jede Beschreibung ist einem eindeutigen Code zugeordnet.
 <br>
 Die einzelnen *csv*-Dateien pro Krankheitsbild sind gemeinsam in einem Ordner abgelegt.<br>
 Der Aufbau der Quelldaten wird unter dem Punkt [Datenaufbau](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datendokumentation-und-Metadaten#datenaufbau) genauer beschrieben.
@@ -45,7 +45,7 @@ Der Aufbau der Quelldaten wird unter dem Punkt [Datenaufbau](https://github.com/
 
 **B. Metadaten**<br>
 <br>
-Die Dokumentation der Metadaten zu jedem Attribut der Quelltabellen sind unter [Datenaufbau](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datendokumentation-und-Metadaten#datenaufbau) in der Spalte *Descriptions* zu finden.<br>
+Die Dokumentation der Metadaten zu jedem Attribut der Quelltabellen sind unter [Beschreibung der Quelldaten](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datendokumentation-und-Metadaten#datenaufbau) in der Spalte *Description* zu finden.<br>
 Es wurden folgende Metadatenstandards verwendet: 
 - [SNOMED-CT](https://www.snomed.org/)
 - [LOINC](https://loinc.org/)<br>
@@ -56,11 +56,11 @@ Es wurden folgende Metadatenstandards verwendet:
 Die Datenverarbeitung erfolgt unter der Verwendung eines Systems zur Versionskontrolle: Git. 
 Die Rohdatenverarbeitung durchläuft folgende Verarbeitungsschritte:
 * Laden der *.csv-Quelldaten in eine SQLite3 Datenbank
-* Kontrolle der Konsistenz und [Qualität](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenqualit%C3%A4t) der Rohdaten
-* Anonymisierung
-* Filterung und Vergröberung
-* Transformation: Überführung der Daten ins [Sternschema](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschema)
-* Analyse
+* Kontrolle der Konsistenz und [Qualität](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#datenpr%C3%BCfung) der Rohdaten
+* [Anonymisierung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#anonymisierung)
+* [Filterung und Vergröberung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenvorverarbeitung#vergr%C3%B6berung-der-daten)
+* [Transformation](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Mappingtabellen): Überführung der Daten ins [Sternschema](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschema)
+* [Analyse](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Analyse)
 <br>
 
 **D. Datenanalyse**<br>
@@ -75,13 +75,16 @@ Näheres zur Datensicherheit und dem Schutz von sensiblen Daten während der For
 <br>
 
 **A. Datenorganisation inklusive Versionierung**<br>
-Die Rohdaten sind zunächst als **.csv*-Dateien innerhalb von Google Drive abgelegt - nur die o.g. [Mitglieder](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan#2-verantwortlichkeiten) dieses Projekts haben Zugriff. Die **.csv*-Dateien werden mit Hilfe von pandas in eine SQLite Datenbank eingelesen und können dort mittles SQL-Operationen transformiert werden. Zugriff hierauf haben die [Projektmitglieder](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan#2-verantwortlichkeiten). Nach Durchführung der ETL-Strecke wird das erzeugte Data-Warehouse (DWH) in diesem GitHub Repository abgelegt und ist für jeden öffentlich zugänglichen.<br>
+Die Rohdaten sind zunächst als *.csv*-Dateien innerhalb von Google Drive abgelegt - nur die o.g. [Mitglieder](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenmanagementplan#2-verantwortlichkeiten) dieses Projekts haben Zugriff. Die *.csv*-Dateien werden mit Hilfe von pandas in eine SQLite Datenbank eingelesen und können dort mittles SQL-Operationen transformiert werden. Zugriff hierauf haben die Projektmitglieder. Die ETL-Strecke wird für jeden öffentlich zugänglichen.<br>
 <br>
-Die Ordnerstruktur ist hierarchisch klar organisiert. Dateien sind eindeutig identifizierbar und versioniert.<br>
-Die Daten mit den Formaten *.csv* werden über *.ipynb*, *.py* und *.sql* transformiert und als *.db* aufbewahrt und verfügbar gemacht.
+Die Ordnerstruktur ist hierarchisch klar organisiert. Dateien sind eindeutig identifizierbar und versioniert. Mehr dazu ist unter [Übersicht GitHub Repository](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/%C3%9Cbersicht-GitHub-Repository) zu finden.<br>
+Die Daten mit den Formaten *.csv* werden über *.ipynb* und *.py* transformiert und als *.sqlite* aufbewahrt und verfügbar gemacht.
 
 **B. Datenerhaltung (inkl. Speicherung und Backup)**<br>
 Speicherung und Backup werden während der Projektlaufzeit durch die Verwendung eines Systems zur Versionskontrolle (Git) sichergestellt.<br>
+Das Sicherstellen der Reproduzierbarkeit wird hier dokumentiert: [Nachvollziehbarkeit und Reproduzierbarkeit](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit#reproduzierbarkeit)<br>
+Um sicherzustellen, dass der ETL-Prozess und die Analyse fehlerfrei läuft, wird das GitHub Repository um eine [CI](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit/_edit#continuous-integration) ergänzt.
+Zur besseren Nachvollziehbarkeit der einzelnen Transformationsschritte werden [Statusupdates](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit/_edit#logging-konzept) in einer log-Datei gespeichert und diese bei jedem Commit mit der aktuellen Version des Codes als [Release](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit/_edit#release-management) gespeichert. Auch einzelne [Test](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit/_edit#tests)-Ergebnisse können so dokumentiert werden.
 
 **C. Zugriffssicherheit** <br>
 Während der Forschung haben ausschließlich die Projektmitarbeiter Zugriff zu den Daten. Anhand der für jede Tabelle gebildeten Hashsumme als Identifikator kann überprüft werden, ob es sich bei der vorliegende Tabelle um die Original-Quelltabelle handelt.<br>
@@ -92,8 +95,8 @@ Die Datendokumentation erfolgt in diesem GitHub Repository unter [Datendokumenta
 
 ## 3.4 Data Sharing
 **A. Publikation, Verfügbarmachung der Daten**<br>
-Alle Daten werden verfügbar gemacht. Sensible Daten, wie die **.csv-Quelldaten* sind davon ausgenommen und stehen nur den Projektmitarbeitern über einen privaten Google Drive Ordner zur Verfügung.<br>
-Die öffentlichen Daten sind als [Datenbankdatei](#) in einem öffentlichen Google Drive Ordner abgelegt.<br>
+Alle Daten werden verfügbar gemacht. Sensible Daten, wie die *.csv-Quelldaten* sind davon ausgenommen und stehen nur den Projektmitarbeitern über einen privaten Google Drive Ordner zur Verfügung.<br>
+Die öffentlichen Daten sind in diesem GitHub Repository abgelegt.<br>
 
 **B. Langzeitarchivierung**<br>
-Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über dieses GitHub Repository [Fuenfgeld/DMA2022DataProjectC](#https://github.com/Fuenfgeld/DMA2022DataProjectC).
+Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über dieses GitHub Repository [Fuenfgeld/DMA2022DataProjectC](#https://github.com/Fuenfgeld/DMA2022DataProjectC). Es erfolgt keiner weiteren Überprüfung der hier dokumentierten Codes, sodass keinerlei Haftung übernommen wird, sollte es zu einer [Kontaminierung mittels Schadsoftware](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschutzfolgeabsch%C3%A4tzung#kontaminierung-mittels-schadsoftware) kommen.  
