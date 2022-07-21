@@ -1,12 +1,12 @@
 ## Inhaltsverzeichnis
-1. [Übersicht](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Mappingtabellen#%C3%9Cbersicht)<br>
-2. [Schritt Anonymisierung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Mappingtabellen#schritt-anonymisierung)<br>
-3. [Schritt Vorfilterung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Mappingtabellen#schritt-vorfilterung)<br>
-4. [Schritt Zwischenspeicherung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Mappingtabellen#schritt-zwischenspeicherung)<br>
-5. [Mappingtabellen Sternschema](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Mappingtabellen#mappingtabellen-sternschema)<br>
-5.1 [Mappingtabelle Dimensionstabelle *patientsDimension*](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Mappingtabellen#mappingtabelle-dimensionstabelle-patientsdimension)<br>
-5.2 [Mappingtabelle Dimensionstabelle  *diseaseDimension*](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Mappingtabellen#mappingtabelle-dimensionstabelle--diseasedimension)<br>
-5.3 [Mappingtabelle Faktentabelle *fact_table*](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Mappingtabellen#mappingtabelle-faktentabelle-fact_table)<br>
+*  [Übersicht](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Mappingtabellen#%C3%9Cbersicht)<br>
+*  [Schritt Anonymisierung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Mappingtabellen#schritt-anonymisierung)<br>
+*  [Schritt Vorfilterung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Mappingtabellen#schritt-vorfilterung)<br>
+*  [Schritt Zwischenspeicherung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Mappingtabellen#schritt-zwischenspeicherung)<br>
+*  [Mappingtabellen Sternschema](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Mappingtabellen#mappingtabellen-sternschema)<br>
+    *  [Mappingtabelle Dimensionstabelle *patientsDimension*](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Mappingtabellen#mappingtabelle-dimensionstabelle-patientsdimension)<br>
+    *  [Mappingtabelle Dimensionstabelle  *diseaseDimension*](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Mappingtabellen#mappingtabelle-dimensionstabelle--diseasedimension)<br>
+    *  [Mappingtabelle Faktentabelle *fact_table*](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Mappingtabellen#mappingtabelle-faktentabelle-fact_table)<br>
 
 ***
 
