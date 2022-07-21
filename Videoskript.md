@@ -46,7 +46,7 @@ Neben dem Status des einzelnen Transformationsschritts wird die Dauer und eine s
 Die Dauer (1) beschreibt, wieviel Zeit der jeweilige ETL-Schritt in Anspruch genommen hat. <br>
 Zusätzlich können wir auch wichtige Metriken zum Datensatz speichern (2). Zum Beispiel wie viele einzelne Patienten im Datensatz enthalten sind.<br>
 Darüber hinaus können wir Fehler in der Pipeline tracken (3). <br>
-Während des Prozess prüfen wir die Funktionen immer wieder auf ihre Funktionalität, um sicher zu stellen, ob alle Funktionen korrekt agieren und ob die Daten den Erwartungen entsprechen. Falls eine Funktion einen Fehler wirft, wird dieser protokollieren."
+Während des Prozess prüfen wir die einzelnen Schritte immer wieder auf ihre Funktionalität, um sicher zu stellen, ob sie korrekt agieren und ob die Daten den Erwartungen entsprechen. Falls ein Schritt einen Fehler wirft, wird dieser protokollieren."
 
 **_Aufzeichnung wird in einer Logdatei gespeichert._**<br>
 
