@@ -48,4 +48,5 @@ Damit kann man sich über den zeitlichen Ablauf des Projektes informieren und ha
 
 ***
 # Reproduzierbarkeit
-Für alle ursprünglichen Tabellen wird ein MD5-Hash erzeugt und im ETL-Prozess mit dem MD5-Hash der eingeladenen Tabellen abgeglichen. Im Rahmen des Durchlauflogs wird dokumentieren, ob die in der Analyse genutzten Daten mit den erwarteten Daten übereinstimmen.
+Für alle ursprünglichen Tabellen wird ein MD5-Hash erzeugt und im ETL-Prozess mit dem MD5-Hash der eingeladenen Tabellen abgeglichen. Im Rahmen des Durchlauflogs wird dokumentieren, ob die in der Analyse genutzten Daten mit den erwarteten Daten übereinstimmen.<br>
+Die Umsetzung im Code ist im Notebook zu finden: [`Reproduzierbarkeit`](https://nbviewer.org/github/Fuenfgeld/DMA2022DataProjectC/blob/main/src/ETL.ipynb#Setup-der-Daten)
