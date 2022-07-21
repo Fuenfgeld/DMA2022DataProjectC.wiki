@@ -1,12 +1,19 @@
 ## Inhaltsverzeichnis
+* [Einleitung](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit/_edit#einleitung)<br>
 * [Continuous Integration](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit#continuous-integration)<br>
 * [Logging Konzept](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit#logging-konzept)<br>
 * [Tests](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit#tests)<br>
 * [Release Management](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit#release-management)<br>
+* [Reproduzierbarkeit](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit/_edit#reproduzierbarkeit)<br>
+***
+# Einleitung
+Um sicherzustellen, dass der ETL-Prozess und die Analyse fehlerfrei läuft, wird das GitHub Repository um eine [CI](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit/_edit#continuous-integration) ergänzt. <br>
+Zur besseren Nachvollziehbarkeit der einzelnen Transformationsschritte werden [Statusupdates](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit/_edit#logging-konzept) in einer log-Datei gespeichert und diese bei jedem Commit mit der aktuellen Version des Codes als [Release](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit/_edit#release-management) gespeichert. Auch einzelne [Test](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit/_edit#tests)-Ergebnisse können so dokumentiert werden.<br>
+Zur Sicherstellung der [Reproduzierbarkeit](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Nachvollziehbarkeit-und-Reproduzierbarkeit/_edit#reproduzierbarkeit) werden Hashsummen der Tabellen berechnet. 
 ***
 
 # Continuous Integration
-Für eine bessere Reproduzierbarkeit über den Verlauf des Projektes hinweg wird GitHub durch eine CI (continous integration) ergänzt. Die Idee dahinter ist, dass bei jeder Änderung an den Analysen und dem ETL-Prozess, eine Prüfung auf Fehler stattfindet. Damit kann sichergestellt werden, dass der ETL-Prozess zu jeder Zeit korrekt funktioniert und sich keine Fehler einschleichen.<br>
+GitHub wird durch eine CI (continous integration) ergänzt. Die Idee dahinter ist, dass bei jeder Änderung an den Analysen und dem ETL-Prozess, eine Prüfung auf Fehler stattfindet. Damit kann sichergestellt werden, dass der ETL-Prozess zu jeder Zeit korrekt funktioniert und sich keine Fehler einschleichen.<br>
 
 Der zusätzliche Vorteil der CI ist, dass dies eine automatisierte Prüfung darstellt, die gleichzeitig auch die Auswertung erstellt. Damit kann jeder Nutzer seine Anpassungen an der Analyse oder dem ETL-Prozess im Versionsverwaltungssystem hinterlegen und der Prozess wird automatisiert ausgeführt.<br>
 Das Aufsetzen der CI ist hier zu finden: [`ci.yml`](https://github.com/Fuenfgeld/DMA2022DataProjectC/blob/main/.github/workflows/ci.yml)
@@ -37,3 +44,7 @@ Die Definition der Klasse TestExecutor ist in folgendem Python-Skript zu finden:
 # Release Management
 Nach jedem Commit, wenn die CI erfolgreich durchläuft, wird der aktuelle Stand des Forschungsprojektes (alle Skripte, Bilder, Tabellen und Dokumentationen) als aktuelle Version (als sog. Release) abgespeichert. Zusätzlich wird die log-Datei abgespeichert.
 Damit kann man sich über den zeitlichen Ablauf des Projektes informieren und hat Zugriff auf die gesamte Projekthistorie.
+
+***
+# Reproduzierbarkeit
+Für alle ursprünglichen Tabellen wird ein MD5-Hash erzeugt und im ETL-Prozess mit dem MD5-Hash der eingeladenen Tabellen abgeglichen. Im Rahmen des Durchlauflogs wird dokumentieren, ob die in der Analyse genutzten Daten mit den erwarteten Daten übereinstimmen.
