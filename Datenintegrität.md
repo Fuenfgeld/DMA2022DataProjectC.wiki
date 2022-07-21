@@ -21,7 +21,7 @@ Die Daten werden auf GitHub und Google-Drive gehostet und werden in der Cloud ge
 * Speicherung von zusätzlicher Lade-Daten/Änderungs-Daten mit timestamp.
 
 ### Widerspruchsfreiheit
-* Kontrolle jedes einzelne Datenelements auf seine Korrektheit d.h. wurden gültige Werte (siehe [hier](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschema)) eingetragen, ggf. kann diese auch mit Lookup Tabellen z.B. für Kodierungssysteme erweitert werden. Es werden folgende Attribute der Faktentabelle geprüft und bei Fehler auf `NULL` gesetzt:
+* Kontrolle jedes einzelnen Datenelements auf seine Korrektheit, d.h. wurden gültige Werte (siehe [Datenschema](https://github.com/Fuenfgeld/DMA2022DataProjectC/wiki/Datenschema)) eingetragen, ggf. kann diese auch mit Lookup Tabellen z.B. für Kodierungssysteme erweitert werden. Es werden folgende Attribute der Faktentabelle geprüft und bei Fehler auf `NULL` gesetzt:
 
  Attribut| Prüfungarts | Untere Grenze | Obere Grenze |
 -- | -- | -- | -- |
