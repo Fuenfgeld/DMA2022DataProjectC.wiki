@@ -31,16 +31,5 @@ Die Daten werden auf GitHub und Google-Drive gehostet und werden in der Cloud ge
 `heart_rate` | Gültiger Wertebreich | 20 | 280 | 
 `diastolic_blood_pressure` & `systolic_blood_pressure` | Vergleich Untereinander | `diastolic_blood_pressure` | `systolic_blood_pressure` |
 
-## Logging-File
-
-Während des ETL-Prozess werden die zwischen Schritte separat in ein Log-File gespeichert, sodass Änderungen und Probleme leicht nachvollzogen werden können.
-
-* Pfad/Identifizer: Wo kommen die Roh-Daten her?
-* Timestamp: Wann wurde der Prozess ausgeführt?
-* Boolean/Text: Sind Unittests durchgelaufen inkl. Fehlerbeschreibung?
-* Boolean/Text: Überprüfung der Korrektheit der Transformationen.
-* Boolean: Erreichbarkeit der Datenbank.
-* Boolean/Text: Prüfung, ob Daten gespeichert wurden und ETL-Prozess komplett abgelaufen ist.
-
 # Quellen
 <a id="1">[1]</a>  [Datenintegrität: Bedeutung, Arten & Risiken, talend](https://web.archive.org/web/20211005183655/https://www.talend.com/de/resources/was-ist-datenintegritaet/)
