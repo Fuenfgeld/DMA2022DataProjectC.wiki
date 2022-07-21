@@ -95,7 +95,7 @@ _Um das Ganze abzurunden eine Grafik zur Auswertung der Forschungsfrage zeigen._
 
 Er möchte wissen, ob zwischen bestimmten Krankheiten wie Preddiabetes oder Bluthochdruck eine Relation mit dem BMI-Wert existiert. Seine Analyse ergibt, dass ein hoher BMI klar diese Krankheiten begünstigt."
 
-Paul schaut nun auf seinen Tag zurück. Es war heute ein langer Tag. Er hat mit Lena erfolgreich einen ETL-Prozess aufgebaut, der nicht nur die einzelnen Schritte transparent macht, sondern auch alle Ergebniss über den Projektverlauf aufzeigt. All das wurde so umgesetzt, dass jeder aus seinem Team Analysen machen kann, ohne sich mit technischen Details auseinandersetzen zu müssen. Zu guter Letzt hat er eine klare Relation zwischen Krankheiten und dem BMI nachgewiesen.
+Paul schaut nun auf seinen Tag zurück. Es war heute ein langer Tag. Er hat mit Lena erfolgreich einen ETL-Prozess aufgebaut, der die einzelnen Schritte transparent macht. Der Prozess wurde so umgesetzt, dass jeder aus seinem Team Analysen machen kann, ohne sich mit technischen Details auseinandersetzen zu müssen. Die Ergebniss werden außerdem über den Projektverlauf aufgezeigt. Zu guter Letzt hat er eine klare Relation zwischen Krankheiten und dem BMI nachgewiesen.
 
 Paul geht davon aus, dass sein Vorgesetzter sehr zufrieden mit ihm sein wird. Nach diesem erfolgreihen Tag hat sich Paul sein Nachtruhe wohl verdient und er legt sich schlafen. Und wir können nur sagen, 'Gute Nacht Paul, schlafe gut'."
 
